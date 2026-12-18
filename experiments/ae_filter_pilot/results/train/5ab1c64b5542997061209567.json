@@ -1,0 +1,76 @@
+{
+  "id": "5ab1c64b5542997061209567",
+  "features": {
+    "bm25_max": 14.092593442421832,
+    "bm25_mean": 6.165791112518852,
+    "bm25_boundary_margin": 1.0693188683953618,
+    "bm25_kept_share": 0.5870704819110489,
+    "question_tokens": 25,
+    "context_tokens": 1419,
+    "filtered_context_tokens": 522,
+    "logit_entropy": 3.285394001295572e-08,
+    "logit_max_probability": 1.0,
+    "ae": 0.4663352891802788,
+    "mass_context": 0.12024343013763428,
+    "mass_kept": 0.02788162836804986
+  },
+  "kept": [
+    2,
+    6,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    4.919068264768154,
+    2.3287449624923404,
+    7.889051711749117,
+    4.45206371864397,
+    4.090480314030247,
+    5.27634439462463,
+    14.092593442421832,
+    4.393669872736135,
+    7.870231180702106,
+    6.345663263019992
+  ],
+  "probe_seconds": 0.4583753109909594,
+  "preparation_seconds": 0.007295907940715551,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Geoffrey Zakarian",
+      "token_ids": [
+        9499,
+        1847,
+        8073,
+        67453,
+        8821,
+        151645
+      ],
+      "input_tokens": 609,
+      "output_tokens": 6,
+      "seconds": 0.341178345028311,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Geoffrey Zakarian",
+      "token_ids": [
+        9499,
+        1847,
+        8073,
+        67453,
+        8821,
+        151645
+      ],
+      "input_tokens": 1536,
+      "output_tokens": 6,
+      "seconds": 0.6215615128166974,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.4311696300283074
+}

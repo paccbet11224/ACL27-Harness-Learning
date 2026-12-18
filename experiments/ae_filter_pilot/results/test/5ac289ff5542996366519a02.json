@@ -1,0 +1,74 @@
+{
+  "id": "5ac289ff5542996366519a02",
+  "features": {
+    "bm25_max": 5.3282627790612285,
+    "bm25_mean": 2.4807145365466403,
+    "bm25_boundary_margin": 0.007551383444188264,
+    "bm25_kept_share": 0.6372288307715925,
+    "question_tokens": 20,
+    "context_tokens": 1750,
+    "filtered_context_tokens": 697,
+    "logit_entropy": 1.0962705232486769e-07,
+    "logit_max_probability": 1.0,
+    "ae": 0.5077698901295662,
+    "mass_context": 0.13514196127653122,
+    "mass_kept": 0.07632368057966232
+  },
+  "kept": [
+    4,
+    6,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    1.456007518580173,
+    2.725140833938287,
+    1.270597865700248,
+    0.9515564952732429,
+    3.841797429450588,
+    1.5725693522296063,
+    2.7326922173824753,
+    1.0234450637277577,
+    3.9050758101227956,
+    5.3282627790612285
+  ],
+  "probe_seconds": 0.5514455419033766,
+  "preparation_seconds": 0.009083409793674946,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Marsilea",
+      "token_ids": [
+        44,
+        1561,
+        457,
+        64,
+        151645
+      ],
+      "input_tokens": 780,
+      "output_tokens": 5,
+      "seconds": 0.4111486291512847,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Marsilea",
+      "token_ids": [
+        44,
+        1561,
+        457,
+        64,
+        151645
+      ],
+      "input_tokens": 1863,
+      "output_tokens": 5,
+      "seconds": 0.6907619796693325,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.6639533997513354
+}

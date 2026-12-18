@@ -1,0 +1,75 @@
+{
+  "id": "5a7a01b15542996c55b2dcd1",
+  "features": {
+    "bm25_max": 7.085483240710326,
+    "bm25_mean": 1.332658683026183,
+    "bm25_boundary_margin": 0.01454952652322905,
+    "bm25_kept_share": 0.8157318399258328,
+    "question_tokens": 14,
+    "context_tokens": 1190,
+    "filtered_context_tokens": 498,
+    "logit_entropy": 2.6682804673328064e-05,
+    "logit_max_probability": 0.9999980926513672,
+    "ae": 0.5539544075727463,
+    "mass_context": 0.1151336245238781,
+    "mass_kept": 0.0433714659884572
+  },
+  "kept": [
+    0,
+    2,
+    6,
+    8
+  ],
+  "bm25_scores": [
+    7.085483240710326,
+    0.4544800506645065,
+    1.5030138674631999,
+    0.4503672270677729,
+    0.36612918092107777,
+    0.36421603418352977,
+    0.4690295771877355,
+    0.4368494876964844,
+    1.8133945096195931,
+    0.3836236547476041
+  ],
+  "probe_seconds": 0.4449206478893757,
+  "preparation_seconds": 0.006455355789512396,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Alejandro Jodorowsky",
+      "token_ids": [
+        83483,
+        72059,
+        619,
+        48917,
+        4241,
+        7891,
+        151645
+      ],
+      "input_tokens": 1296,
+      "output_tokens": 7,
+      "seconds": 0.6451975591480732,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Philip Saville",
+      "token_ids": [
+        78644,
+        20079,
+        4517,
+        151645
+      ],
+      "input_tokens": 573,
+      "output_tokens": 4,
+      "seconds": 0.2758437357842922,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.3738240408711135
+}

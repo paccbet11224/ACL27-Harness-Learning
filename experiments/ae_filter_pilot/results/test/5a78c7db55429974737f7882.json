@@ -1,0 +1,74 @@
+{
+  "id": "5a78c7db55429974737f7882",
+  "features": {
+    "bm25_max": 8.205204527249162,
+    "bm25_mean": 4.009686519390438,
+    "bm25_boundary_margin": 0.8511573973752293,
+    "bm25_kept_share": 0.6197706447895063,
+    "question_tokens": 19,
+    "context_tokens": 1641,
+    "filtered_context_tokens": 588,
+    "logit_entropy": 0.0024357966613024473,
+    "logit_max_probability": 0.9997509121894836,
+    "ae": 0.4548032432794571,
+    "mass_context": 0.2161896787583828,
+    "mass_kept": 0.15560616925358772
+  },
+  "kept": [
+    0,
+    3,
+    5,
+    9
+  ],
+  "bm25_scores": [
+    6.726064405900641,
+    2.273972692723841,
+    2.706666343087989,
+    8.205204527249162,
+    3.1227127421412377,
+    4.548354214515097,
+    1.5304589553807209,
+    1.9149976481666964,
+    3.6971968171398677,
+    5.3712368475991275
+  ],
+  "probe_seconds": 0.5384761462919414,
+  "preparation_seconds": 0.008321611676365137,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Christina Ricci",
+      "token_ids": [
+        19315,
+        2210,
+        32552,
+        5855,
+        151645
+      ],
+      "input_tokens": 1752,
+      "output_tokens": 5,
+      "seconds": 0.6748038828372955,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Christina Ricci",
+      "token_ids": [
+        19315,
+        2210,
+        32552,
+        5855,
+        151645
+      ],
+      "input_tokens": 669,
+      "output_tokens": 5,
+      "seconds": 0.3726356839761138,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.595719666685909
+}

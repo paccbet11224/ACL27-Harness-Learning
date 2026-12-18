@@ -1,0 +1,70 @@
+{
+  "id": "5ac248775542994d76dccf08",
+  "features": {
+    "bm25_max": 8.228219556074615,
+    "bm25_mean": 5.637595729890696,
+    "bm25_boundary_margin": 0.2362072022495676,
+    "bm25_kept_share": 0.4899283064489209,
+    "question_tokens": 25,
+    "context_tokens": 1236,
+    "filtered_context_tokens": 562,
+    "logit_entropy": 2.7659991630457625e-08,
+    "logit_max_probability": 1.0,
+    "ae": 0.5459701791405678,
+    "mass_context": 0.16975784674286842,
+    "mass_kept": 0.06844868790358305
+  },
+  "kept": [
+    0,
+    3,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    7.28167569612637,
+    5.345545711944201,
+    5.370971130070039,
+    6.503103699369573,
+    4.718901517475237,
+    4.426503913221828,
+    4.466574201821021,
+    4.427283540484467,
+    8.228219556074615,
+    5.607178332319607
+  ],
+  "probe_seconds": 0.43993236497044563,
+  "preparation_seconds": 0.006750854197889566,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Paul Wesley",
+      "token_ids": [
+        25300,
+        57606,
+        151645
+      ],
+      "input_tokens": 1353,
+      "output_tokens": 3,
+      "seconds": 0.5099007980898023,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Paul Wesley",
+      "token_ids": [
+        25300,
+        57606,
+        151645
+      ],
+      "input_tokens": 649,
+      "output_tokens": 3,
+      "seconds": 0.31219096342101693,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.2700814441777766
+}

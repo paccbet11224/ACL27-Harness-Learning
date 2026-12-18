@@ -1,0 +1,72 @@
+{
+  "id": "5a7dc2185542990b8f503a7b",
+  "features": {
+    "bm25_max": 7.37080329280115,
+    "bm25_mean": 3.3224751697159314,
+    "bm25_boundary_margin": 0.08590909811917502,
+    "bm25_kept_share": 0.619461352308611,
+    "question_tokens": 35,
+    "context_tokens": 1198,
+    "filtered_context_tokens": 542,
+    "logit_entropy": 2.7918670753024344e-07,
+    "logit_max_probability": 1.0,
+    "ae": 0.46529363095760345,
+    "mass_context": 0.1335627529770136,
+    "mass_kept": 0.10279600042849779
+  },
+  "kept": [
+    0,
+    6,
+    7,
+    8
+  ],
+  "bm25_scores": [
+    6.217213042670961,
+    1.1584299439154429,
+    2.76959397822136,
+    2.4164665211917615,
+    1.2641712179767821,
+    2.434423249298021,
+    4.1379302046274775,
+    2.855503076340535,
+    7.37080329280115,
+    2.6002171701158194
+  ],
+  "probe_seconds": 0.43796765292063355,
+  "preparation_seconds": 0.006286498159170151,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Travis County",
+      "token_ids": [
+        1282,
+        22354,
+        6272,
+        151645
+      ],
+      "input_tokens": 638,
+      "output_tokens": 4,
+      "seconds": 0.27686419896781445,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Travis County",
+      "token_ids": [
+        1282,
+        22354,
+        6272,
+        151645
+      ],
+      "input_tokens": 1325,
+      "output_tokens": 4,
+      "seconds": 0.5363701330497861,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.2587457969784737
+}

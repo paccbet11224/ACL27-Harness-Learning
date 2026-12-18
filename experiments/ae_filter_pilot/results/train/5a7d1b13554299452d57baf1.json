@@ -1,0 +1,78 @@
+{
+  "id": "5a7d1b13554299452d57baf1",
+  "features": {
+    "bm25_max": 8.111265301283408,
+    "bm25_mean": 3.6088895814859767,
+    "bm25_boundary_margin": 0.7141130088742176,
+    "bm25_kept_share": 0.6423275990699074,
+    "question_tokens": 20,
+    "context_tokens": 1342,
+    "filtered_context_tokens": 644,
+    "logit_entropy": 1.0661138105660939e-07,
+    "logit_max_probability": 1.0,
+    "ae": 0.7410211563110352,
+    "mass_context": 0.09133392944931984,
+    "mass_kept": 0.0327649274840951
+  },
+  "kept": [
+    1,
+    4,
+    5,
+    7
+  ],
+  "bm25_scores": [
+    2.542621388037553,
+    5.688761349159493,
+    3.3189680912886987,
+    2.249078920533859,
+    5.347786051237087,
+    8.111265301283408,
+    1.274305027162683,
+    4.033081100162916,
+    1.665432836717673,
+    1.8575957492763955
+  ],
+  "probe_seconds": 0.4710778100416064,
+  "preparation_seconds": 0.007577449083328247,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Nick Cave and the Bad Seeds",
+      "token_ids": [
+        30356,
+        49392,
+        323,
+        279,
+        11461,
+        72989,
+        151645
+      ],
+      "input_tokens": 725,
+      "output_tokens": 7,
+      "seconds": 0.45236371783539653,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Nick Cave and the Bad Seeds",
+      "token_ids": [
+        30356,
+        49392,
+        323,
+        279,
+        11461,
+        72989,
+        151645
+      ],
+      "input_tokens": 1454,
+      "output_tokens": 7,
+      "seconds": 0.6685738237574697,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.6010989639908075
+}

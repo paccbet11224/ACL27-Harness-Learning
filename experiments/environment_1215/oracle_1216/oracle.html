@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>个性化 Harness 的收益有多大</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f4f1;color:#18363e;margin:0;font:15px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1080px;padding:35px 28px;margin:auto}
+small,.hint{font-size:13px;color:#4c676c}.top{display:flex;align-items:center;justify-content:space-between;color:#396262;font-size:12px;letter-spacing:1px}h1{font-size:clamp(24px,4vw,36px);line-height:1.4;margin:14px 0 8px}h2{font-size:20px;margin:0 0 8px}p{margin:4px 0 12px}article{background:#fff;border:1px solid #d7e0dd;border-radius:14px;padding:23px;margin:19px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}button{border:1px solid #a0bab7;border-radius:8px;padding:8px 12px;cursor:pointer;background:#fff;color:#27414a;font-size:14px}button.active{background:#12594f;color:white}button:hover{border-color:#193c38}input{width:100%;accent-color:#187365}.big{font-size:42px;font-weight:700;letter-spacing:-1.5px;line-height:1.4}.row{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}.bar{display:grid;grid-template-columns:65px 1fr 65px;gap:10px;align-items:center;height:35px}.bar span:last-child{text-align:right}.line{height:18px;position:relative;background:linear-gradient(90deg,#f5f6f5 49.7%,#95aca8 50%,#f5f6f5 50.3%);border-radius:4px}.fill{position:absolute;height:100%;border-radius:3px}.scroll{overflow:auto}table{border-spacing:4px;width:100%;font-size:14px;text-align:center;white-space:nowrap}td,th{padding:9px 6px;border-radius:6px}th:first-child{text-align:left}td.sel{box-shadow:inset 0 0 0 2px #0c5150}td.best{font-weight:800;text-decoration:underline;text-underline-offset:3px}tr:last-child{font-weight:700}hr{border:none;border-top:1px solid #dfebe7;margin:12px 0}strong{color:#124b47}.neg{color:#a33d25}.teal{color:#0a6a60}.numbers{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}.numbers b{display:block;font-size:23px;color:#163a47}footer{padding:3px 2px 25px} @media(max-width:720px){.grid{grid-template-columns:1fr;gap:14px}main{padding:20px 12px}article{padding:16px}td,th{padding:6px 4px}table{font-size:13px}}
+</style>
+<main>
+<div class="top"><b>HARNESS · ORACLE GAP</b><span>2026.12.16　/　独立验证</span></div>
+<h1>个性化配置能多答对多少题？</h1>
+<p>4 个模型　·　8 档配置　·　WikiSQL → MySQL 适配　·　3 次运行</p>
+<article>
+<h2>01　换到新题后，个性化带来了多少收益？</h2>
+<p class="hint">480 张新表，每类 80 张。两边都用开发集选配置，比较对象固定为 R1110。下方只调整任务比例，模型配置保持不变。</p>
+<div class="grid">
+<section>
+<div class="row"><button id="eq">六类等权</button><button id="source">按题源比例</button><button id="agg">四类数值聚合</button></div>
+<div class="big" id="score" aria-live="polite"></div><div id="interval"></div>
+<hr><label for="weight">四类数值聚合占比　<b id="ratio"></b></label>
+<input id="weight" type="range" min="0" max="100" step="0.1" value="66.7">
+<div class="hint" id="caption"></div>
+</section>
+<section><b>逐题型收益</b> <small>　单位为百分点</small><div id="bars"></div><small>普通查询与计数任务拉低了总体收益。按题源比例时，普通查询约占 79%。</small></section>
+</div></article>
+<article><h2>02　能预知每个模型的最优配置时，空间有多大？</h2>
+<p class="hint">单看上面 480 张表中完成全部交叉实验的 96 张，六类等权。以下结果不随滑块变化。</p>
+<div class="numbers"><div>最强共享 101<b>63.37%</b></div><div>开发选定的个性化<b>67.45%</b></div><div>事后逐模型最优<b>69.18%</b></div><div>表观 Oracle Gap<b>+5.82 点</b></div></div>
+<div class="scroll"><table id="heat"></table></div>
+<p class="hint">单元格为成功率（%）。深色边框为开发选择，下划线为该行最高。000 到 111 的三位依次控制工具说明、系统说明、结构卡片。R 两档为含格式补救的历史强对照。</p>
+<p>开发选配领先测试最强共享 <strong>4.08 点</strong>，对八档同时比较的单侧 95% 下界为 −1.22 点。事后选优会放大空间，尚无法可靠证明总体优势超出所有共享方案。</p>
+</article>
+<article><h2>03　反转能否复现？</h2>
+<p>42 对单组件比较中，开发集有 19 对方向相反，12 对在新表上仍保持原方向，Holm 校正后 0 对显著。</p>
+<p>从 101 开启系统说明至 111，Qwen2.5-3B <b class="teal">+13.19 点</b>，Qwen3-8B <b class="neg">−10.42 点</b>，三轮均保持方向。开发中同样显眼的 Qwen3-4B 和 Hermes 组合未复现，确认时两者均为 −1.74 点。</p></article>
+<footer class="hint">每题的三轮先求均值，再按表做配对分析。主比较的置信区间通过分层重采样计算。交互示例属于敏感性分析。结论限于已测试的模型、量化、任务与配置。没有在未见模型上评估画像推荐。</footer>
+</main>
+<script>
+const data={"labels": ["AVG", "SUM", "MAX", "MIN", "COUNT", "select"], "models": ["Qwen2.5-3B", "Qwen3-4B", "Qwen3-8B", "Hermes-3-8B"], "arms": ["000", "100", "001", "101", "011", "111", "R1110", "R1111"], "x": [[45.833333333333336, 48.958333333333336, 44.09722222222223, 38.19444444444444, 45.48611111111112, 51.38888888888889, 49.65277777777777, 55.90277777777777], [57.29166666666666, 63.19444444444444, 78.81944444444441, 77.08333333333331, 79.16666666666666, 75.3472222222222, 69.44444444444441, 68.40277777777777], [74.65277777777777, 76.7361111111111, 76.04166666666664, 73.26388888888886, 65.97222222222221, 62.84722222222221, 66.31944444444443, 63.54166666666665], [3.8194444444444446, 38.54166666666667, 17.36111111111111, 64.93055555555554, 13.888888888888888, 63.19444444444444, 60.06944444444444, 61.11111111111111]], "k": [6, 4, 2, 3], "w": [0.018154761904761906, 0.019146825396825398, 0.03878968253968254, 0.03799603174603174, 0.09781746031746032, 0.7880952380952381], "z": [[0.0, -0.8333333333333337, 14.583333333333332, 12.499999999999996], [0.0, 8.75, 15.0, 12.916666666666671], [0.0, 11.25, 7.916666666666666, 9.583333333333334], [0.0, 9.583333333333336, 6.666666666666668, 17.083333333333332], [0.0, -14.166666666666666, -3.3333333333333335, -10.416666666666668], [0.0, 1.2500000000000002, 2.083333333333333, -8.75]], "var": [3.861061664908579, 8.891526019690577, 7.334382691631504, 4.922644163150492, 8.184857375175806, 4.097304632559775]};
+const el=id=>document.getElementById(id);
+const mean=x=>x.reduce((a,b)=>a+b,0)/x.length;
+const sign=x=>(x>0?'+':'')+x.toFixed(2).replace('-','−');
+const gain=data.z.map(mean);
+el('bars').innerHTML=gain.map((x,i)=>'<div class="bar"><span>'+data.labels[i]+'</span><div class="line"><div class="fill" style="left:'+Math.min(50,50+5*x)+'%;width:'+Math.abs(5*x)+'%;background:'+(x>=0?'#178573':'#bb5d39')+'"></div></div><span>'+sign(x)+'</span></div>').join('');
+function show(mode,v){
+ const w=mode==='source'?data.w:[v/4,v/4,v/4,v/4,(1-v)/2,(1-v)/2];
+ const a=gain.reduce((s,x,i)=>s+x*w[i],0),se=Math.sqrt(data.var.reduce((s,x,i)=>s+x*w[i]*w[i],0));
+ let q=w.slice(0,4).reduce((x,y)=>x+y),ci=[a-1.96*se,a+1.96*se],name='正态近似 95% 区间';
+ if(mode==='eq'||mode==='source'){ci=mode==='eq'?[1.823,5.799]:[-4.096,2.252];name='分层重采样 95% 区间'}
+ el('ratio').textContent=(100*q).toFixed(1)+'%';el('weight').value=100*q;
+ el('score').className='big '+(a>=0?'teal':'neg');el('score').textContent=sign(a)+' 个百分点';
+ el('interval').textContent=name+' ['+sign(ci[0])+', '+sign(ci[1])+']';
+ el('caption').textContent=mode==='source'?'当前采用通过第一轮筛选的 test 题型占比。移动滑块会改为组内等权。':'数值聚合四类组内等权，其余权重由 COUNT 和普通查询均分。';
+ ['eq','source','agg'].forEach(x=>el(x).classList.toggle('active',x===mode));
+}
+el('eq').onclick=()=>show('eq',2/3);el('source').onclick=()=>show('source');el('agg').onclick=()=>show('agg',1);el('weight').oninput=e=>show('custom',e.target.value/100);
+show('eq',2/3);
+const tab=data.x.concat([data.arms.map((_,j)=>mean(data.x.map(q=>q[j])))]);
+el('heat').innerHTML='<tr><th>模型</th>'+data.arms.map(m=>'<th>'+m+'</th>').join('')+'</tr>'+tab.map((r,i)=>'<tr><th>'+(data.models[i]||'等权平均')+'</th>'+r.map((x,j)=>'<td class="'+(data.k[i]===j?'sel ':'')+(x===Math.max(...r)?'best':'')+'" style="background:rgba(27,140,121,'+x*.0046+')">'+x.toFixed(2)+'</td>').join('')+'</tr>').join('');
+</script></html>

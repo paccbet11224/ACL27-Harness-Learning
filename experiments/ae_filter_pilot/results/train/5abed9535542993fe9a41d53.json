@@ -1,0 +1,78 @@
+{
+  "id": "5abed9535542993fe9a41d53",
+  "features": {
+    "bm25_max": 12.203420761605031,
+    "bm25_mean": 3.8319667668089656,
+    "bm25_boundary_margin": 0.842806143852556,
+    "bm25_kept_share": 0.7001786292107355,
+    "question_tokens": 18,
+    "context_tokens": 1547,
+    "filtered_context_tokens": 738,
+    "logit_entropy": 3.269651438486676e-09,
+    "logit_max_probability": 1.0,
+    "ae": 0.5086718201637268,
+    "mass_context": 0.16298202238976955,
+    "mass_kept": 0.12171875033527613
+  },
+  "kept": [
+    1,
+    3,
+    4,
+    8
+  ],
+  "bm25_scores": [
+    2.350585264328335,
+    3.783776817067189,
+    1.8604226414142042,
+    3.193391408180891,
+    12.203420761605031,
+    2.0816145402633284,
+    2.178459497738482,
+    0.8882497499961584,
+    7.650023392800846,
+    2.1297235946951942
+  ],
+  "probe_seconds": 0.4845584533177316,
+  "preparation_seconds": 0.008478434756398201,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Yom Tov Samia",
+      "token_ids": [
+        56,
+        316,
+        350,
+        859,
+        8224,
+        685,
+        151645
+      ],
+      "input_tokens": 817,
+      "output_tokens": 7,
+      "seconds": 0.4783026813529432,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Yom Tov Samia",
+      "token_ids": [
+        56,
+        316,
+        350,
+        859,
+        8224,
+        685,
+        151645
+      ],
+      "input_tokens": 1657,
+      "output_tokens": 7,
+      "seconds": 0.6917216959409416,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.6645841877907515
+}

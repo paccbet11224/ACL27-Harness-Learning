@@ -1,0 +1,5 @@
+model,y,normalized,submitted,zero_sql,no_native,malformed,clipped,overflow,limit,fixed,prompt,completion,turns,elapsed
+Hermes-3-Llama-3.1-8B,166,177,372,0,0,0,0,0,12,0,1652033,66632,1151,6405.266
+Qwen2.5-3B-Instruct,205,205,315,31,25,56,61,20,49,32,5234701,628873,1800,61888.667
+Qwen3-4B,266,266,359,1,0,1,0,0,25,7,1737808,62705,1356,4541.534
+Qwen3-8B,281,281,376,0,0,1,0,0,8,0,1141238,43752,1030,4063.864

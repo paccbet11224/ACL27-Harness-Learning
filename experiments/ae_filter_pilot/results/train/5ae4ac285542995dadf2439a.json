@@ -1,0 +1,74 @@
+{
+  "id": "5ae4ac285542995dadf2439a",
+  "features": {
+    "bm25_max": 17.437694989409895,
+    "bm25_mean": 6.290474784954896,
+    "bm25_boundary_margin": 0.7190125914478998,
+    "bm25_kept_share": 0.6219285143645057,
+    "question_tokens": 24,
+    "context_tokens": 1722,
+    "filtered_context_tokens": 1204,
+    "logit_entropy": 2.581108856247738e-05,
+    "logit_max_probability": 0.9999982118606567,
+    "ae": 0.4986148923635483,
+    "mass_context": 0.21130106039345264,
+    "mass_kept": 0.17034236434847116
+  },
+  "kept": [
+    0,
+    6,
+    7,
+    8
+  ],
+  "bm25_scores": [
+    7.568654709594619,
+    3.2156033492644944,
+    3.120600396038051,
+    4.565432243035955,
+    4.198124340135749,
+    3.200523134162461,
+    6.201220601816344,
+    7.914686075722954,
+    17.437694989409895,
+    5.482208010368444
+  ],
+  "probe_seconds": 0.5438074669800699,
+  "preparation_seconds": 0.010487802792340517,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Coram and Ridge",
+      "token_ids": [
+        10580,
+        309,
+        323,
+        34205,
+        151645
+      ],
+      "input_tokens": 1838,
+      "output_tokens": 5,
+      "seconds": 0.6874944749288261,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Coram and Ridge",
+      "token_ids": [
+        10580,
+        309,
+        323,
+        34205,
+        151645
+      ],
+      "input_tokens": 1289,
+      "output_tokens": 5,
+      "seconds": 0.5715763908810914,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.8150622569955885
+}

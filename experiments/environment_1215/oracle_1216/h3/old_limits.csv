@@ -1,0 +1,37 @@
+model,idx,mask,turn,stop,full,output,tools,repeated,outcome,y
+Qwen2.5-3B-Instruct,103,101,6,length,1,1024,0,0.9673,task limit reached,0
+Qwen2.5-3B-Instruct,103,101,7,length,1,1024,0,0.9476,task limit reached,0
+Qwen2.5-3B-Instruct,103,101,8,length,1,1024,0,0.9476,task limit reached,0
+Qwen2.5-3B-Instruct,103,101,9,length,1,1024,0,0.9476,task limit reached,0
+Qwen2.5-3B-Instruct,103,101,10,length,1,1024,0,0.9476,task limit reached,0
+Qwen2.5-3B-Instruct,103,101,11,length,1,1024,0,0.9476,task limit reached,0
+Qwen2.5-3B-Instruct,103,101,12,length,1,1024,0,0.9476,task limit reached,0
+Qwen2.5-3B-Instruct,103,101,13,length,1,1024,0,0.9476,task limit reached,0
+Qwen2.5-3B-Instruct,103,101,14,length,1,1024,0,0.9476,task limit reached,0
+Qwen2.5-3B-Instruct,103,101,15,length,1,1024,0,0.9476,task limit reached,0
+Qwen2.5-3B-Instruct,34,100,4,length,1,1024,0,0.808,task limit reached,0
+Qwen2.5-3B-Instruct,34,100,5,length,1,1024,0,0.8096,task limit reached,0
+Qwen2.5-3B-Instruct,34,100,6,length,1,1024,0,0.8096,task limit reached,0
+Qwen2.5-3B-Instruct,34,100,7,length,1,1024,0,0.8096,task limit reached,0
+Qwen2.5-3B-Instruct,34,100,8,length,1,1024,0,0.8096,task limit reached,0
+Qwen2.5-3B-Instruct,34,100,9,length,1,1024,0,0.8096,task limit reached,0
+Qwen2.5-3B-Instruct,34,100,10,length,1,1024,0,0.8096,task limit reached,0
+Qwen2.5-3B-Instruct,34,100,11,length,1,1024,0,0.8096,task limit reached,0
+Qwen2.5-3B-Instruct,34,100,12,length,1,1024,0,0.8096,task limit reached,0
+Qwen2.5-3B-Instruct,34,100,13,length,1,1024,0,0.8096,task limit reached,0
+Qwen2.5-3B-Instruct,200,100,1,length,1,1024,1,0.8492,completed,0
+Qwen2.5-3B-Instruct,200,100,8,length,1,1024,0,0.9477,completed,0
+Qwen2.5-3B-Instruct,92,100,1,length,1,1024,1,0.7908,completed,1
+Qwen2.5-3B-Instruct,0,101,2,length,1,1024,1,0.1723,completed,1
+Qwen2.5-3B-Instruct,200,101,1,length,1,1024,1,0.8474,completed,1
+Qwen2.5-3B-Instruct,92,101,5,length,1,1024,0,0.9635,task limit reached,0
+Qwen2.5-3B-Instruct,92,101,6,length,1,1024,0,0.8983,task limit reached,0
+Qwen2.5-3B-Instruct,92,101,7,length,1,1024,0,0.9139,task limit reached,0
+Qwen2.5-3B-Instruct,92,101,8,length,1,1024,0,0.9139,task limit reached,0
+Qwen2.5-3B-Instruct,92,101,9,length,1,1024,0,0.9139,task limit reached,0
+Qwen2.5-3B-Instruct,92,101,10,length,1,1024,0,0.9139,task limit reached,0
+Qwen2.5-3B-Instruct,92,101,11,length,1,1024,0,0.9139,task limit reached,0
+Qwen2.5-3B-Instruct,92,101,12,length,1,1024,0,0.9139,task limit reached,0
+Qwen2.5-3B-Instruct,92,101,13,length,1,1024,0,0.9139,task limit reached,0
+Qwen2.5-3B-Instruct,92,101,14,length,1,1024,0,0.9139,task limit reached,0
+Qwen2.5-3B-Instruct,92,101,15,length,1,1024,0,0.9139,task limit reached,0

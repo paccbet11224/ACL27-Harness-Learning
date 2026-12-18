@@ -1,0 +1,74 @@
+{
+  "id": "5a90bb4e55429916514e7536",
+  "features": {
+    "bm25_max": 7.8666505377282565,
+    "bm25_mean": 1.8382660870612408,
+    "bm25_boundary_margin": 0.05430911946263062,
+    "bm25_kept_share": 0.7360381630103521,
+    "question_tokens": 12,
+    "context_tokens": 706,
+    "filtered_context_tokens": 311,
+    "logit_entropy": 2.7847450907725335e-12,
+    "logit_max_probability": 1.0,
+    "ae": 0.5133244767785072,
+    "mass_context": 0.08888987638056278,
+    "mass_kept": 0.04556256998330355
+  },
+  "kept": [
+    0,
+    1,
+    2,
+    9
+  ],
+  "bm25_scores": [
+    7.8666505377282565,
+    2.591512292863111,
+    1.3798101430989393,
+    0.8230602178646831,
+    1.3255010236363087,
+    0.32432211584277876,
+    0.33272908313133004,
+    1.0780556332552336,
+    0.968652858434238,
+    1.6923669647575295
+  ],
+  "probe_seconds": 0.2833222607150674,
+  "preparation_seconds": 0.004253491759300232,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "1927",
+      "token_ids": [
+        16,
+        24,
+        17,
+        22,
+        151645
+      ],
+      "input_tokens": 385,
+      "output_tokens": 5,
+      "seconds": 0.27689984906464815,
+      "truncated": false
+    },
+    "h0": {
+      "text": "1927",
+      "token_ids": [
+        16,
+        24,
+        17,
+        22,
+        151645
+      ],
+      "input_tokens": 810,
+      "output_tokens": 5,
+      "seconds": 0.4088912480510771,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 0.9745446559973061
+}

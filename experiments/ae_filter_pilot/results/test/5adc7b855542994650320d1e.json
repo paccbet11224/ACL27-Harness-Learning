@@ -1,0 +1,72 @@
+{
+  "id": "5adc7b855542994650320d1e",
+  "features": {
+    "bm25_max": 5.081097427324792,
+    "bm25_mean": 3.2756188210289827,
+    "bm25_boundary_margin": 0.6411720500240223,
+    "bm25_kept_share": 0.5496970849940693,
+    "question_tokens": 18,
+    "context_tokens": 1220,
+    "filtered_context_tokens": 393,
+    "logit_entropy": 1.690139129095769e-06,
+    "logit_max_probability": 1.0,
+    "ae": 0.4934842586517334,
+    "mass_context": 0.15681816451251507,
+    "mass_kept": 0.07498150784522295
+  },
+  "kept": [
+    0,
+    1,
+    3,
+    6
+  ],
+  "bm25_scores": [
+    4.069271641639412,
+    4.580155237881468,
+    2.1440317702603626,
+    4.275456867867746,
+    3.42809959161539,
+    1.6956923381170894,
+    5.081097427324792,
+    2.679358565808943,
+    2.497574488691351,
+    2.305450281083269
+  ],
+  "probe_seconds": 0.43897391483187675,
+  "preparation_seconds": 0.006143674254417419,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Wayne County",
+      "token_ids": [
+        35054,
+        811,
+        6272,
+        151645
+      ],
+      "input_tokens": 472,
+      "output_tokens": 4,
+      "seconds": 0.2508396292105317,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Wayne County",
+      "token_ids": [
+        35054,
+        811,
+        6272,
+        151645
+      ],
+      "input_tokens": 1330,
+      "output_tokens": 4,
+      "seconds": 0.5373253081925213,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.2345272288657725
+}

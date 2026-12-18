@@ -1,0 +1,84 @@
+{
+  "id": "5ae347fb5542992e3233c368",
+  "features": {
+    "bm25_max": 9.673066579306404,
+    "bm25_mean": 5.145144164889915,
+    "bm25_boundary_margin": 0.42585509619308315,
+    "bm25_kept_share": 0.5230734448421076,
+    "question_tokens": 40,
+    "context_tokens": 1568,
+    "filtered_context_tokens": 537,
+    "logit_entropy": 2.5345121684949845e-05,
+    "logit_max_probability": 0.9999982118606567,
+    "ae": 0.4873289093375206,
+    "mass_context": 0.15093256160616875,
+    "mass_kept": 0.10795872565358877
+  },
+  "kept": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "bm25_scores": [
+    4.304710801753415,
+    4.842763330274669,
+    5.974597078106289,
+    5.856004000696369,
+    5.409215167273307,
+    9.673066579306404,
+    4.983360071080224,
+    4.186947338187151,
+    2.3306410756605467,
+    3.8901362065607747
+  ],
+  "probe_seconds": 0.525608372874558,
+  "preparation_seconds": 0.008001983631402254,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Chuck Schumer, defeating Al D'Amato",
+      "token_ids": [
+        93526,
+        64671,
+        11,
+        53116,
+        1674,
+        422,
+        6,
+        6091,
+        4330,
+        151645
+      ],
+      "input_tokens": 638,
+      "output_tokens": 10,
+      "seconds": 0.4760314542800188,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Chuck Schumer, defeating Al D'Amato",
+      "token_ids": [
+        93526,
+        64671,
+        11,
+        53116,
+        1674,
+        422,
+        6,
+        6091,
+        4330,
+        151645
+      ],
+      "input_tokens": 1700,
+      "output_tokens": 10,
+      "seconds": 0.8220353121869266,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.8330711498856544
+}

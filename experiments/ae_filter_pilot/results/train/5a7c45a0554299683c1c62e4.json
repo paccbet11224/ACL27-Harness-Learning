@@ -1,0 +1,70 @@
+{
+  "id": "5a7c45a0554299683c1c62e4",
+  "features": {
+    "bm25_max": 10.650682075736851,
+    "bm25_mean": 3.9836708215521965,
+    "bm25_boundary_margin": 0.11486477710645282,
+    "bm25_kept_share": 0.6968585373261276,
+    "question_tokens": 22,
+    "context_tokens": 870,
+    "filtered_context_tokens": 392,
+    "logit_entropy": 0.017470773309469223,
+    "logit_max_probability": 0.9975152015686035,
+    "ae": 0.48303549736738205,
+    "mass_context": 0.12401762045919895,
+    "mass_kept": 0.048575946129858494
+  },
+  "kept": [
+    0,
+    5,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    4.665096693294886,
+    2.9489947544929116,
+    1.5916053492338091,
+    1.8612465220642025,
+    1.1351166090290428,
+    9.380911918325271,
+    1.894725162196154,
+    2.644469599549474,
+    10.650682075736851,
+    3.0638595315993644
+  ],
+  "probe_seconds": 0.31246902188286185,
+  "preparation_seconds": 0.005549855064600706,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Ireland",
+      "token_ids": [
+        40,
+        86466,
+        151645
+      ],
+      "input_tokens": 985,
+      "output_tokens": 3,
+      "seconds": 0.37927134381607175,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Ireland",
+      "token_ids": [
+        40,
+        86466,
+        151645
+      ],
+      "input_tokens": 476,
+      "output_tokens": 3,
+      "seconds": 0.2228325423784554,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 0.9214513939805329
+}

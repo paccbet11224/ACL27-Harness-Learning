@@ -1,0 +1,78 @@
+{
+  "id": "5adc24aa5542994650320c8d",
+  "features": {
+    "bm25_max": 6.045679790280318,
+    "bm25_mean": 2.6240002205037154,
+    "bm25_boundary_margin": 0.18430041923824803,
+    "bm25_kept_share": 0.6089081738678741,
+    "question_tokens": 13,
+    "context_tokens": 1161,
+    "filtered_context_tokens": 410,
+    "logit_entropy": 5.0398541676793807e-14,
+    "logit_max_probability": 1.0,
+    "ae": 0.7606559097766876,
+    "mass_context": 0.07187745347619057,
+    "mass_kept": 0.029714811127632856
+  },
+  "kept": [
+    0,
+    3,
+    4,
+    8
+  ],
+  "bm25_scores": [
+    6.045679790280318,
+    2.4726857848931294,
+    0.7108217021605006,
+    3.679373800657317,
+    3.595712029889149,
+    1.9567042441257951,
+    2.0014917453276877,
+    1.580235347688102,
+    2.6569862041313774,
+    1.5403115558837759
+  ],
+  "probe_seconds": 0.35738625889644027,
+  "preparation_seconds": 0.0062470389530062675,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Jengish Chokusu",
+      "token_ids": [
+        41,
+        826,
+        812,
+        910,
+        562,
+        63868,
+        151645
+      ],
+      "input_tokens": 484,
+      "output_tokens": 7,
+      "seconds": 0.35897301184013486,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Jengish Chokusu",
+      "token_ids": [
+        41,
+        826,
+        812,
+        910,
+        562,
+        63868,
+        151645
+      ],
+      "input_tokens": 1266,
+      "output_tokens": 7,
+      "seconds": 0.5521009024232626,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.2763107349164784
+}

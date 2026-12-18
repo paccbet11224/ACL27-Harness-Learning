@@ -1,0 +1,74 @@
+{
+  "id": "5a88cf7e5542993b751ca85b",
+  "features": {
+    "bm25_max": 18.154480013280526,
+    "bm25_mean": 4.790890829765381,
+    "bm25_boundary_margin": 1.7685740737203446,
+    "bm25_kept_share": 0.7337548765329639,
+    "question_tokens": 24,
+    "context_tokens": 1688,
+    "filtered_context_tokens": 551,
+    "logit_entropy": 0.1389598399400711,
+    "logit_max_probability": 0.9699330925941467,
+    "ae": 0.5053006485104561,
+    "mass_context": 0.19651109911501408,
+    "mass_kept": 0.12520445231348276
+  },
+  "kept": [
+    0,
+    3,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    18.154480013280526,
+    1.278141418237278,
+    2.9811411509604064,
+    4.809963754637128,
+    2.995733672660972,
+    1.9606288141284762,
+    1.4742165773027915,
+    2.065651571589833,
+    7.424643578475087,
+    4.764307746381316
+  ],
+  "probe_seconds": 0.548666903283447,
+  "preparation_seconds": 0.008246138226240873,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Stephen T. Kay",
+      "token_ids": [
+        53824,
+        350,
+        13,
+        30145,
+        151645
+      ],
+      "input_tokens": 637,
+      "output_tokens": 5,
+      "seconds": 0.30987842893227935,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Stephen T. Kay",
+      "token_ids": [
+        53824,
+        350,
+        13,
+        30145,
+        151645
+      ],
+      "input_tokens": 1804,
+      "output_tokens": 5,
+      "seconds": 0.678224038798362,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.546547094359994
+}

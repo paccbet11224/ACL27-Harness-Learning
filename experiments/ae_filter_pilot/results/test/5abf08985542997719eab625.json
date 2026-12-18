@@ -1,0 +1,70 @@
+{
+  "id": "5abf08985542997719eab625",
+  "features": {
+    "bm25_max": 6.947309569599798,
+    "bm25_mean": 3.099265570580285,
+    "bm25_boundary_margin": 0.34653400504204246,
+    "bm25_kept_share": 0.6469872788421148,
+    "question_tokens": 12,
+    "context_tokens": 971,
+    "filtered_context_tokens": 484,
+    "logit_entropy": 1.0175448039717594e-08,
+    "logit_max_probability": 1.0,
+    "ae": 0.5448383837938309,
+    "mass_context": 0.13935871794819832,
+    "mass_kept": 0.047567679081112146
+  },
+  "kept": [
+    3,
+    4,
+    6,
+    7
+  ],
+  "bm25_scores": [
+    1.2044106657400302,
+    3.3079843754355966,
+    1.198018919957998,
+    5.292325709443432,
+    3.917771034373406,
+    3.547913660729253,
+    3.8944476657712954,
+    6.947309569599798,
+    0.7304069425265235,
+    0.952067162225517
+  ],
+  "probe_seconds": 0.34020985616371036,
+  "preparation_seconds": 0.006078794132918119,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Magic Dirt",
+      "token_ids": [
+        43538,
+        86319,
+        151645
+      ],
+      "input_tokens": 557,
+      "output_tokens": 3,
+      "seconds": 0.24233411205932498,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Magic Dirt",
+      "token_ids": [
+        43538,
+        86319,
+        151645
+      ],
+      "input_tokens": 1075,
+      "output_tokens": 3,
+      "seconds": 0.4076660550199449,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 0.9975477820262313
+}

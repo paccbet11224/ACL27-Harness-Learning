@@ -1,0 +1,70 @@
+{
+  "id": "5a7f81425542992097ad2f8e",
+  "features": {
+    "bm25_max": 9.384467647478084,
+    "bm25_mean": 5.268326833741071,
+    "bm25_boundary_margin": 0.048041625452596826,
+    "bm25_kept_share": 0.5112853700787007,
+    "question_tokens": 20,
+    "context_tokens": 1593,
+    "filtered_context_tokens": 570,
+    "logit_entropy": 3.828797900951031e-07,
+    "logit_max_probability": 1.0,
+    "ae": 0.509501725435257,
+    "mass_context": 0.11786309070885181,
+    "mass_kept": 0.08300949959084392
+  },
+  "kept": [
+    0,
+    2,
+    3,
+    4
+  ],
+  "bm25_scores": [
+    6.155318780501806,
+    5.61637694869832,
+    9.384467647478084,
+    5.731979346717722,
+    5.6644185741509165,
+    3.3358342500591402,
+    3.2628330913780053,
+    4.946016067083314,
+    3.964360686177041,
+    4.621662945166362
+  ],
+  "probe_seconds": 0.528751912061125,
+  "preparation_seconds": 0.008396067656576633,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Mean Girls",
+      "token_ids": [
+        18783,
+        20065,
+        151645
+      ],
+      "input_tokens": 651,
+      "output_tokens": 3,
+      "seconds": 0.3123281830921769,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Mean Girls",
+      "token_ids": [
+        18783,
+        20065,
+        151645
+      ],
+      "input_tokens": 1706,
+      "output_tokens": 3,
+      "seconds": 0.5896911518648267,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.4406261597760022
+}

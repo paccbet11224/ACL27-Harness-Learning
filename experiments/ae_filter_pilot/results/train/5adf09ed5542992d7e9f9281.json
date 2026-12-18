@@ -1,0 +1,74 @@
+{
+  "id": "5adf09ed5542992d7e9f9281",
+  "features": {
+    "bm25_max": 12.208483772346336,
+    "bm25_mean": 4.256490825259259,
+    "bm25_boundary_margin": 1.2431669200854318,
+    "bm25_kept_share": 0.6741107414145906,
+    "question_tokens": 19,
+    "context_tokens": 2107,
+    "filtered_context_tokens": 966,
+    "logit_entropy": 8.710777876785869e-09,
+    "logit_max_probability": 1.0,
+    "ae": 0.4897684156894684,
+    "mass_context": 0.1620853655040264,
+    "mass_kept": 0.13709214702248573
+  },
+  "kept": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "bm25_scores": [
+    12.208483772346336,
+    5.363675670376926,
+    6.7844344361496685,
+    4.336867981526286,
+    1.350814704482217,
+    1.0499794188556548,
+    3.093701061440854,
+    2.594447730112109,
+    2.9285965043973703,
+    2.853906972905163
+  ],
+  "probe_seconds": 0.6537010623142123,
+  "preparation_seconds": 0.010059773921966553,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Moose Krause",
+      "token_ids": [
+        44,
+        13752,
+        61067,
+        810,
+        151645
+      ],
+      "input_tokens": 2218,
+      "output_tokens": 5,
+      "seconds": 0.7941000889986753,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Moose Krause",
+      "token_ids": [
+        44,
+        13752,
+        61067,
+        810,
+        151645
+      ],
+      "input_tokens": 1046,
+      "output_tokens": 5,
+      "seconds": 0.47029397916048765,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.9298897963017225
+}

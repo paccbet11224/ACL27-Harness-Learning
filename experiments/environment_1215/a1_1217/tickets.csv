@@ -1,0 +1,2017 @@
+model,a,b,strong,method,task,n,ids
+Qwen2.5-3B-Instruct,000,100,0.0,transfer,AVG,3,1 2 3
+Qwen2.5-3B-Instruct,000,100,0.0,transfer,SUM,1,15
+Qwen2.5-3B-Instruct,000,100,0.0,transfer,MAX,2,22 23
+Qwen2.5-3B-Instruct,000,100,0.0,transfer,MIN,6,24 26 27 28 29 30
+Qwen2.5-3B-Instruct,000,100,0.0,transfer,COUNT,1,34
+Qwen2.5-3B-Instruct,000,100,0.0,transfer,select,1,43
+Qwen2.5-3B-Instruct,000,100,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,000,100,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,000,100,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,000,100,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,000,100,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,000,100,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,000,100,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,000,100,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,000,100,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,000,100,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,000,100,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,000,100,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,000,001,0.0,transfer,AVG,3,4 6 7
+Qwen2.5-3B-Instruct,000,001,0.0,transfer,SUM,2,8 11
+Qwen2.5-3B-Instruct,000,001,0.0,transfer,MAX,2,17 22
+Qwen2.5-3B-Instruct,000,001,0.0,transfer,MIN,1,27
+Qwen2.5-3B-Instruct,000,001,0.0,transfer,COUNT,1,34
+Qwen2.5-3B-Instruct,000,001,0.0,transfer,select,2,41 42
+Qwen2.5-3B-Instruct,000,001,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,000,001,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,000,001,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,000,001,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,000,001,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,000,001,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,000,001,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,000,001,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,000,001,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,000,001,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,000,001,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,000,001,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,000,101,0.0,transfer,AVG,1,6
+Qwen2.5-3B-Instruct,000,101,0.0,transfer,SUM,1,8
+Qwen2.5-3B-Instruct,000,101,0.0,transfer,MAX,1,22
+Qwen2.5-3B-Instruct,000,101,0.0,transfer,MIN,1,27
+Qwen2.5-3B-Instruct,000,101,0.0,transfer,COUNT,5,32 34 36 37 38
+Qwen2.5-3B-Instruct,000,101,0.0,transfer,select,2,43 47
+Qwen2.5-3B-Instruct,000,101,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,000,101,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,000,101,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,000,101,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,000,101,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,000,101,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,000,101,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,000,101,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,000,101,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,000,101,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,000,101,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,000,101,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,000,011,0.0,transfer,AVG,4,0 4 6 7
+Qwen2.5-3B-Instruct,000,011,0.0,transfer,SUM,1,11
+Qwen2.5-3B-Instruct,000,011,0.0,transfer,MAX,1,22
+Qwen2.5-3B-Instruct,000,011,0.0,transfer,MIN,1,24
+Qwen2.5-3B-Instruct,000,011,0.0,transfer,COUNT,3,32 34 38
+Qwen2.5-3B-Instruct,000,011,0.0,transfer,select,1,41
+Qwen2.5-3B-Instruct,000,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,000,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,000,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,000,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,000,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,000,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,000,011,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,000,011,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,000,011,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,000,011,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,000,011,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,000,011,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,000,111,0.0,transfer,AVG,2,4 6
+Qwen2.5-3B-Instruct,000,111,0.0,transfer,SUM,3,8 11 15
+Qwen2.5-3B-Instruct,000,111,0.0,transfer,MAX,3,18 21 22
+Qwen2.5-3B-Instruct,000,111,0.0,transfer,MIN,2,27 30
+Qwen2.5-3B-Instruct,000,111,0.0,transfer,COUNT,1,37
+Qwen2.5-3B-Instruct,000,111,0.0,transfer,select,2,41 43
+Qwen2.5-3B-Instruct,000,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,000,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,000,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,000,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,000,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,000,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,000,111,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,000,111,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,000,111,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,000,111,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,000,111,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,000,111,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,000,R1110,0.0,transfer,AVG,2,6 7
+Qwen2.5-3B-Instruct,000,R1110,0.0,transfer,SUM,1,8
+Qwen2.5-3B-Instruct,000,R1110,0.0,transfer,MAX,1,22
+Qwen2.5-3B-Instruct,000,R1110,0.0,transfer,MIN,1,30
+Qwen2.5-3B-Instruct,000,R1110,0.0,transfer,COUNT,1,34
+Qwen2.5-3B-Instruct,000,R1110,0.0,transfer,select,2,41 43
+Qwen2.5-3B-Instruct,000,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,000,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,000,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,000,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,000,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,000,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,000,R1110,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,000,R1110,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,000,R1110,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,000,R1110,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,000,R1110,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,000,R1110,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,000,R1111,0.0,transfer,AVG,2,4 7
+Qwen2.5-3B-Instruct,000,R1111,0.0,transfer,SUM,2,8 15
+Qwen2.5-3B-Instruct,000,R1111,0.0,transfer,MAX,1,22
+Qwen2.5-3B-Instruct,000,R1111,0.0,transfer,MIN,3,24 27 30
+Qwen2.5-3B-Instruct,000,R1111,0.0,transfer,COUNT,2,34 38
+Qwen2.5-3B-Instruct,000,R1111,0.0,transfer,select,1,43
+Qwen2.5-3B-Instruct,000,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,000,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,000,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,000,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,000,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,000,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,000,R1111,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,000,R1111,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,000,R1111,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,000,R1111,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,000,R1111,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,000,R1111,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,100,001,0.0,transfer,AVG,6,1 2 3 4 6 7
+Qwen2.5-3B-Instruct,100,001,0.0,transfer,SUM,2,8 11
+Qwen2.5-3B-Instruct,100,001,0.0,transfer,MAX,1,22
+Qwen2.5-3B-Instruct,100,001,0.0,transfer,MIN,1,27
+Qwen2.5-3B-Instruct,100,001,0.0,transfer,COUNT,2,36 37
+Qwen2.5-3B-Instruct,100,001,0.0,transfer,select,2,41 42
+Qwen2.5-3B-Instruct,100,001,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,100,001,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,100,001,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,100,001,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,100,001,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,100,001,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,100,001,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,100,001,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,100,001,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,100,001,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,100,001,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,100,001,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,100,101,0.0,transfer,AVG,1,6
+Qwen2.5-3B-Instruct,100,101,0.0,transfer,SUM,1,8
+Qwen2.5-3B-Instruct,100,101,0.0,transfer,MAX,2,21 22
+Qwen2.5-3B-Instruct,100,101,0.0,transfer,MIN,1,27
+Qwen2.5-3B-Instruct,100,101,0.0,transfer,COUNT,1,34
+Qwen2.5-3B-Instruct,100,101,0.0,transfer,select,4,41 42 46 47
+Qwen2.5-3B-Instruct,100,101,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,100,101,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,100,101,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,100,101,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,100,101,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,100,101,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,100,101,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,100,101,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,100,101,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,100,101,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,100,101,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,100,101,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,100,011,0.0,transfer,AVG,7,0 1 2 3 4 6 7
+Qwen2.5-3B-Instruct,100,011,0.0,transfer,SUM,1,11
+Qwen2.5-3B-Instruct,100,011,0.0,transfer,MAX,1,22
+Qwen2.5-3B-Instruct,100,011,0.0,transfer,MIN,1,27
+Qwen2.5-3B-Instruct,100,011,0.0,transfer,COUNT,2,34 36
+Qwen2.5-3B-Instruct,100,011,0.0,transfer,select,1,41
+Qwen2.5-3B-Instruct,100,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,100,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,100,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,100,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,100,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,100,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,100,011,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,100,011,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,100,011,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,100,011,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,100,011,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,100,011,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,100,111,0.0,transfer,AVG,2,4 6
+Qwen2.5-3B-Instruct,100,111,0.0,transfer,SUM,2,8 11
+Qwen2.5-3B-Instruct,100,111,0.0,transfer,MAX,1,22
+Qwen2.5-3B-Instruct,100,111,0.0,transfer,MIN,1,27
+Qwen2.5-3B-Instruct,100,111,0.0,transfer,COUNT,1,34
+Qwen2.5-3B-Instruct,100,111,0.0,transfer,select,2,41 47
+Qwen2.5-3B-Instruct,100,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,100,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,100,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,100,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,100,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,100,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,100,111,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,100,111,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,100,111,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,100,111,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,100,111,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,100,111,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,100,R1110,0.0,transfer,AVG,2,6 7
+Qwen2.5-3B-Instruct,100,R1110,0.0,transfer,SUM,1,8
+Qwen2.5-3B-Instruct,100,R1110,0.0,transfer,MAX,1,22
+Qwen2.5-3B-Instruct,100,R1110,0.0,transfer,MIN,1,27
+Qwen2.5-3B-Instruct,100,R1110,0.0,transfer,COUNT,2,35 38
+Qwen2.5-3B-Instruct,100,R1110,0.0,transfer,select,2,41 47
+Qwen2.5-3B-Instruct,100,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,100,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,100,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,100,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,100,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,100,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,100,R1110,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,100,R1110,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,100,R1110,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,100,R1110,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,100,R1110,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,100,R1110,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,100,R1111,0.0,transfer,AVG,2,4 7
+Qwen2.5-3B-Instruct,100,R1111,0.0,transfer,SUM,1,8
+Qwen2.5-3B-Instruct,100,R1111,0.0,transfer,MAX,2,21 22
+Qwen2.5-3B-Instruct,100,R1111,0.0,transfer,MIN,1,27
+Qwen2.5-3B-Instruct,100,R1111,0.0,transfer,COUNT,1,38
+Qwen2.5-3B-Instruct,100,R1111,0.0,transfer,select,1,47
+Qwen2.5-3B-Instruct,100,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,100,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,100,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,100,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,100,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,100,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,100,R1111,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,100,R1111,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,100,R1111,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,100,R1111,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,100,R1111,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,100,R1111,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,001,101,0.0,transfer,AVG,4,1 2 3 6
+Qwen2.5-3B-Instruct,001,101,0.0,transfer,SUM,6,8 9 10 12 13 15
+Qwen2.5-3B-Instruct,001,101,0.0,transfer,MAX,1,21
+Qwen2.5-3B-Instruct,001,101,0.0,transfer,MIN,3,25 28 30
+Qwen2.5-3B-Instruct,001,101,0.0,transfer,COUNT,1,34
+Qwen2.5-3B-Instruct,001,101,0.0,transfer,select,1,47
+Qwen2.5-3B-Instruct,001,101,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,001,101,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,001,101,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,001,101,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,001,101,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,001,101,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,001,101,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,001,101,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,001,101,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,001,101,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,001,101,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,001,101,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,001,011,0.0,transfer,AVG,1,4
+Qwen2.5-3B-Instruct,001,011,0.0,transfer,SUM,2,11 15
+Qwen2.5-3B-Instruct,001,011,0.0,transfer,MAX,1,16
+Qwen2.5-3B-Instruct,001,011,0.0,transfer,MIN,1,27
+Qwen2.5-3B-Instruct,001,011,0.0,transfer,COUNT,3,32 34 37
+Qwen2.5-3B-Instruct,001,011,0.0,transfer,select,1,42
+Qwen2.5-3B-Instruct,001,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,001,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,001,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,001,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,001,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,001,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,001,011,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,001,011,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,001,011,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,001,011,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,001,011,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,001,011,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,001,111,0.0,transfer,AVG,3,2 4 6
+Qwen2.5-3B-Instruct,001,111,0.0,transfer,SUM,1,11
+Qwen2.5-3B-Instruct,001,111,0.0,transfer,MAX,1,18
+Qwen2.5-3B-Instruct,001,111,0.0,transfer,MIN,4,25 27 28 30
+Qwen2.5-3B-Instruct,001,111,0.0,transfer,COUNT,1,34
+Qwen2.5-3B-Instruct,001,111,0.0,transfer,select,1,42
+Qwen2.5-3B-Instruct,001,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,001,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,001,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,001,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,001,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,001,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,001,111,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,001,111,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,001,111,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,001,111,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,001,111,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,001,111,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,001,R1110,0.0,transfer,AVG,1,7
+Qwen2.5-3B-Instruct,001,R1110,0.0,transfer,SUM,7,8 9 10 11 12 13 15
+Qwen2.5-3B-Instruct,001,R1110,0.0,transfer,MAX,5,17 19 20 21 22
+Qwen2.5-3B-Instruct,001,R1110,0.0,transfer,MIN,1,27
+Qwen2.5-3B-Instruct,001,R1110,0.0,transfer,COUNT,3,34 37 38
+Qwen2.5-3B-Instruct,001,R1110,0.0,transfer,select,1,42
+Qwen2.5-3B-Instruct,001,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,001,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,001,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,001,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,001,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,001,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,001,R1110,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,001,R1110,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,001,R1110,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,001,R1110,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,001,R1110,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,001,R1110,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,001,R1111,0.0,transfer,AVG,1,7
+Qwen2.5-3B-Instruct,001,R1111,0.0,transfer,SUM,6,9 10 11 12 13 15
+Qwen2.5-3B-Instruct,001,R1111,0.0,transfer,MAX,1,21
+Qwen2.5-3B-Instruct,001,R1111,0.0,transfer,MIN,5,24 25 27 28 30
+Qwen2.5-3B-Instruct,001,R1111,0.0,transfer,COUNT,1,38
+Qwen2.5-3B-Instruct,001,R1111,0.0,transfer,select,1,42
+Qwen2.5-3B-Instruct,001,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,001,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,001,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,001,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,001,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,001,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,001,R1111,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,001,R1111,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,001,R1111,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,001,R1111,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,001,R1111,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,001,R1111,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,101,011,0.0,transfer,AVG,1,4
+Qwen2.5-3B-Instruct,101,011,0.0,transfer,SUM,6,8 9 10 11 12 13
+Qwen2.5-3B-Instruct,101,011,0.0,transfer,MAX,3,16 20 21
+Qwen2.5-3B-Instruct,101,011,0.0,transfer,MIN,1,27
+Qwen2.5-3B-Instruct,101,011,0.0,transfer,COUNT,1,34
+Qwen2.5-3B-Instruct,101,011,0.0,transfer,select,2,42 47
+Qwen2.5-3B-Instruct,101,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,101,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,101,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,101,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,101,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,101,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,101,011,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,101,011,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,101,011,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,101,011,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,101,011,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,101,011,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,101,111,1.0,transfer,AVG,3,1 3 4
+Qwen2.5-3B-Instruct,101,111,1.0,transfer,SUM,1,11
+Qwen2.5-3B-Instruct,101,111,1.0,transfer,MAX,1,18
+Qwen2.5-3B-Instruct,101,111,1.0,transfer,MIN,1,27
+Qwen2.5-3B-Instruct,101,111,1.0,transfer,COUNT,1,37
+Qwen2.5-3B-Instruct,101,111,1.0,transfer,select,4,41 42 45 47
+Qwen2.5-3B-Instruct,101,111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,101,111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,101,111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,101,111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,101,111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,101,111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,101,111,1.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,101,111,1.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,101,111,1.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,101,111,1.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,101,111,1.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,101,111,1.0,variance,select,1,41
+Qwen2.5-3B-Instruct,101,R1110,1.0,transfer,AVG,1,7
+Qwen2.5-3B-Instruct,101,R1110,1.0,transfer,SUM,1,11
+Qwen2.5-3B-Instruct,101,R1110,1.0,transfer,MAX,1,20
+Qwen2.5-3B-Instruct,101,R1110,1.0,transfer,MIN,1,27
+Qwen2.5-3B-Instruct,101,R1110,1.0,transfer,COUNT,1,38
+Qwen2.5-3B-Instruct,101,R1110,1.0,transfer,select,4,41 42 45 47
+Qwen2.5-3B-Instruct,101,R1110,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,101,R1110,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,101,R1110,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,101,R1110,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,101,R1110,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,101,R1110,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,101,R1110,1.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,101,R1110,1.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,101,R1110,1.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,101,R1110,1.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,101,R1110,1.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,101,R1110,1.0,variance,select,1,41
+Qwen2.5-3B-Instruct,101,R1111,1.0,transfer,AVG,1,7
+Qwen2.5-3B-Instruct,101,R1111,1.0,transfer,SUM,2,8 11
+Qwen2.5-3B-Instruct,101,R1111,1.0,transfer,MAX,1,20
+Qwen2.5-3B-Instruct,101,R1111,1.0,transfer,MIN,2,24 27
+Qwen2.5-3B-Instruct,101,R1111,1.0,transfer,COUNT,1,38
+Qwen2.5-3B-Instruct,101,R1111,1.0,transfer,select,3,42 45 47
+Qwen2.5-3B-Instruct,101,R1111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,101,R1111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,101,R1111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,101,R1111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,101,R1111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,101,R1111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,101,R1111,1.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,101,R1111,1.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,101,R1111,1.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,101,R1111,1.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,101,R1111,1.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,101,R1111,1.0,variance,select,1,41
+Qwen2.5-3B-Instruct,011,111,0.0,transfer,AVG,4,0 2 4 6
+Qwen2.5-3B-Instruct,011,111,0.0,transfer,SUM,5,9 10 11 12 13
+Qwen2.5-3B-Instruct,011,111,0.0,transfer,MAX,1,18
+Qwen2.5-3B-Instruct,011,111,0.0,transfer,MIN,7,24 25 26 27 28 29 30
+Qwen2.5-3B-Instruct,011,111,0.0,transfer,COUNT,2,34 37
+Qwen2.5-3B-Instruct,011,111,0.0,transfer,select,5,42 43 44 45 47
+Qwen2.5-3B-Instruct,011,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,011,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,011,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,011,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,011,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,011,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,011,111,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,011,111,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,011,111,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,011,111,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,011,111,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,011,111,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,011,R1110,0.0,transfer,AVG,1,7
+Qwen2.5-3B-Instruct,011,R1110,0.0,transfer,SUM,1,11
+Qwen2.5-3B-Instruct,011,R1110,0.0,transfer,MAX,1,16
+Qwen2.5-3B-Instruct,011,R1110,0.0,transfer,MIN,6,24 25 26 28 29 30
+Qwen2.5-3B-Instruct,011,R1110,0.0,transfer,COUNT,1,38
+Qwen2.5-3B-Instruct,011,R1110,0.0,transfer,select,5,42 43 44 45 47
+Qwen2.5-3B-Instruct,011,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,011,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,011,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,011,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,011,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,011,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,011,R1110,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,011,R1110,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,011,R1110,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,011,R1110,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,011,R1110,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,011,R1110,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,011,R1111,0.0,transfer,AVG,1,7
+Qwen2.5-3B-Instruct,011,R1111,0.0,transfer,SUM,1,11
+Qwen2.5-3B-Instruct,011,R1111,0.0,transfer,MAX,2,16 21
+Qwen2.5-3B-Instruct,011,R1111,0.0,transfer,MIN,6,25 26 27 28 29 30
+Qwen2.5-3B-Instruct,011,R1111,0.0,transfer,COUNT,1,38
+Qwen2.5-3B-Instruct,011,R1111,0.0,transfer,select,6,41 42 43 44 45 47
+Qwen2.5-3B-Instruct,011,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,011,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,011,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,011,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,011,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,011,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,011,R1111,0.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,011,R1111,0.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,011,R1111,0.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,011,R1111,0.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,011,R1111,0.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,011,R1111,0.0,variance,select,1,41
+Qwen2.5-3B-Instruct,111,R1110,1.0,transfer,AVG,1,7
+Qwen2.5-3B-Instruct,111,R1110,1.0,transfer,SUM,2,8 11
+Qwen2.5-3B-Instruct,111,R1110,1.0,transfer,MAX,1,18
+Qwen2.5-3B-Instruct,111,R1110,1.0,transfer,MIN,1,27
+Qwen2.5-3B-Instruct,111,R1110,1.0,transfer,COUNT,1,38
+Qwen2.5-3B-Instruct,111,R1110,1.0,transfer,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,111,R1110,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,111,R1110,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,111,R1110,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,111,R1110,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,111,R1110,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,111,R1110,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,111,R1110,1.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,111,R1110,1.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,111,R1110,1.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,111,R1110,1.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,111,R1110,1.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,111,R1110,1.0,variance,select,1,41
+Qwen2.5-3B-Instruct,111,R1111,1.0,transfer,AVG,1,7
+Qwen2.5-3B-Instruct,111,R1111,1.0,transfer,SUM,1,11
+Qwen2.5-3B-Instruct,111,R1111,1.0,transfer,MAX,1,18
+Qwen2.5-3B-Instruct,111,R1111,1.0,transfer,MIN,1,24
+Qwen2.5-3B-Instruct,111,R1111,1.0,transfer,COUNT,1,38
+Qwen2.5-3B-Instruct,111,R1111,1.0,transfer,select,1,41
+Qwen2.5-3B-Instruct,111,R1111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,111,R1111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,111,R1111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,111,R1111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,111,R1111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,111,R1111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,111,R1111,1.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,111,R1111,1.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,111,R1111,1.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,111,R1111,1.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,111,R1111,1.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,111,R1111,1.0,variance,select,1,41
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,transfer,AVG,4,0 1 4 6
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,transfer,SUM,1,8
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,transfer,MAX,2,20 21
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,transfer,MIN,2,24 27
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,transfer,COUNT,1,38
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,transfer,select,1,41
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,variance,AVG,1,7
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,variance,SUM,1,11
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,variance,MAX,2,16 22
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,variance,MIN,1,27
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,variance,COUNT,1,37
+Qwen2.5-3B-Instruct,R1110,R1111,1.0,variance,select,1,41
+Qwen3-4B,000,100,0.0,transfer,AVG,2,1 3
+Qwen3-4B,000,100,0.0,transfer,SUM,2,9 12
+Qwen3-4B,000,100,0.0,transfer,MAX,4,18 19 22 23
+Qwen3-4B,000,100,0.0,transfer,MIN,1,26
+Qwen3-4B,000,100,0.0,transfer,COUNT,1,34
+Qwen3-4B,000,100,0.0,transfer,select,4,41 43 44 47
+Qwen3-4B,000,100,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,000,100,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,000,100,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,000,100,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,000,100,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,000,100,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,000,100,0.0,variance,AVG,1,4
+Qwen3-4B,000,100,0.0,variance,SUM,1,8
+Qwen3-4B,000,100,0.0,variance,MAX,1,16
+Qwen3-4B,000,100,0.0,variance,MIN,1,27
+Qwen3-4B,000,100,0.0,variance,COUNT,1,34
+Qwen3-4B,000,100,0.0,variance,select,1,41
+Qwen3-4B,000,001,0.0,transfer,AVG,4,1 3 4 7
+Qwen3-4B,000,001,0.0,transfer,SUM,1,11
+Qwen3-4B,000,001,0.0,transfer,MAX,1,22
+Qwen3-4B,000,001,0.0,transfer,MIN,1,27
+Qwen3-4B,000,001,0.0,transfer,COUNT,2,37 38
+Qwen3-4B,000,001,0.0,transfer,select,2,41 46
+Qwen3-4B,000,001,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,000,001,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,000,001,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,000,001,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,000,001,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,000,001,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,000,001,0.0,variance,AVG,1,4
+Qwen3-4B,000,001,0.0,variance,SUM,1,8
+Qwen3-4B,000,001,0.0,variance,MAX,1,16
+Qwen3-4B,000,001,0.0,variance,MIN,1,27
+Qwen3-4B,000,001,0.0,variance,COUNT,1,34
+Qwen3-4B,000,001,0.0,variance,select,1,41
+Qwen3-4B,000,101,0.0,transfer,AVG,1,4
+Qwen3-4B,000,101,0.0,transfer,SUM,4,8 11 13 15
+Qwen3-4B,000,101,0.0,transfer,MAX,1,22
+Qwen3-4B,000,101,0.0,transfer,MIN,4,24 26 27 30
+Qwen3-4B,000,101,0.0,transfer,COUNT,3,32 34 36
+Qwen3-4B,000,101,0.0,transfer,select,2,44 47
+Qwen3-4B,000,101,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,000,101,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,000,101,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,000,101,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,000,101,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,000,101,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,000,101,0.0,variance,AVG,1,4
+Qwen3-4B,000,101,0.0,variance,SUM,1,8
+Qwen3-4B,000,101,0.0,variance,MAX,1,16
+Qwen3-4B,000,101,0.0,variance,MIN,1,27
+Qwen3-4B,000,101,0.0,variance,COUNT,1,34
+Qwen3-4B,000,101,0.0,variance,select,1,41
+Qwen3-4B,000,011,0.0,transfer,AVG,1,4
+Qwen3-4B,000,011,0.0,transfer,SUM,1,11
+Qwen3-4B,000,011,0.0,transfer,MAX,1,22
+Qwen3-4B,000,011,0.0,transfer,MIN,2,24 30
+Qwen3-4B,000,011,0.0,transfer,COUNT,2,32 34
+Qwen3-4B,000,011,0.0,transfer,select,2,42 46
+Qwen3-4B,000,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,000,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,000,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,000,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,000,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,000,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,000,011,0.0,variance,AVG,1,4
+Qwen3-4B,000,011,0.0,variance,SUM,1,8
+Qwen3-4B,000,011,0.0,variance,MAX,1,16
+Qwen3-4B,000,011,0.0,variance,MIN,1,27
+Qwen3-4B,000,011,0.0,variance,COUNT,1,34
+Qwen3-4B,000,011,0.0,variance,select,1,41
+Qwen3-4B,000,111,0.0,transfer,AVG,1,4
+Qwen3-4B,000,111,0.0,transfer,SUM,3,8 11 13
+Qwen3-4B,000,111,0.0,transfer,MAX,1,22
+Qwen3-4B,000,111,0.0,transfer,MIN,3,25 26 30
+Qwen3-4B,000,111,0.0,transfer,COUNT,3,32 36 37
+Qwen3-4B,000,111,0.0,transfer,select,4,41 43 44 46
+Qwen3-4B,000,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,000,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,000,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,000,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,000,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,000,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,000,111,0.0,variance,AVG,1,4
+Qwen3-4B,000,111,0.0,variance,SUM,1,8
+Qwen3-4B,000,111,0.0,variance,MAX,1,16
+Qwen3-4B,000,111,0.0,variance,MIN,1,27
+Qwen3-4B,000,111,0.0,variance,COUNT,1,34
+Qwen3-4B,000,111,0.0,variance,select,1,41
+Qwen3-4B,000,R1110,0.0,transfer,AVG,3,1 3 7
+Qwen3-4B,000,R1110,0.0,transfer,SUM,1,8
+Qwen3-4B,000,R1110,0.0,transfer,MAX,1,22
+Qwen3-4B,000,R1110,0.0,transfer,MIN,2,26 30
+Qwen3-4B,000,R1110,0.0,transfer,COUNT,1,34
+Qwen3-4B,000,R1110,0.0,transfer,select,2,43 44
+Qwen3-4B,000,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,000,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,000,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,000,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,000,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,000,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,000,R1110,0.0,variance,AVG,1,4
+Qwen3-4B,000,R1110,0.0,variance,SUM,1,8
+Qwen3-4B,000,R1110,0.0,variance,MAX,1,16
+Qwen3-4B,000,R1110,0.0,variance,MIN,1,27
+Qwen3-4B,000,R1110,0.0,variance,COUNT,1,34
+Qwen3-4B,000,R1110,0.0,variance,select,1,41
+Qwen3-4B,000,R1111,0.0,transfer,AVG,1,4
+Qwen3-4B,000,R1111,0.0,transfer,SUM,4,8 9 10 13
+Qwen3-4B,000,R1111,0.0,transfer,MAX,1,22
+Qwen3-4B,000,R1111,0.0,transfer,MIN,2,26 30
+Qwen3-4B,000,R1111,0.0,transfer,COUNT,1,34
+Qwen3-4B,000,R1111,0.0,transfer,select,3,43 44 46
+Qwen3-4B,000,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,000,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,000,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,000,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,000,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,000,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,000,R1111,0.0,variance,AVG,1,4
+Qwen3-4B,000,R1111,0.0,variance,SUM,1,8
+Qwen3-4B,000,R1111,0.0,variance,MAX,1,16
+Qwen3-4B,000,R1111,0.0,variance,MIN,1,27
+Qwen3-4B,000,R1111,0.0,variance,COUNT,1,34
+Qwen3-4B,000,R1111,0.0,variance,select,1,41
+Qwen3-4B,100,001,0.0,transfer,AVG,5,1 2 3 4 7
+Qwen3-4B,100,001,0.0,transfer,SUM,3,12 13 15
+Qwen3-4B,100,001,0.0,transfer,MAX,1,22
+Qwen3-4B,100,001,0.0,transfer,MIN,1,27
+Qwen3-4B,100,001,0.0,transfer,COUNT,3,34 36 37
+Qwen3-4B,100,001,0.0,transfer,select,1,46
+Qwen3-4B,100,001,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,100,001,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,100,001,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,100,001,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,100,001,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,100,001,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,100,001,0.0,variance,AVG,1,4
+Qwen3-4B,100,001,0.0,variance,SUM,1,8
+Qwen3-4B,100,001,0.0,variance,MAX,1,16
+Qwen3-4B,100,001,0.0,variance,MIN,1,27
+Qwen3-4B,100,001,0.0,variance,COUNT,1,34
+Qwen3-4B,100,001,0.0,variance,select,1,41
+Qwen3-4B,100,101,0.0,transfer,AVG,1,4
+Qwen3-4B,100,101,0.0,transfer,SUM,1,8
+Qwen3-4B,100,101,0.0,transfer,MAX,5,17 20 21 22 23
+Qwen3-4B,100,101,0.0,transfer,MIN,1,30
+Qwen3-4B,100,101,0.0,transfer,COUNT,4,34 35 36 37
+Qwen3-4B,100,101,0.0,transfer,select,1,41
+Qwen3-4B,100,101,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,100,101,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,100,101,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,100,101,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,100,101,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,100,101,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,100,101,0.0,variance,AVG,1,4
+Qwen3-4B,100,101,0.0,variance,SUM,1,8
+Qwen3-4B,100,101,0.0,variance,MAX,1,16
+Qwen3-4B,100,101,0.0,variance,MIN,1,27
+Qwen3-4B,100,101,0.0,variance,COUNT,1,34
+Qwen3-4B,100,101,0.0,variance,select,1,41
+Qwen3-4B,100,011,0.0,transfer,AVG,4,1 2 3 4
+Qwen3-4B,100,011,0.0,transfer,SUM,4,8 11 12 13
+Qwen3-4B,100,011,0.0,transfer,MAX,3,20 22 23
+Qwen3-4B,100,011,0.0,transfer,MIN,1,26
+Qwen3-4B,100,011,0.0,transfer,COUNT,2,36 37
+Qwen3-4B,100,011,0.0,transfer,select,3,41 42 46
+Qwen3-4B,100,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,100,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,100,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,100,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,100,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,100,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,100,011,0.0,variance,AVG,1,4
+Qwen3-4B,100,011,0.0,variance,SUM,1,8
+Qwen3-4B,100,011,0.0,variance,MAX,1,16
+Qwen3-4B,100,011,0.0,variance,MIN,1,27
+Qwen3-4B,100,011,0.0,variance,COUNT,1,34
+Qwen3-4B,100,011,0.0,variance,select,1,41
+Qwen3-4B,100,111,0.0,transfer,AVG,1,4
+Qwen3-4B,100,111,0.0,transfer,SUM,1,8
+Qwen3-4B,100,111,0.0,transfer,MAX,1,18
+Qwen3-4B,100,111,0.0,transfer,MIN,3,25 27 30
+Qwen3-4B,100,111,0.0,transfer,COUNT,2,34 37
+Qwen3-4B,100,111,0.0,transfer,select,2,46 47
+Qwen3-4B,100,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,100,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,100,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,100,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,100,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,100,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,100,111,0.0,variance,AVG,1,4
+Qwen3-4B,100,111,0.0,variance,SUM,1,8
+Qwen3-4B,100,111,0.0,variance,MAX,1,16
+Qwen3-4B,100,111,0.0,variance,MIN,1,27
+Qwen3-4B,100,111,0.0,variance,COUNT,1,34
+Qwen3-4B,100,111,0.0,variance,select,1,41
+Qwen3-4B,100,R1110,0.0,transfer,AVG,1,7
+Qwen3-4B,100,R1110,0.0,transfer,SUM,1,8
+Qwen3-4B,100,R1110,0.0,transfer,MAX,3,17 20 22
+Qwen3-4B,100,R1110,0.0,transfer,MIN,1,30
+Qwen3-4B,100,R1110,0.0,transfer,COUNT,1,38
+Qwen3-4B,100,R1110,0.0,transfer,select,2,41 47
+Qwen3-4B,100,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,100,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,100,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,100,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,100,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,100,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,100,R1110,0.0,variance,AVG,1,4
+Qwen3-4B,100,R1110,0.0,variance,SUM,1,8
+Qwen3-4B,100,R1110,0.0,variance,MAX,1,16
+Qwen3-4B,100,R1110,0.0,variance,MIN,1,27
+Qwen3-4B,100,R1110,0.0,variance,COUNT,1,34
+Qwen3-4B,100,R1110,0.0,variance,select,1,41
+Qwen3-4B,100,R1111,0.0,transfer,AVG,1,4
+Qwen3-4B,100,R1111,0.0,transfer,SUM,1,8
+Qwen3-4B,100,R1111,0.0,transfer,MAX,4,17 21 22 23
+Qwen3-4B,100,R1111,0.0,transfer,MIN,2,27 30
+Qwen3-4B,100,R1111,0.0,transfer,COUNT,1,38
+Qwen3-4B,100,R1111,0.0,transfer,select,3,41 46 47
+Qwen3-4B,100,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,100,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,100,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,100,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,100,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,100,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,100,R1111,0.0,variance,AVG,1,4
+Qwen3-4B,100,R1111,0.0,variance,SUM,1,8
+Qwen3-4B,100,R1111,0.0,variance,MAX,1,16
+Qwen3-4B,100,R1111,0.0,variance,MIN,1,27
+Qwen3-4B,100,R1111,0.0,variance,COUNT,1,34
+Qwen3-4B,100,R1111,0.0,variance,select,1,41
+Qwen3-4B,001,101,0.0,transfer,AVG,2,1 3
+Qwen3-4B,001,101,0.0,transfer,SUM,1,9
+Qwen3-4B,001,101,0.0,transfer,MAX,1,21
+Qwen3-4B,001,101,0.0,transfer,MIN,1,25
+Qwen3-4B,001,101,0.0,transfer,COUNT,2,34 37
+Qwen3-4B,001,101,0.0,transfer,select,1,44
+Qwen3-4B,001,101,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,001,101,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,001,101,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,001,101,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,001,101,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,001,101,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,001,101,0.0,variance,AVG,1,4
+Qwen3-4B,001,101,0.0,variance,SUM,1,8
+Qwen3-4B,001,101,0.0,variance,MAX,1,16
+Qwen3-4B,001,101,0.0,variance,MIN,1,27
+Qwen3-4B,001,101,0.0,variance,COUNT,1,34
+Qwen3-4B,001,101,0.0,variance,select,1,41
+Qwen3-4B,001,011,0.0,transfer,AVG,1,4
+Qwen3-4B,001,011,0.0,transfer,SUM,1,15
+Qwen3-4B,001,011,0.0,transfer,MAX,1,16
+Qwen3-4B,001,011,0.0,transfer,MIN,1,27
+Qwen3-4B,001,011,0.0,transfer,COUNT,1,37
+Qwen3-4B,001,011,0.0,transfer,select,2,41 42
+Qwen3-4B,001,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,001,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,001,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,001,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,001,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,001,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,001,011,0.0,variance,AVG,1,4
+Qwen3-4B,001,011,0.0,variance,SUM,1,8
+Qwen3-4B,001,011,0.0,variance,MAX,1,16
+Qwen3-4B,001,011,0.0,variance,MIN,1,27
+Qwen3-4B,001,011,0.0,variance,COUNT,1,34
+Qwen3-4B,001,011,0.0,variance,select,1,41
+Qwen3-4B,001,111,0.0,transfer,AVG,1,4
+Qwen3-4B,001,111,0.0,transfer,SUM,3,9 11 15
+Qwen3-4B,001,111,0.0,transfer,MAX,1,21
+Qwen3-4B,001,111,0.0,transfer,MIN,1,27
+Qwen3-4B,001,111,0.0,transfer,COUNT,2,34 37
+Qwen3-4B,001,111,0.0,transfer,select,4,42 43 44 47
+Qwen3-4B,001,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,001,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,001,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,001,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,001,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,001,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,001,111,0.0,variance,AVG,1,4
+Qwen3-4B,001,111,0.0,variance,SUM,1,8
+Qwen3-4B,001,111,0.0,variance,MAX,1,16
+Qwen3-4B,001,111,0.0,variance,MIN,1,27
+Qwen3-4B,001,111,0.0,variance,COUNT,1,34
+Qwen3-4B,001,111,0.0,variance,select,1,41
+Qwen3-4B,001,R1110,0.0,transfer,AVG,1,7
+Qwen3-4B,001,R1110,0.0,transfer,SUM,4,8 9 11 15
+Qwen3-4B,001,R1110,0.0,transfer,MAX,1,21
+Qwen3-4B,001,R1110,0.0,transfer,MIN,1,27
+Qwen3-4B,001,R1110,0.0,transfer,COUNT,2,37 38
+Qwen3-4B,001,R1110,0.0,transfer,select,4,42 43 44 47
+Qwen3-4B,001,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,001,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,001,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,001,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,001,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,001,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,001,R1110,0.0,variance,AVG,1,4
+Qwen3-4B,001,R1110,0.0,variance,SUM,1,8
+Qwen3-4B,001,R1110,0.0,variance,MAX,1,16
+Qwen3-4B,001,R1110,0.0,variance,MIN,1,27
+Qwen3-4B,001,R1110,0.0,variance,COUNT,1,34
+Qwen3-4B,001,R1110,0.0,variance,select,1,41
+Qwen3-4B,001,R1111,0.0,transfer,AVG,1,7
+Qwen3-4B,001,R1111,0.0,transfer,SUM,2,10 15
+Qwen3-4B,001,R1111,0.0,transfer,MAX,1,21
+Qwen3-4B,001,R1111,0.0,transfer,MIN,2,25 27
+Qwen3-4B,001,R1111,0.0,transfer,COUNT,1,38
+Qwen3-4B,001,R1111,0.0,transfer,select,4,42 43 44 47
+Qwen3-4B,001,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,001,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,001,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,001,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,001,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,001,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,001,R1111,0.0,variance,AVG,1,4
+Qwen3-4B,001,R1111,0.0,variance,SUM,1,8
+Qwen3-4B,001,R1111,0.0,variance,MAX,1,16
+Qwen3-4B,001,R1111,0.0,variance,MIN,1,27
+Qwen3-4B,001,R1111,0.0,variance,COUNT,1,34
+Qwen3-4B,001,R1111,0.0,variance,select,1,41
+Qwen3-4B,101,011,0.0,transfer,AVG,3,2 4 6
+Qwen3-4B,101,011,0.0,transfer,SUM,2,8 9
+Qwen3-4B,101,011,0.0,transfer,MAX,3,16 20 21
+Qwen3-4B,101,011,0.0,transfer,MIN,2,26 27
+Qwen3-4B,101,011,0.0,transfer,COUNT,1,34
+Qwen3-4B,101,011,0.0,transfer,select,2,42 44
+Qwen3-4B,101,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,101,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,101,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,101,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,101,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,101,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,101,011,0.0,variance,AVG,1,4
+Qwen3-4B,101,011,0.0,variance,SUM,1,8
+Qwen3-4B,101,011,0.0,variance,MAX,1,16
+Qwen3-4B,101,011,0.0,variance,MIN,1,27
+Qwen3-4B,101,011,0.0,variance,COUNT,1,34
+Qwen3-4B,101,011,0.0,variance,select,1,41
+Qwen3-4B,101,111,1.0,transfer,AVG,1,1
+Qwen3-4B,101,111,1.0,transfer,SUM,2,8 11
+Qwen3-4B,101,111,1.0,transfer,MAX,1,18
+Qwen3-4B,101,111,1.0,transfer,MIN,3,24 25 27
+Qwen3-4B,101,111,1.0,transfer,COUNT,2,34 37
+Qwen3-4B,101,111,1.0,transfer,select,1,45
+Qwen3-4B,101,111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,101,111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,101,111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,101,111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,101,111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,101,111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,101,111,1.0,variance,AVG,1,4
+Qwen3-4B,101,111,1.0,variance,SUM,1,8
+Qwen3-4B,101,111,1.0,variance,MAX,1,16
+Qwen3-4B,101,111,1.0,variance,MIN,1,27
+Qwen3-4B,101,111,1.0,variance,COUNT,1,34
+Qwen3-4B,101,111,1.0,variance,select,1,41
+Qwen3-4B,101,R1110,1.0,transfer,AVG,1,7
+Qwen3-4B,101,R1110,1.0,transfer,SUM,1,11
+Qwen3-4B,101,R1110,1.0,transfer,MAX,1,20
+Qwen3-4B,101,R1110,1.0,transfer,MIN,1,27
+Qwen3-4B,101,R1110,1.0,transfer,COUNT,1,38
+Qwen3-4B,101,R1110,1.0,transfer,select,1,45
+Qwen3-4B,101,R1110,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,101,R1110,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,101,R1110,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,101,R1110,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,101,R1110,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,101,R1110,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,101,R1110,1.0,variance,AVG,1,4
+Qwen3-4B,101,R1110,1.0,variance,SUM,1,8
+Qwen3-4B,101,R1110,1.0,variance,MAX,1,16
+Qwen3-4B,101,R1110,1.0,variance,MIN,1,27
+Qwen3-4B,101,R1110,1.0,variance,COUNT,1,34
+Qwen3-4B,101,R1110,1.0,variance,select,1,41
+Qwen3-4B,101,R1111,1.0,transfer,AVG,1,7
+Qwen3-4B,101,R1111,1.0,transfer,SUM,1,8
+Qwen3-4B,101,R1111,1.0,transfer,MAX,1,20
+Qwen3-4B,101,R1111,1.0,transfer,MIN,2,24 27
+Qwen3-4B,101,R1111,1.0,transfer,COUNT,1,38
+Qwen3-4B,101,R1111,1.0,transfer,select,1,45
+Qwen3-4B,101,R1111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,101,R1111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,101,R1111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,101,R1111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,101,R1111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,101,R1111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,101,R1111,1.0,variance,AVG,1,4
+Qwen3-4B,101,R1111,1.0,variance,SUM,1,8
+Qwen3-4B,101,R1111,1.0,variance,MAX,1,16
+Qwen3-4B,101,R1111,1.0,variance,MIN,1,27
+Qwen3-4B,101,R1111,1.0,variance,COUNT,1,34
+Qwen3-4B,101,R1111,1.0,variance,select,1,41
+Qwen3-4B,011,111,0.0,transfer,AVG,2,2 6
+Qwen3-4B,011,111,0.0,transfer,SUM,1,9
+Qwen3-4B,011,111,0.0,transfer,MAX,1,18
+Qwen3-4B,011,111,0.0,transfer,MIN,2,25 26
+Qwen3-4B,011,111,0.0,transfer,COUNT,1,34
+Qwen3-4B,011,111,0.0,transfer,select,3,43 44 47
+Qwen3-4B,011,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,011,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,011,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,011,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,011,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,011,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,011,111,0.0,variance,AVG,1,4
+Qwen3-4B,011,111,0.0,variance,SUM,1,8
+Qwen3-4B,011,111,0.0,variance,MAX,1,16
+Qwen3-4B,011,111,0.0,variance,MIN,1,27
+Qwen3-4B,011,111,0.0,variance,COUNT,1,34
+Qwen3-4B,011,111,0.0,variance,select,1,41
+Qwen3-4B,011,R1110,0.0,transfer,AVG,2,4 7
+Qwen3-4B,011,R1110,0.0,transfer,SUM,1,11
+Qwen3-4B,011,R1110,0.0,transfer,MAX,1,16
+Qwen3-4B,011,R1110,0.0,transfer,MIN,1,26
+Qwen3-4B,011,R1110,0.0,transfer,COUNT,1,38
+Qwen3-4B,011,R1110,0.0,transfer,select,3,43 44 47
+Qwen3-4B,011,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,011,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,011,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,011,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,011,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,011,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,011,R1110,0.0,variance,AVG,1,4
+Qwen3-4B,011,R1110,0.0,variance,SUM,1,8
+Qwen3-4B,011,R1110,0.0,variance,MAX,1,16
+Qwen3-4B,011,R1110,0.0,variance,MIN,1,27
+Qwen3-4B,011,R1110,0.0,variance,COUNT,1,34
+Qwen3-4B,011,R1110,0.0,variance,select,1,41
+Qwen3-4B,011,R1111,0.0,transfer,AVG,1,7
+Qwen3-4B,011,R1111,0.0,transfer,SUM,2,10 11
+Qwen3-4B,011,R1111,0.0,transfer,MAX,2,16 21
+Qwen3-4B,011,R1111,0.0,transfer,MIN,1,26
+Qwen3-4B,011,R1111,0.0,transfer,COUNT,2,37 38
+Qwen3-4B,011,R1111,0.0,transfer,select,3,43 44 47
+Qwen3-4B,011,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,011,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,011,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,011,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,011,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,011,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,011,R1111,0.0,variance,AVG,1,4
+Qwen3-4B,011,R1111,0.0,variance,SUM,1,8
+Qwen3-4B,011,R1111,0.0,variance,MAX,1,16
+Qwen3-4B,011,R1111,0.0,variance,MIN,1,27
+Qwen3-4B,011,R1111,0.0,variance,COUNT,1,34
+Qwen3-4B,011,R1111,0.0,variance,select,1,41
+Qwen3-4B,111,R1110,1.0,transfer,AVG,1,7
+Qwen3-4B,111,R1110,1.0,transfer,SUM,1,11
+Qwen3-4B,111,R1110,1.0,transfer,MAX,1,18
+Qwen3-4B,111,R1110,1.0,transfer,MIN,2,25 27
+Qwen3-4B,111,R1110,1.0,transfer,COUNT,2,34 38
+Qwen3-4B,111,R1110,1.0,transfer,select,2,41 46
+Qwen3-4B,111,R1110,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,111,R1110,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,111,R1110,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,111,R1110,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,111,R1110,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,111,R1110,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,111,R1110,1.0,variance,AVG,1,4
+Qwen3-4B,111,R1110,1.0,variance,SUM,1,8
+Qwen3-4B,111,R1110,1.0,variance,MAX,1,16
+Qwen3-4B,111,R1110,1.0,variance,MIN,1,27
+Qwen3-4B,111,R1110,1.0,variance,COUNT,1,34
+Qwen3-4B,111,R1110,1.0,variance,select,1,41
+Qwen3-4B,111,R1111,1.0,transfer,AVG,1,7
+Qwen3-4B,111,R1111,1.0,transfer,SUM,3,9 10 11
+Qwen3-4B,111,R1111,1.0,transfer,MAX,1,18
+Qwen3-4B,111,R1111,1.0,transfer,MIN,1,25
+Qwen3-4B,111,R1111,1.0,transfer,COUNT,3,34 37 38
+Qwen3-4B,111,R1111,1.0,transfer,select,2,40 41
+Qwen3-4B,111,R1111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,111,R1111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,111,R1111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,111,R1111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,111,R1111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,111,R1111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,111,R1111,1.0,variance,AVG,1,4
+Qwen3-4B,111,R1111,1.0,variance,SUM,1,8
+Qwen3-4B,111,R1111,1.0,variance,MAX,1,16
+Qwen3-4B,111,R1111,1.0,variance,MIN,1,27
+Qwen3-4B,111,R1111,1.0,variance,COUNT,1,34
+Qwen3-4B,111,R1111,1.0,variance,select,1,41
+Qwen3-4B,R1110,R1111,1.0,transfer,AVG,2,1 4
+Qwen3-4B,R1110,R1111,1.0,transfer,SUM,4,8 9 10 11
+Qwen3-4B,R1110,R1111,1.0,transfer,MAX,4,19 20 21 23
+Qwen3-4B,R1110,R1111,1.0,transfer,MIN,1,27
+Qwen3-4B,R1110,R1111,1.0,transfer,COUNT,1,37
+Qwen3-4B,R1110,R1111,1.0,transfer,select,2,40 46
+Qwen3-4B,R1110,R1111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-4B,R1110,R1111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-4B,R1110,R1111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-4B,R1110,R1111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-4B,R1110,R1111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-4B,R1110,R1111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-4B,R1110,R1111,1.0,variance,AVG,1,4
+Qwen3-4B,R1110,R1111,1.0,variance,SUM,1,8
+Qwen3-4B,R1110,R1111,1.0,variance,MAX,1,16
+Qwen3-4B,R1110,R1111,1.0,variance,MIN,1,27
+Qwen3-4B,R1110,R1111,1.0,variance,COUNT,1,34
+Qwen3-4B,R1110,R1111,1.0,variance,select,1,41
+Qwen3-8B,000,100,0.0,transfer,AVG,2,1 3
+Qwen3-8B,000,100,0.0,transfer,SUM,3,9 12 15
+Qwen3-8B,000,100,0.0,transfer,MAX,1,22
+Qwen3-8B,000,100,0.0,transfer,MIN,1,26
+Qwen3-8B,000,100,0.0,transfer,COUNT,1,34
+Qwen3-8B,000,100,0.0,transfer,select,2,43 47
+Qwen3-8B,000,100,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,000,100,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,000,100,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,000,100,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,000,100,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,000,100,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,000,100,0.0,variance,AVG,2,1 3
+Qwen3-8B,000,100,0.0,variance,SUM,1,8
+Qwen3-8B,000,100,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,000,100,0.0,variance,MIN,1,24
+Qwen3-8B,000,100,0.0,variance,COUNT,1,34
+Qwen3-8B,000,100,0.0,variance,select,1,42
+Qwen3-8B,000,001,0.0,transfer,AVG,5,1 3 4 6 7
+Qwen3-8B,000,001,0.0,transfer,SUM,1,11
+Qwen3-8B,000,001,0.0,transfer,MAX,2,19 22
+Qwen3-8B,000,001,0.0,transfer,MIN,1,27
+Qwen3-8B,000,001,0.0,transfer,COUNT,1,38
+Qwen3-8B,000,001,0.0,transfer,select,3,41 42 46
+Qwen3-8B,000,001,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,000,001,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,000,001,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,000,001,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,000,001,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,000,001,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,000,001,0.0,variance,AVG,2,1 3
+Qwen3-8B,000,001,0.0,variance,SUM,1,8
+Qwen3-8B,000,001,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,000,001,0.0,variance,MIN,1,24
+Qwen3-8B,000,001,0.0,variance,COUNT,1,34
+Qwen3-8B,000,001,0.0,variance,select,1,42
+Qwen3-8B,000,101,0.0,transfer,AVG,2,4 6
+Qwen3-8B,000,101,0.0,transfer,SUM,2,11 15
+Qwen3-8B,000,101,0.0,transfer,MAX,1,22
+Qwen3-8B,000,101,0.0,transfer,MIN,1,30
+Qwen3-8B,000,101,0.0,transfer,COUNT,3,32 34 36
+Qwen3-8B,000,101,0.0,transfer,select,1,47
+Qwen3-8B,000,101,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,000,101,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,000,101,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,000,101,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,000,101,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,000,101,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,000,101,0.0,variance,AVG,2,1 3
+Qwen3-8B,000,101,0.0,variance,SUM,1,8
+Qwen3-8B,000,101,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,000,101,0.0,variance,MIN,1,24
+Qwen3-8B,000,101,0.0,variance,COUNT,1,34
+Qwen3-8B,000,101,0.0,variance,select,1,42
+Qwen3-8B,000,011,0.0,transfer,AVG,1,6
+Qwen3-8B,000,011,0.0,transfer,SUM,1,11
+Qwen3-8B,000,011,0.0,transfer,MAX,2,18 22
+Qwen3-8B,000,011,0.0,transfer,MIN,2,24 30
+Qwen3-8B,000,011,0.0,transfer,COUNT,1,32
+Qwen3-8B,000,011,0.0,transfer,select,2,42 46
+Qwen3-8B,000,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,000,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,000,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,000,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,000,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,000,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,000,011,0.0,variance,AVG,2,1 3
+Qwen3-8B,000,011,0.0,variance,SUM,1,8
+Qwen3-8B,000,011,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,000,011,0.0,variance,MIN,1,24
+Qwen3-8B,000,011,0.0,variance,COUNT,1,34
+Qwen3-8B,000,011,0.0,variance,select,1,42
+Qwen3-8B,000,111,0.0,transfer,AVG,2,4 6
+Qwen3-8B,000,111,0.0,transfer,SUM,4,8 11 13 15
+Qwen3-8B,000,111,0.0,transfer,MAX,1,22
+Qwen3-8B,000,111,0.0,transfer,MIN,1,30
+Qwen3-8B,000,111,0.0,transfer,COUNT,2,32 36
+Qwen3-8B,000,111,0.0,transfer,select,1,43
+Qwen3-8B,000,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,000,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,000,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,000,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,000,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,000,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,000,111,0.0,variance,AVG,2,1 3
+Qwen3-8B,000,111,0.0,variance,SUM,1,8
+Qwen3-8B,000,111,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,000,111,0.0,variance,MIN,1,24
+Qwen3-8B,000,111,0.0,variance,COUNT,1,34
+Qwen3-8B,000,111,0.0,variance,select,1,42
+Qwen3-8B,000,R1110,0.0,transfer,AVG,4,1 3 6 7
+Qwen3-8B,000,R1110,0.0,transfer,SUM,1,8
+Qwen3-8B,000,R1110,0.0,transfer,MAX,1,22
+Qwen3-8B,000,R1110,0.0,transfer,MIN,1,30
+Qwen3-8B,000,R1110,0.0,transfer,COUNT,4,32 34 35 36
+Qwen3-8B,000,R1110,0.0,transfer,select,1,43
+Qwen3-8B,000,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,000,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,000,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,000,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,000,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,000,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,000,R1110,0.0,variance,AVG,2,1 3
+Qwen3-8B,000,R1110,0.0,variance,SUM,1,8
+Qwen3-8B,000,R1110,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,000,R1110,0.0,variance,MIN,1,24
+Qwen3-8B,000,R1110,0.0,variance,COUNT,1,34
+Qwen3-8B,000,R1110,0.0,variance,select,1,42
+Qwen3-8B,000,R1111,0.0,transfer,AVG,2,4 7
+Qwen3-8B,000,R1111,0.0,transfer,SUM,6,8 9 10 11 13 15
+Qwen3-8B,000,R1111,0.0,transfer,MAX,1,22
+Qwen3-8B,000,R1111,0.0,transfer,MIN,1,30
+Qwen3-8B,000,R1111,0.0,transfer,COUNT,5,32 34 35 36 37
+Qwen3-8B,000,R1111,0.0,transfer,select,1,43
+Qwen3-8B,000,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,000,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,000,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,000,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,000,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,000,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,000,R1111,0.0,variance,AVG,2,1 3
+Qwen3-8B,000,R1111,0.0,variance,SUM,1,8
+Qwen3-8B,000,R1111,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,000,R1111,0.0,variance,MIN,1,24
+Qwen3-8B,000,R1111,0.0,variance,COUNT,1,34
+Qwen3-8B,000,R1111,0.0,variance,select,1,42
+Qwen3-8B,100,001,0.0,transfer,AVG,6,1 2 3 4 6 7
+Qwen3-8B,100,001,0.0,transfer,SUM,4,11 12 13 15
+Qwen3-8B,100,001,0.0,transfer,MAX,2,18 22
+Qwen3-8B,100,001,0.0,transfer,MIN,1,27
+Qwen3-8B,100,001,0.0,transfer,COUNT,1,36
+Qwen3-8B,100,001,0.0,transfer,select,2,42 46
+Qwen3-8B,100,001,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,100,001,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,100,001,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,100,001,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,100,001,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,100,001,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,100,001,0.0,variance,AVG,2,1 3
+Qwen3-8B,100,001,0.0,variance,SUM,1,8
+Qwen3-8B,100,001,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,100,001,0.0,variance,MIN,1,24
+Qwen3-8B,100,001,0.0,variance,COUNT,1,34
+Qwen3-8B,100,001,0.0,variance,select,1,42
+Qwen3-8B,100,101,0.0,transfer,AVG,2,4 6
+Qwen3-8B,100,101,0.0,transfer,SUM,2,8 11
+Qwen3-8B,100,101,0.0,transfer,MAX,2,18 20
+Qwen3-8B,100,101,0.0,transfer,MIN,2,27 30
+Qwen3-8B,100,101,0.0,transfer,COUNT,1,36
+Qwen3-8B,100,101,0.0,transfer,select,6,41 42 44 45 46 47
+Qwen3-8B,100,101,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,100,101,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,100,101,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,100,101,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,100,101,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,100,101,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,100,101,0.0,variance,AVG,2,1 3
+Qwen3-8B,100,101,0.0,variance,SUM,1,8
+Qwen3-8B,100,101,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,100,101,0.0,variance,MIN,1,24
+Qwen3-8B,100,101,0.0,variance,COUNT,1,34
+Qwen3-8B,100,101,0.0,variance,select,1,42
+Qwen3-8B,100,011,0.0,transfer,AVG,4,1 2 3 6
+Qwen3-8B,100,011,0.0,transfer,SUM,4,8 11 12 13
+Qwen3-8B,100,011,0.0,transfer,MAX,1,22
+Qwen3-8B,100,011,0.0,transfer,MIN,1,26
+Qwen3-8B,100,011,0.0,transfer,COUNT,1,36
+Qwen3-8B,100,011,0.0,transfer,select,3,41 42 46
+Qwen3-8B,100,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,100,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,100,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,100,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,100,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,100,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,100,011,0.0,variance,AVG,2,1 3
+Qwen3-8B,100,011,0.0,variance,SUM,1,8
+Qwen3-8B,100,011,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,100,011,0.0,variance,MIN,1,24
+Qwen3-8B,100,011,0.0,variance,COUNT,1,34
+Qwen3-8B,100,011,0.0,variance,select,1,42
+Qwen3-8B,100,111,0.0,transfer,AVG,3,3 4 6
+Qwen3-8B,100,111,0.0,transfer,SUM,1,8
+Qwen3-8B,100,111,0.0,transfer,MAX,2,18 22
+Qwen3-8B,100,111,0.0,transfer,MIN,3,25 27 30
+Qwen3-8B,100,111,0.0,transfer,COUNT,2,34 36
+Qwen3-8B,100,111,0.0,transfer,select,1,47
+Qwen3-8B,100,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,100,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,100,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,100,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,100,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,100,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,100,111,0.0,variance,AVG,2,1 3
+Qwen3-8B,100,111,0.0,variance,SUM,1,8
+Qwen3-8B,100,111,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,100,111,0.0,variance,MIN,1,24
+Qwen3-8B,100,111,0.0,variance,COUNT,1,34
+Qwen3-8B,100,111,0.0,variance,select,1,42
+Qwen3-8B,100,R1110,0.0,transfer,AVG,2,6 7
+Qwen3-8B,100,R1110,0.0,transfer,SUM,1,8
+Qwen3-8B,100,R1110,0.0,transfer,MAX,1,18
+Qwen3-8B,100,R1110,0.0,transfer,MIN,1,30
+Qwen3-8B,100,R1110,0.0,transfer,COUNT,2,35 36
+Qwen3-8B,100,R1110,0.0,transfer,select,1,47
+Qwen3-8B,100,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,100,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,100,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,100,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,100,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,100,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,100,R1110,0.0,variance,AVG,2,1 3
+Qwen3-8B,100,R1110,0.0,variance,SUM,1,8
+Qwen3-8B,100,R1110,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,100,R1110,0.0,variance,MIN,1,24
+Qwen3-8B,100,R1110,0.0,variance,COUNT,1,34
+Qwen3-8B,100,R1110,0.0,variance,select,1,42
+Qwen3-8B,100,R1111,0.0,transfer,AVG,3,1 4 7
+Qwen3-8B,100,R1111,0.0,transfer,SUM,1,8
+Qwen3-8B,100,R1111,0.0,transfer,MAX,1,18
+Qwen3-8B,100,R1111,0.0,transfer,MIN,2,27 30
+Qwen3-8B,100,R1111,0.0,transfer,COUNT,3,35 36 38
+Qwen3-8B,100,R1111,0.0,transfer,select,1,47
+Qwen3-8B,100,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,100,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,100,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,100,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,100,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,100,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,100,R1111,0.0,variance,AVG,2,1 3
+Qwen3-8B,100,R1111,0.0,variance,SUM,1,8
+Qwen3-8B,100,R1111,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,100,R1111,0.0,variance,MIN,1,24
+Qwen3-8B,100,R1111,0.0,variance,COUNT,1,34
+Qwen3-8B,100,R1111,0.0,variance,select,1,42
+Qwen3-8B,001,101,0.0,transfer,AVG,2,1 3
+Qwen3-8B,001,101,0.0,transfer,SUM,1,9
+Qwen3-8B,001,101,0.0,transfer,MAX,2,17 21
+Qwen3-8B,001,101,0.0,transfer,MIN,1,25
+Qwen3-8B,001,101,0.0,transfer,COUNT,1,34
+Qwen3-8B,001,101,0.0,transfer,select,3,41 44 47
+Qwen3-8B,001,101,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,001,101,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,001,101,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,001,101,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,001,101,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,001,101,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,001,101,0.0,variance,AVG,2,1 3
+Qwen3-8B,001,101,0.0,variance,SUM,1,8
+Qwen3-8B,001,101,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,001,101,0.0,variance,MIN,1,24
+Qwen3-8B,001,101,0.0,variance,COUNT,1,34
+Qwen3-8B,001,101,0.0,variance,select,1,42
+Qwen3-8B,001,011,0.0,transfer,AVG,1,4
+Qwen3-8B,001,011,0.0,transfer,SUM,1,15
+Qwen3-8B,001,011,0.0,transfer,MAX,6,16 17 18 19 21 23
+Qwen3-8B,001,011,0.0,transfer,MIN,2,26 27
+Qwen3-8B,001,011,0.0,transfer,COUNT,1,34
+Qwen3-8B,001,011,0.0,transfer,select,1,42
+Qwen3-8B,001,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,001,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,001,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,001,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,001,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,001,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,001,011,0.0,variance,AVG,2,1 3
+Qwen3-8B,001,011,0.0,variance,SUM,1,8
+Qwen3-8B,001,011,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,001,011,0.0,variance,MIN,1,24
+Qwen3-8B,001,011,0.0,variance,COUNT,1,34
+Qwen3-8B,001,011,0.0,variance,select,1,42
+Qwen3-8B,001,111,0.0,transfer,AVG,4,2 3 4 6
+Qwen3-8B,001,111,0.0,transfer,SUM,2,9 15
+Qwen3-8B,001,111,0.0,transfer,MAX,3,17 18 21
+Qwen3-8B,001,111,0.0,transfer,MIN,4,25 27 28 30
+Qwen3-8B,001,111,0.0,transfer,COUNT,2,34 37
+Qwen3-8B,001,111,0.0,transfer,select,1,42
+Qwen3-8B,001,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,001,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,001,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,001,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,001,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,001,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,001,111,0.0,variance,AVG,2,1 3
+Qwen3-8B,001,111,0.0,variance,SUM,1,8
+Qwen3-8B,001,111,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,001,111,0.0,variance,MIN,1,24
+Qwen3-8B,001,111,0.0,variance,COUNT,1,34
+Qwen3-8B,001,111,0.0,variance,select,1,42
+Qwen3-8B,001,R1110,0.0,transfer,AVG,1,7
+Qwen3-8B,001,R1110,0.0,transfer,SUM,4,8 9 11 15
+Qwen3-8B,001,R1110,0.0,transfer,MAX,3,17 19 21
+Qwen3-8B,001,R1110,0.0,transfer,MIN,2,25 27
+Qwen3-8B,001,R1110,0.0,transfer,COUNT,1,34
+Qwen3-8B,001,R1110,0.0,transfer,select,1,42
+Qwen3-8B,001,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,001,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,001,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,001,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,001,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,001,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,001,R1110,0.0,variance,AVG,2,1 3
+Qwen3-8B,001,R1110,0.0,variance,SUM,1,8
+Qwen3-8B,001,R1110,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,001,R1110,0.0,variance,MIN,1,24
+Qwen3-8B,001,R1110,0.0,variance,COUNT,1,34
+Qwen3-8B,001,R1110,0.0,variance,select,1,42
+Qwen3-8B,001,R1111,0.0,transfer,AVG,1,7
+Qwen3-8B,001,R1111,0.0,transfer,SUM,2,10 15
+Qwen3-8B,001,R1111,0.0,transfer,MAX,2,17 21
+Qwen3-8B,001,R1111,0.0,transfer,MIN,1,25
+Qwen3-8B,001,R1111,0.0,transfer,COUNT,2,34 38
+Qwen3-8B,001,R1111,0.0,transfer,select,1,42
+Qwen3-8B,001,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,001,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,001,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,001,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,001,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,001,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,001,R1111,0.0,variance,AVG,2,1 3
+Qwen3-8B,001,R1111,0.0,variance,SUM,1,8
+Qwen3-8B,001,R1111,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,001,R1111,0.0,variance,MIN,1,24
+Qwen3-8B,001,R1111,0.0,variance,COUNT,1,34
+Qwen3-8B,001,R1111,0.0,variance,select,1,42
+Qwen3-8B,101,011,0.0,transfer,AVG,2,2 6
+Qwen3-8B,101,011,0.0,transfer,SUM,2,8 9
+Qwen3-8B,101,011,0.0,transfer,MAX,6,16 17 18 20 21 22
+Qwen3-8B,101,011,0.0,transfer,MIN,2,24 26
+Qwen3-8B,101,011,0.0,transfer,COUNT,4,34 36 37 39
+Qwen3-8B,101,011,0.0,transfer,select,1,42
+Qwen3-8B,101,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,101,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,101,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,101,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,101,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,101,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,101,011,0.0,variance,AVG,2,1 3
+Qwen3-8B,101,011,0.0,variance,SUM,1,8
+Qwen3-8B,101,011,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,101,011,0.0,variance,MIN,1,24
+Qwen3-8B,101,011,0.0,variance,COUNT,1,34
+Qwen3-8B,101,011,0.0,variance,select,1,42
+Qwen3-8B,101,111,1.0,transfer,AVG,1,1
+Qwen3-8B,101,111,1.0,transfer,SUM,1,8
+Qwen3-8B,101,111,1.0,transfer,MAX,1,18
+Qwen3-8B,101,111,1.0,transfer,MIN,2,24 25
+Qwen3-8B,101,111,1.0,transfer,COUNT,1,34
+Qwen3-8B,101,111,1.0,transfer,select,4,41 42 45 47
+Qwen3-8B,101,111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,101,111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,101,111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,101,111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,101,111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,101,111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,101,111,1.0,variance,AVG,2,1 3
+Qwen3-8B,101,111,1.0,variance,SUM,1,8
+Qwen3-8B,101,111,1.0,variance,MAX,3,17 22 23
+Qwen3-8B,101,111,1.0,variance,MIN,1,24
+Qwen3-8B,101,111,1.0,variance,COUNT,1,34
+Qwen3-8B,101,111,1.0,variance,select,1,42
+Qwen3-8B,101,R1110,1.0,transfer,AVG,1,7
+Qwen3-8B,101,R1110,1.0,transfer,SUM,1,11
+Qwen3-8B,101,R1110,1.0,transfer,MAX,3,19 20 23
+Qwen3-8B,101,R1110,1.0,transfer,MIN,2,24 27
+Qwen3-8B,101,R1110,1.0,transfer,COUNT,2,35 38
+Qwen3-8B,101,R1110,1.0,transfer,select,3,42 45 47
+Qwen3-8B,101,R1110,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,101,R1110,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,101,R1110,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,101,R1110,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,101,R1110,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,101,R1110,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,101,R1110,1.0,variance,AVG,2,1 3
+Qwen3-8B,101,R1110,1.0,variance,SUM,1,8
+Qwen3-8B,101,R1110,1.0,variance,MAX,3,17 22 23
+Qwen3-8B,101,R1110,1.0,variance,MIN,1,24
+Qwen3-8B,101,R1110,1.0,variance,COUNT,1,34
+Qwen3-8B,101,R1110,1.0,variance,select,1,42
+Qwen3-8B,101,R1111,1.0,transfer,AVG,1,7
+Qwen3-8B,101,R1111,1.0,transfer,SUM,1,8
+Qwen3-8B,101,R1111,1.0,transfer,MAX,1,20
+Qwen3-8B,101,R1111,1.0,transfer,MIN,1,24
+Qwen3-8B,101,R1111,1.0,transfer,COUNT,1,38
+Qwen3-8B,101,R1111,1.0,transfer,select,3,42 45 47
+Qwen3-8B,101,R1111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,101,R1111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,101,R1111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,101,R1111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,101,R1111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,101,R1111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,101,R1111,1.0,variance,AVG,2,1 3
+Qwen3-8B,101,R1111,1.0,variance,SUM,1,8
+Qwen3-8B,101,R1111,1.0,variance,MAX,3,17 22 23
+Qwen3-8B,101,R1111,1.0,variance,MIN,1,24
+Qwen3-8B,101,R1111,1.0,variance,COUNT,1,34
+Qwen3-8B,101,R1111,1.0,variance,select,1,42
+Qwen3-8B,011,111,0.0,transfer,AVG,2,2 6
+Qwen3-8B,011,111,0.0,transfer,SUM,1,9
+Qwen3-8B,011,111,0.0,transfer,MAX,1,18
+Qwen3-8B,011,111,0.0,transfer,MIN,2,25 26
+Qwen3-8B,011,111,0.0,transfer,COUNT,1,34
+Qwen3-8B,011,111,0.0,transfer,select,3,43 44 47
+Qwen3-8B,011,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,011,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,011,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,011,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,011,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,011,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,011,111,0.0,variance,AVG,2,1 3
+Qwen3-8B,011,111,0.0,variance,SUM,1,8
+Qwen3-8B,011,111,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,011,111,0.0,variance,MIN,1,24
+Qwen3-8B,011,111,0.0,variance,COUNT,1,34
+Qwen3-8B,011,111,0.0,variance,select,1,42
+Qwen3-8B,011,R1110,0.0,transfer,AVG,1,7
+Qwen3-8B,011,R1110,0.0,transfer,SUM,2,9 11
+Qwen3-8B,011,R1110,0.0,transfer,MAX,7,16 17 18 19 21 22 23
+Qwen3-8B,011,R1110,0.0,transfer,MIN,1,26
+Qwen3-8B,011,R1110,0.0,transfer,COUNT,6,34 35 36 37 38 39
+Qwen3-8B,011,R1110,0.0,transfer,select,3,43 44 47
+Qwen3-8B,011,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,011,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,011,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,011,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,011,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,011,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,011,R1110,0.0,variance,AVG,2,1 3
+Qwen3-8B,011,R1110,0.0,variance,SUM,1,8
+Qwen3-8B,011,R1110,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,011,R1110,0.0,variance,MIN,1,24
+Qwen3-8B,011,R1110,0.0,variance,COUNT,1,34
+Qwen3-8B,011,R1110,0.0,variance,select,1,42
+Qwen3-8B,011,R1111,0.0,transfer,AVG,1,7
+Qwen3-8B,011,R1111,0.0,transfer,SUM,1,10
+Qwen3-8B,011,R1111,0.0,transfer,MAX,5,16 17 18 21 22
+Qwen3-8B,011,R1111,0.0,transfer,MIN,1,26
+Qwen3-8B,011,R1111,0.0,transfer,COUNT,2,37 38
+Qwen3-8B,011,R1111,0.0,transfer,select,3,43 44 47
+Qwen3-8B,011,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,011,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,011,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,011,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,011,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,011,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,011,R1111,0.0,variance,AVG,2,1 3
+Qwen3-8B,011,R1111,0.0,variance,SUM,1,8
+Qwen3-8B,011,R1111,0.0,variance,MAX,3,17 22 23
+Qwen3-8B,011,R1111,0.0,variance,MIN,1,24
+Qwen3-8B,011,R1111,0.0,variance,COUNT,1,34
+Qwen3-8B,011,R1111,0.0,variance,select,1,42
+Qwen3-8B,111,R1110,1.0,transfer,AVG,1,7
+Qwen3-8B,111,R1110,1.0,transfer,SUM,2,8 11
+Qwen3-8B,111,R1110,1.0,transfer,MAX,1,18
+Qwen3-8B,111,R1110,1.0,transfer,MIN,2,25 27
+Qwen3-8B,111,R1110,1.0,transfer,COUNT,3,34 35 38
+Qwen3-8B,111,R1110,1.0,transfer,select,2,41 46
+Qwen3-8B,111,R1110,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,111,R1110,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,111,R1110,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,111,R1110,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,111,R1110,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,111,R1110,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,111,R1110,1.0,variance,AVG,2,1 3
+Qwen3-8B,111,R1110,1.0,variance,SUM,1,8
+Qwen3-8B,111,R1110,1.0,variance,MAX,3,17 22 23
+Qwen3-8B,111,R1110,1.0,variance,MIN,1,24
+Qwen3-8B,111,R1110,1.0,variance,COUNT,1,34
+Qwen3-8B,111,R1110,1.0,variance,select,1,42
+Qwen3-8B,111,R1111,1.0,transfer,AVG,1,7
+Qwen3-8B,111,R1111,1.0,transfer,SUM,2,9 10
+Qwen3-8B,111,R1111,1.0,transfer,MAX,1,18
+Qwen3-8B,111,R1111,1.0,transfer,MIN,2,24 25
+Qwen3-8B,111,R1111,1.0,transfer,COUNT,1,38
+Qwen3-8B,111,R1111,1.0,transfer,select,1,41
+Qwen3-8B,111,R1111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,111,R1111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,111,R1111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,111,R1111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,111,R1111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,111,R1111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,111,R1111,1.0,variance,AVG,2,1 3
+Qwen3-8B,111,R1111,1.0,variance,SUM,1,8
+Qwen3-8B,111,R1111,1.0,variance,MAX,3,17 22 23
+Qwen3-8B,111,R1111,1.0,variance,MIN,1,24
+Qwen3-8B,111,R1111,1.0,variance,COUNT,1,34
+Qwen3-8B,111,R1111,1.0,variance,select,1,42
+Qwen3-8B,R1110,R1111,1.0,transfer,AVG,1,1
+Qwen3-8B,R1110,R1111,1.0,transfer,SUM,4,8 9 10 11
+Qwen3-8B,R1110,R1111,1.0,transfer,MAX,2,19 23
+Qwen3-8B,R1110,R1111,1.0,transfer,MIN,2,24 27
+Qwen3-8B,R1110,R1111,1.0,transfer,COUNT,2,37 38
+Qwen3-8B,R1110,R1111,1.0,transfer,select,3,40 41 46
+Qwen3-8B,R1110,R1111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Qwen3-8B,R1110,R1111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Qwen3-8B,R1110,R1111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Qwen3-8B,R1110,R1111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Qwen3-8B,R1110,R1111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Qwen3-8B,R1110,R1111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Qwen3-8B,R1110,R1111,1.0,variance,AVG,2,1 3
+Qwen3-8B,R1110,R1111,1.0,variance,SUM,1,8
+Qwen3-8B,R1110,R1111,1.0,variance,MAX,3,17 22 23
+Qwen3-8B,R1110,R1111,1.0,variance,MIN,1,24
+Qwen3-8B,R1110,R1111,1.0,variance,COUNT,1,34
+Qwen3-8B,R1110,R1111,1.0,variance,select,1,42
+Hermes-3-Llama-3.1-8B,000,100,0.0,transfer,AVG,2,1 3
+Hermes-3-Llama-3.1-8B,000,100,0.0,transfer,SUM,4,9 11 12 15
+Hermes-3-Llama-3.1-8B,000,100,0.0,transfer,MAX,1,22
+Hermes-3-Llama-3.1-8B,000,100,0.0,transfer,MIN,3,26 27 30
+Hermes-3-Llama-3.1-8B,000,100,0.0,transfer,COUNT,1,34
+Hermes-3-Llama-3.1-8B,000,100,0.0,transfer,select,1,47
+Hermes-3-Llama-3.1-8B,000,100,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,000,100,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,000,100,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,000,100,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,000,100,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,000,100,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,000,100,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,000,100,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,000,100,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,000,100,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,000,100,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,000,100,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,000,001,0.0,transfer,AVG,3,1 3 6
+Hermes-3-Llama-3.1-8B,000,001,0.0,transfer,SUM,3,8 11 15
+Hermes-3-Llama-3.1-8B,000,001,0.0,transfer,MAX,3,17 19 22
+Hermes-3-Llama-3.1-8B,000,001,0.0,transfer,MIN,1,27
+Hermes-3-Llama-3.1-8B,000,001,0.0,transfer,COUNT,2,34 37
+Hermes-3-Llama-3.1-8B,000,001,0.0,transfer,select,1,41
+Hermes-3-Llama-3.1-8B,000,001,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,000,001,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,000,001,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,000,001,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,000,001,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,000,001,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,000,001,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,000,001,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,000,001,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,000,001,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,000,001,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,000,001,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,000,101,0.0,transfer,AVG,2,4 6
+Hermes-3-Llama-3.1-8B,000,101,0.0,transfer,SUM,3,8 11 15
+Hermes-3-Llama-3.1-8B,000,101,0.0,transfer,MAX,1,22
+Hermes-3-Llama-3.1-8B,000,101,0.0,transfer,MIN,2,27 30
+Hermes-3-Llama-3.1-8B,000,101,0.0,transfer,COUNT,5,32 34 35 36 39
+Hermes-3-Llama-3.1-8B,000,101,0.0,transfer,select,1,47
+Hermes-3-Llama-3.1-8B,000,101,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,000,101,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,000,101,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,000,101,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,000,101,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,000,101,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,000,101,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,000,101,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,000,101,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,000,101,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,000,101,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,000,101,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,000,011,0.0,transfer,AVG,2,4 6
+Hermes-3-Llama-3.1-8B,000,011,0.0,transfer,SUM,2,8 11
+Hermes-3-Llama-3.1-8B,000,011,0.0,transfer,MAX,3,18 20 22
+Hermes-3-Llama-3.1-8B,000,011,0.0,transfer,MIN,1,30
+Hermes-3-Llama-3.1-8B,000,011,0.0,transfer,COUNT,1,34
+Hermes-3-Llama-3.1-8B,000,011,0.0,transfer,select,1,41
+Hermes-3-Llama-3.1-8B,000,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,000,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,000,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,000,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,000,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,000,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,000,011,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,000,011,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,000,011,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,000,011,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,000,011,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,000,011,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,000,111,0.0,transfer,AVG,1,4
+Hermes-3-Llama-3.1-8B,000,111,0.0,transfer,SUM,2,8 11
+Hermes-3-Llama-3.1-8B,000,111,0.0,transfer,MAX,2,17 22
+Hermes-3-Llama-3.1-8B,000,111,0.0,transfer,MIN,1,30
+Hermes-3-Llama-3.1-8B,000,111,0.0,transfer,COUNT,5,32 35 36 37 39
+Hermes-3-Llama-3.1-8B,000,111,0.0,transfer,select,1,41
+Hermes-3-Llama-3.1-8B,000,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,000,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,000,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,000,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,000,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,000,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,000,111,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,000,111,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,000,111,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,000,111,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,000,111,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,000,111,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,transfer,AVG,1,7
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,transfer,SUM,1,8
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,transfer,MAX,1,22
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,transfer,MIN,1,30
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,transfer,COUNT,2,34 35
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,transfer,select,2,41 43
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,000,R1110,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,transfer,AVG,1,7
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,transfer,SUM,1,8
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,transfer,MAX,1,22
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,transfer,MIN,1,30
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,transfer,COUNT,3,34 35 38
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,transfer,select,1,43
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,000,R1111,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,100,001,0.0,transfer,AVG,1,6
+Hermes-3-Llama-3.1-8B,100,001,0.0,transfer,SUM,1,8
+Hermes-3-Llama-3.1-8B,100,001,0.0,transfer,MAX,3,17 18 22
+Hermes-3-Llama-3.1-8B,100,001,0.0,transfer,MIN,1,27
+Hermes-3-Llama-3.1-8B,100,001,0.0,transfer,COUNT,1,36
+Hermes-3-Llama-3.1-8B,100,001,0.0,transfer,select,1,41
+Hermes-3-Llama-3.1-8B,100,001,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,100,001,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,100,001,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,100,001,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,100,001,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,100,001,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,100,001,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,100,001,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,100,001,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,100,001,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,100,001,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,100,001,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,100,101,0.0,transfer,AVG,4,1 3 4 6
+Hermes-3-Llama-3.1-8B,100,101,0.0,transfer,SUM,1,8
+Hermes-3-Llama-3.1-8B,100,101,0.0,transfer,MAX,3,17 18 23
+Hermes-3-Llama-3.1-8B,100,101,0.0,transfer,MIN,3,24 27 30
+Hermes-3-Llama-3.1-8B,100,101,0.0,transfer,COUNT,2,34 36
+Hermes-3-Llama-3.1-8B,100,101,0.0,transfer,select,1,41
+Hermes-3-Llama-3.1-8B,100,101,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,100,101,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,100,101,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,100,101,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,100,101,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,100,101,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,100,101,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,100,101,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,100,101,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,100,101,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,100,101,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,100,101,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,100,011,0.0,transfer,AVG,2,4 6
+Hermes-3-Llama-3.1-8B,100,011,0.0,transfer,SUM,1,8
+Hermes-3-Llama-3.1-8B,100,011,0.0,transfer,MAX,3,20 22 23
+Hermes-3-Llama-3.1-8B,100,011,0.0,transfer,MIN,1,27
+Hermes-3-Llama-3.1-8B,100,011,0.0,transfer,COUNT,1,36
+Hermes-3-Llama-3.1-8B,100,011,0.0,transfer,select,1,41
+Hermes-3-Llama-3.1-8B,100,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,100,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,100,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,100,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,100,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,100,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,100,011,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,100,011,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,100,011,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,100,011,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,100,011,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,100,011,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,100,111,0.0,transfer,AVG,1,4
+Hermes-3-Llama-3.1-8B,100,111,0.0,transfer,SUM,1,8
+Hermes-3-Llama-3.1-8B,100,111,0.0,transfer,MAX,3,17 18 22
+Hermes-3-Llama-3.1-8B,100,111,0.0,transfer,MIN,1,27
+Hermes-3-Llama-3.1-8B,100,111,0.0,transfer,COUNT,1,34
+Hermes-3-Llama-3.1-8B,100,111,0.0,transfer,select,2,41 47
+Hermes-3-Llama-3.1-8B,100,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,100,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,100,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,100,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,100,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,100,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,100,111,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,100,111,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,100,111,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,100,111,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,100,111,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,100,111,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,transfer,AVG,1,7
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,transfer,SUM,1,8
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,transfer,MAX,3,17 18 20
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,transfer,MIN,1,27
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,transfer,COUNT,1,36
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,transfer,select,1,41
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,100,R1110,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,transfer,AVG,1,7
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,transfer,SUM,1,8
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,transfer,MAX,3,17 18 23
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,transfer,MIN,1,27
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,transfer,COUNT,2,36 38
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,transfer,select,2,41 47
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,100,R1111,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,001,101,0.0,transfer,AVG,3,1 3 4
+Hermes-3-Llama-3.1-8B,001,101,0.0,transfer,SUM,1,9
+Hermes-3-Llama-3.1-8B,001,101,0.0,transfer,MAX,2,17 21
+Hermes-3-Llama-3.1-8B,001,101,0.0,transfer,MIN,3,24 25 27
+Hermes-3-Llama-3.1-8B,001,101,0.0,transfer,COUNT,1,34
+Hermes-3-Llama-3.1-8B,001,101,0.0,transfer,select,1,41
+Hermes-3-Llama-3.1-8B,001,101,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,001,101,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,001,101,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,001,101,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,001,101,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,001,101,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,001,101,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,001,101,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,001,101,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,001,101,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,001,101,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,001,101,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,001,011,0.0,transfer,AVG,1,4
+Hermes-3-Llama-3.1-8B,001,011,0.0,transfer,SUM,3,8 11 15
+Hermes-3-Llama-3.1-8B,001,011,0.0,transfer,MAX,7,16 17 18 19 20 21 23
+Hermes-3-Llama-3.1-8B,001,011,0.0,transfer,MIN,1,27
+Hermes-3-Llama-3.1-8B,001,011,0.0,transfer,COUNT,2,34 37
+Hermes-3-Llama-3.1-8B,001,011,0.0,transfer,select,1,42
+Hermes-3-Llama-3.1-8B,001,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,001,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,001,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,001,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,001,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,001,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,001,011,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,001,011,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,001,011,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,001,011,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,001,011,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,001,011,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,001,111,0.0,transfer,AVG,1,4
+Hermes-3-Llama-3.1-8B,001,111,0.0,transfer,SUM,4,8 9 11 15
+Hermes-3-Llama-3.1-8B,001,111,0.0,transfer,MAX,3,17 18 21
+Hermes-3-Llama-3.1-8B,001,111,0.0,transfer,MIN,1,27
+Hermes-3-Llama-3.1-8B,001,111,0.0,transfer,COUNT,1,34
+Hermes-3-Llama-3.1-8B,001,111,0.0,transfer,select,1,42
+Hermes-3-Llama-3.1-8B,001,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,001,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,001,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,001,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,001,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,001,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,001,111,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,001,111,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,001,111,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,001,111,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,001,111,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,001,111,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,transfer,AVG,1,7
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,transfer,SUM,4,8 9 11 15
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,transfer,MAX,2,17 19
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,transfer,MIN,1,27
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,transfer,COUNT,3,34 37 38
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,transfer,select,1,42
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,001,R1110,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,transfer,AVG,1,7
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,transfer,SUM,3,8 10 15
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,transfer,MAX,2,17 21
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,transfer,MIN,1,27
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,transfer,COUNT,1,38
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,transfer,select,2,41 42
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,001,R1111,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,101,011,0.0,transfer,AVG,4,0 2 4 6
+Hermes-3-Llama-3.1-8B,101,011,0.0,transfer,SUM,4,8 9 11 15
+Hermes-3-Llama-3.1-8B,101,011,0.0,transfer,MAX,6,16 17 18 20 21 22
+Hermes-3-Llama-3.1-8B,101,011,0.0,transfer,MIN,1,24
+Hermes-3-Llama-3.1-8B,101,011,0.0,transfer,COUNT,2,34 39
+Hermes-3-Llama-3.1-8B,101,011,0.0,transfer,select,1,42
+Hermes-3-Llama-3.1-8B,101,011,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,101,011,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,101,011,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,101,011,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,101,011,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,101,011,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,101,011,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,101,011,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,101,011,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,101,011,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,101,011,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,101,011,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,101,111,0.0,transfer,AVG,2,1 4
+Hermes-3-Llama-3.1-8B,101,111,0.0,transfer,SUM,3,8 11 15
+Hermes-3-Llama-3.1-8B,101,111,0.0,transfer,MAX,1,18
+Hermes-3-Llama-3.1-8B,101,111,0.0,transfer,MIN,3,24 25 27
+Hermes-3-Llama-3.1-8B,101,111,0.0,transfer,COUNT,2,34 37
+Hermes-3-Llama-3.1-8B,101,111,0.0,transfer,select,3,41 42 47
+Hermes-3-Llama-3.1-8B,101,111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,101,111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,101,111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,101,111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,101,111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,101,111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,101,111,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,101,111,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,101,111,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,101,111,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,101,111,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,101,111,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,transfer,AVG,1,7
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,transfer,SUM,3,8 11 15
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,transfer,MAX,4,19 20 21 23
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,transfer,MIN,2,24 27
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,transfer,COUNT,3,34 35 38
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,transfer,select,2,42 47
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,101,R1110,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,transfer,AVG,1,7
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,transfer,SUM,4,8 9 10 15
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,transfer,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,transfer,MIN,1,24
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,transfer,COUNT,1,38
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,transfer,select,2,42 47
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,101,R1111,0.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,011,111,1.0,transfer,AVG,4,0 1 2 6
+Hermes-3-Llama-3.1-8B,011,111,1.0,transfer,SUM,1,9
+Hermes-3-Llama-3.1-8B,011,111,1.0,transfer,MAX,1,18
+Hermes-3-Llama-3.1-8B,011,111,1.0,transfer,MIN,3,24 25 26
+Hermes-3-Llama-3.1-8B,011,111,1.0,transfer,COUNT,1,34
+Hermes-3-Llama-3.1-8B,011,111,1.0,transfer,select,4,41 43 44 47
+Hermes-3-Llama-3.1-8B,011,111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,011,111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,011,111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,011,111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,011,111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,011,111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,011,111,1.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,011,111,1.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,011,111,1.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,011,111,1.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,011,111,1.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,011,111,1.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,transfer,AVG,1,7
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,transfer,SUM,1,11
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,transfer,MAX,6,16 17 18 19 22 23
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,transfer,MIN,2,24 26
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,transfer,COUNT,3,35 38 39
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,transfer,select,4,43 44 46 47
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,011,R1110,1.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,transfer,AVG,1,7
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,transfer,SUM,2,10 11
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,transfer,MAX,6,16 17 18 20 21 22
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,transfer,MIN,1,26
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,transfer,COUNT,1,38
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,transfer,select,5,40 41 43 44 47
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,011,R1111,1.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,transfer,AVG,1,7
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,transfer,SUM,1,11
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,transfer,MAX,1,18
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,transfer,MIN,1,25
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,transfer,COUNT,1,34
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,transfer,select,2,41 46
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,111,R1110,1.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,transfer,AVG,1,7
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,transfer,SUM,3,9 10 11
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,transfer,MAX,1,18
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,transfer,MIN,2,24 25
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,transfer,COUNT,3,34 37 38
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,transfer,select,1,41
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,111,R1111,1.0,variance,select,1,41
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,transfer,AVG,1,4
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,transfer,SUM,3,9 10 11
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,transfer,MAX,4,19 20 21 23
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,transfer,MIN,1,24
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,transfer,COUNT,2,37 38
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,transfer,select,3,40 41 46
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,random,AVG,8,0 1 2 3 4 5 6 7
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,random,SUM,8,8 9 10 11 12 13 14 15
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,random,MAX,8,16 17 18 19 20 21 22 23
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,random,MIN,8,24 25 26 27 28 29 30 31
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,random,COUNT,8,32 33 34 35 36 37 38 39
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,random,select,8,40 41 42 43 44 45 46 47
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,variance,AVG,1,4
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,variance,SUM,1,11
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,variance,MAX,1,17
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,variance,MIN,1,27
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,variance,COUNT,1,34
+Hermes-3-Llama-3.1-8B,R1110,R1111,1.0,variance,select,1,41

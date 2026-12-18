@@ -1,0 +1,18 @@
+{
+  "started": "2026-11-25T18:39:49.202996+00:00",
+  "split": "smoke",
+  "runtime": {
+    "torch": "2.5.1+cu121",
+    "transformers": "4.51.3",
+    "python": "3.11.10",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "layers": 36,
+    "heads": 32,
+    "model_config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+    "allocated_gib": 15.25645112991333
+  },
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "bb0cecb6380fb3c2c0c01787a3518168002478abd25d46a2c38eb8146576bba5",
+  "common_sha256": "59409c3a4dee126812a5c408014a2445322d27289afbb44e91ffc2e9052b6907",
+  "data_sha256": "0069f8993a0fd97dfc363330e4879bd9fd88b36f89dcd0459fc5a8fbbef28c90"
+}

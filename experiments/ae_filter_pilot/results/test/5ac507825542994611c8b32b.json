@@ -1,0 +1,78 @@
+{
+  "id": "5ac507825542994611c8b32b",
+  "features": {
+    "bm25_max": 12.76578897776253,
+    "bm25_mean": 4.511118744723321,
+    "bm25_boundary_margin": 0.7623946185444841,
+    "bm25_kept_share": 0.6287763950050838,
+    "question_tokens": 30,
+    "context_tokens": 1841,
+    "filtered_context_tokens": 604,
+    "logit_entropy": 3.986569936387241e-05,
+    "logit_max_probability": 0.9999971389770508,
+    "ae": 0.4859776869416237,
+    "mass_context": 0.1432739458978176,
+    "mass_kept": 0.0683015682734549
+  },
+  "kept": [
+    0,
+    1,
+    3,
+    4
+  ],
+  "bm25_scores": [
+    6.677278957116233,
+    4.664948551645545,
+    2.314877978605359,
+    12.76578897776253,
+    4.256833330945581,
+    2.407427797496815,
+    2.210877168715696,
+    2.911240977871174,
+    3.4074749946731817,
+    3.4944387124010965
+  ],
+  "probe_seconds": 0.5963638229295611,
+  "preparation_seconds": 0.00939252506941557,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "I Am Furious (Yellow)",
+      "token_ids": [
+        40,
+        3303,
+        92331,
+        320,
+        47699,
+        8,
+        151645
+      ],
+      "input_tokens": 694,
+      "output_tokens": 7,
+      "seconds": 0.4364045220427215,
+      "truncated": false
+    },
+    "h0": {
+      "text": "I Am Furious (Yellow)",
+      "token_ids": [
+        40,
+        3303,
+        92331,
+        320,
+        47699,
+        8,
+        151645
+      ],
+      "input_tokens": 1962,
+      "output_tokens": 7,
+      "seconds": 0.7990135680884123,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.8427915177308023
+}

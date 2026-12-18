@@ -1,0 +1,74 @@
+{
+  "id": "5a909fe055429916514e7509",
+  "features": {
+    "bm25_max": 22.674244068403702,
+    "bm25_mean": 8.469814387576891,
+    "bm25_boundary_margin": 0.2846686563607701,
+    "bm25_kept_share": 0.6453345899777266,
+    "question_tokens": 60,
+    "context_tokens": 1229,
+    "filtered_context_tokens": 528,
+    "logit_entropy": 5.7146593235302134e-08,
+    "logit_max_probability": 1.0,
+    "ae": 0.7108728140592575,
+    "mass_context": 0.11562982015311718,
+    "mass_kept": 0.09371930733323097
+  },
+  "kept": [
+    1,
+    2,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    3.631278914177162,
+    6.5791889895538755,
+    9.43719321153355,
+    4.61215294333525,
+    4.267896595536328,
+    5.766896872816933,
+    5.466756266766307,
+    6.294520333193105,
+    22.674244068403702,
+    15.9680156804527
+  ],
+  "probe_seconds": 0.4408890111371875,
+  "preparation_seconds": 0.007617522031068802,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Dave Gettleman",
+      "token_ids": [
+        55730,
+        2126,
+        11239,
+        1515,
+        151645
+      ],
+      "input_tokens": 1381,
+      "output_tokens": 5,
+      "seconds": 0.5722462781704962,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Dave Gettleman",
+      "token_ids": [
+        55730,
+        2126,
+        11239,
+        1515,
+        151645
+      ],
+      "input_tokens": 650,
+      "output_tokens": 5,
+      "seconds": 0.3772317487746477,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.3994374829344451
+}

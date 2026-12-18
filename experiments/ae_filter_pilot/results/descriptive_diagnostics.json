@@ -1,0 +1,88 @@
+{
+  "status": "post-evaluation descriptive; gold supporting facts used only here; cases selected retrospectively",
+  "gold_support_title_coverage": {
+    "True": {
+      "n": 109,
+      "mean_filter_gain": 0.02273190621814475,
+      "beneficial": 6,
+      "harmful": 4,
+      "tied": 99
+    },
+    "False": {
+      "n": 91,
+      "mean_filter_gain": -0.25478477566389657,
+      "beneficial": 6,
+      "harmful": 31,
+      "tied": 54
+    }
+  },
+  "correlations_with_filter_gain": {
+    "ae": 0.17205362877169258,
+    "mass_context": -0.10496153186934727,
+    "mass_kept": -0.022009824070637264,
+    "bm25_kept_share": 0.16009745571274225,
+    "context_tokens": -0.05677063714382966
+  },
+  "cases": [
+    {
+      "label": "filter_improvement",
+      "id": "5a7ca0ef55429907fabeefd3",
+      "question": "Which professional tennis player was born first, Lucie Hradecká or Raffaella Reggi?",
+      "answer": "Raffaella Reggi",
+      "h0": "Lucie Hradecká",
+      "hF": "Raffaella Reggi",
+      "f1_h0": 0.0,
+      "f1_hF": 1.0,
+      "ae": 0.4762237221002579,
+      "decisions": {
+        "choice": {
+          "h0": 0,
+          "hF": 1,
+          "B": 0,
+          "B_AE": 0,
+          "fixed_best": 0
+        },
+        "predicted_gain": {
+          "B": -0.1845965339792759,
+          "B_AE": -0.17081379925808554
+        }
+      },
+      "kept_paragraph_titles": [
+        "Oslo Open",
+        "Andrea Hlaváčková",
+        "Lucie Hradecká",
+        "Raffaella Reggi"
+      ]
+    },
+    {
+      "label": "filter_harm",
+      "id": "5a77519c55429972597f14fa",
+      "question": "Which one the cast members in the film Only Lovers Left Alive also played in Othello?",
+      "answer": "Tom Hiddleston",
+      "h0": "Tom Hiddleston",
+      "hF": "None of the cast members in the film \"Only Lovers Left Alive\" played in \"Othello.\"",
+      "f1_h0": 1.0,
+      "f1_hF": 0.0,
+      "ae": 0.5208607241511345,
+      "decisions": {
+        "choice": {
+          "h0": 0,
+          "hF": 1,
+          "B": 0,
+          "B_AE": 0,
+          "fixed_best": 0
+        },
+        "predicted_gain": {
+          "B": -0.17831121566383823,
+          "B_AE": -0.17982801547316118
+        }
+      },
+      "kept_paragraph_titles": [
+        "Dave Wallis",
+        "General Hospital cast members",
+        "The Bill (series 16)",
+        "Geordie Shore (series 7)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "5ab5b0f75542992aa134a38c",
+  "features": {
+    "bm25_max": 5.660855244789893,
+    "bm25_mean": 2.339393358445506,
+    "bm25_boundary_margin": 0.1267437606331927,
+    "bm25_kept_share": 0.5571901647547439,
+    "question_tokens": 18,
+    "context_tokens": 1899,
+    "filtered_context_tokens": 729,
+    "logit_entropy": 0.0003166847745887935,
+    "logit_max_probability": 0.9999724626541138,
+    "ae": 0.4998435899615288,
+    "mass_context": 0.157005213201046,
+    "mass_kept": 0.10048679076135159
+  },
+  "kept": [
+    0,
+    1,
+    2,
+    8
+  ],
+  "bm25_scores": [
+    5.660855244789893,
+    2.351736912666937,
+    2.4295728773950125,
+    1.7835158901568249,
+    1.5647511758579378,
+    1.5368143046159384,
+    1.8681463730543038,
+    2.2249931520337443,
+    2.5927046733322094,
+    1.3808429805522602
+  ],
+  "probe_seconds": 0.5933137591928244,
+  "preparation_seconds": 0.008926096837967634,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Mona Leaves-a",
+      "token_ids": [
+        44,
+        6721,
+        77514,
+        7409,
+        151645
+      ],
+      "input_tokens": 2009,
+      "output_tokens": 5,
+      "seconds": 0.7241633357480168,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Mona Leaves-a",
+      "token_ids": [
+        44,
+        6721,
+        77514,
+        7409,
+        151645
+      ],
+      "input_tokens": 808,
+      "output_tokens": 5,
+      "seconds": 0.4045587610453367,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.7324825790710747
+}

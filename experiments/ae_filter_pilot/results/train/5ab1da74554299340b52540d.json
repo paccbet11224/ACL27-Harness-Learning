@@ -1,0 +1,72 @@
+{
+  "id": "5ab1da74554299340b52540d",
+  "features": {
+    "bm25_max": 11.695827621372564,
+    "bm25_mean": 3.116982800093882,
+    "bm25_boundary_margin": 2.323049417975595,
+    "bm25_kept_share": 0.9393667980429571,
+    "question_tokens": 24,
+    "context_tokens": 1094,
+    "filtered_context_tokens": 478,
+    "logit_entropy": 7.965387993635886e-08,
+    "logit_max_probability": 1.0,
+    "ae": 0.4868558868765831,
+    "mass_context": 0.15343698672950268,
+    "mass_kept": 0.11107452493160963
+  },
+  "kept": [
+    2,
+    5,
+    6,
+    8
+  ],
+  "bm25_scores": [
+    0.300097201990198,
+    0.32267136840096666,
+    11.695827621372564,
+    0.3132106935838343,
+    0.33469949453228487,
+    3.5619332592614565,
+    11.36439173164971,
+    0.3213218506585535,
+    2.65774891250788,
+    0.2979258669813735
+  ],
+  "probe_seconds": 0.3527812631800771,
+  "preparation_seconds": 0.006341132801026106,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Luke Greenfield",
+      "token_ids": [
+        58347,
+        7840,
+        2566,
+        151645
+      ],
+      "input_tokens": 1210,
+      "output_tokens": 4,
+      "seconds": 0.4468452618457377,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Luke Greenfield",
+      "token_ids": [
+        58347,
+        7840,
+        2566,
+        151645
+      ],
+      "input_tokens": 563,
+      "output_tokens": 4,
+      "seconds": 0.27715468732640147,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.084464093670249
+}

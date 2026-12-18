@@ -1,0 +1,74 @@
+{
+  "id": "5ac1682855429964131be1d2",
+  "features": {
+    "bm25_max": 11.394434143230884,
+    "bm25_mean": 3.830088452193858,
+    "bm25_boundary_margin": 0.7175297000434329,
+    "bm25_kept_share": 0.6764079627417564,
+    "question_tokens": 21,
+    "context_tokens": 1218,
+    "filtered_context_tokens": 518,
+    "logit_entropy": 2.0081390630366514e-06,
+    "logit_max_probability": 0.9999998807907104,
+    "ae": 0.47668640315532684,
+    "mass_context": 0.14770716428756714,
+    "mass_kept": 0.0962830288335681
+  },
+  "kept": [
+    0,
+    1,
+    4,
+    6
+  ],
+  "bm25_scores": [
+    11.394434143230884,
+    3.6500173169700902,
+    2.399615394906904,
+    2.9324876169266574,
+    6.945724636789356,
+    1.5671359369103661,
+    3.9168471737014112,
+    2.684061249225369,
+    2.1177747383758967,
+    0.6927863149016452
+  ],
+  "probe_seconds": 0.44011720223352313,
+  "preparation_seconds": 0.007213135715574026,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "New York City",
+      "token_ids": [
+        3564,
+        4261,
+        4311,
+        151645
+      ],
+      "input_tokens": 600,
+      "output_tokens": 4,
+      "seconds": 0.2757749264128506,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Washington, D.C.",
+      "token_ids": [
+        38131,
+        11,
+        422,
+        727,
+        13,
+        151645
+      ],
+      "input_tokens": 1331,
+      "output_tokens": 6,
+      "seconds": 0.603496178984642,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.3279133029282093
+}

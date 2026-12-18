@@ -1,0 +1,49 @@
+i,source_id,op,matching_rows,multi_agg,question,label,review,num_zero
+0,5155,AVG,1,0,"What's the average draw for the song ""stop messin' around""?",4.0,,0
+1,7941,AVG,1,0,What is the average launch date of the vmv-1 vessel in Germany?,1930.0,,0
+2,6392,AVG,1,0,"What is the average Laps for a grid smaller than 17, and a Constructor of williams - bmw, driven by jenson button?",10.0,,0
+3,7753,AVG,1,0,"Name the average 3rd place with winners of 0, 4th place of 0 and nation of pahang fa",0.0,,1
+4,6035,AVG,1,0,What are the number of episodes when the genre is modern drama and the highest average ratings points are 28?,20.0,,0
+5,3422,AVG,1,0,How many february games had a record of 29–24–9?,20.0,asks for number of games but label uses AVG of February,0
+6,7203,AVG,1,0,"What year was the runner-up Portugal with Italy in third place, and the gold keeper Nuno Hidalgo?",2013.0,,0
+7,5806,AVG,1,0,What are the number of floors for the building of td building redevelopment (office)?,17.0,,0
+8,3112,SUM,1,0,What is the rank for the team with a Time of 1:12.40.28?,5.0,,0
+9,7648,SUM,1,0,What is the sum of the erp w of the k222al call sign?,75.0,,0
+10,4177,SUM,1,0,What is the total of all to par with player Bob Rosburg?,15.0,,0
+11,2500,SUM,1,0,Tell me the sum of year for 5th result,1999.0,,0
+12,5677,SUM,1,0,What round was the nose tackle drafted?,12.0,,0
+13,7604,SUM,1,0,What is canada's margin?,2.0,,0
+14,7616,SUM,2,1,Which match did FCR 2001 Duisburg participate as the opponent?,21.0,,0
+15,7710,SUM,1,0,What was the total amount of points in 1978 with a Chassis of arrows fa1?,0.0,,1
+16,463,MAX,1,0,Name the most extra points for right tackle,0.0,,1
+17,1807,MAX,1,0,What is the largest vote result if loss/gain is -0.5%?,133.0,,0
+18,875,MAX,1,0,How many discs for the complete 4th series?,3.0,,0
+19,1399,MAX,1,0,What's the highest game number for a game in which Kris Humphries (8) did the high rebounds?,49.0,,0
+20,5866,MAX,1,0,What is the largest pick in round 8?,220.0,,0
+21,4738,MAX,1,0,Which Pick # has a College of concordia?,25.0,,0
+22,216,MAX,1,0,What is the maximum apogee for samos f3-3?,526.0,,0
+23,3312,MAX,1,0,What is the highest total medals winter athlete Clara Hughes has?,6.0,,0
+24,2958,MIN,1,0,What's the Lowest Volume Number that was published November 2004?,6.0,,0
+25,4484,MIN,1,0,"What is the lowest League Cup Goals, when Scorer is Denis Law?",1.0,,0
+26,1368,MIN,12,1,Name the least number,1.0,,0
+27,4992,MIN,1,0,"Can you tell me the lowest Points won that has the Total matches of 4, and the Total W-L-H of 4-0-0?",4.0,,0
+28,1192,MIN,1,0,What is the pf for Rebecca Jean Macphee?,79.0,,0
+29,1634,MIN,1,0,What is the minimum number of starts for the players having a best finish of T18?,25.0,,0
+30,3271,MIN,1,0,What is the lowest number of draws of the NTFA Div 2 Lilydale?,0.0,,1
+31,5698,MIN,4,1,Name the lowest round for when pole position and winning driver is michael schumacher,4.0,query also uses fastest lap,0
+32,5130,COUNT,0,0,What is the number of losses when the ties are lesser than 0?,0,number of losses vs row count,1
+33,6253,COUNT,1,0,What is the total pick number for a wide receiver?,1,pick number vs row count,0
+34,7059,COUNT,0,0,What is the total number of goals that has been played less than 38 times?,0,total goals vs row count,1
+35,451,COUNT,1,0,How many times was banbridge academy the winner?,1,,0
+36,1655,COUNT,1,0,How many years was lynn muscarella the high school principal and charlie wiltse the superintendent?,1,,0
+37,1736,COUNT,1,0,How many F.L. are listed for Formula Three Euroseries?,1,,0
+38,7188,COUNT,0,0,How many points did the team have that conceded 41 goals and finish in a place larger than 10?,0,points vs row count,1
+39,798,COUNT,1,0,Name the total number of grid for 30,1,grid number vs row count,0
+40,2881,select,1,0,Who is the winning driver of the race with no race as the winning manufacturer?,no race,,0
+41,936,select,1,0,Who performed with Tina Parekh?,karanvir bohra,,0
+42,3001,select,1,0,Name the week 6 when week 3 is 25 and week 7 is eliminated,27 +24= 51 *,,0
+43,4202,select,1,0,What was the from for the Date From of 2007-08-08?,bristol city,,0
+44,1157,select,1,0,What was the name that had a starting price of 11/1 and a jockey named Garrett Cotter?,garvivonnian,,0
+45,4600,select,1,0,Which rider had a time/retired od +19.909?,colin edwards,,0
+46,7260,select,1,0,What is the other that has 20.80% as the firefox?,0.51%,,0
+47,5726,select,1,0,What did the home team of essendon score?,13.11 (89),,0

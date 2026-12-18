@@ -1,0 +1,73 @@
+{
+  "id": "5ae213bf554299495565d9e6",
+  "features": {
+    "bm25_max": 6.19761155108021,
+    "bm25_mean": 3.4360444055169643,
+    "bm25_boundary_margin": 0.04631492243811319,
+    "bm25_kept_share": 0.5658191139536151,
+    "question_tokens": 13,
+    "context_tokens": 1059,
+    "filtered_context_tokens": 460,
+    "logit_entropy": 0.017436498776078224,
+    "logit_max_probability": 0.9977236390113831,
+    "ae": 0.5162398293614388,
+    "mass_context": 0.17793117091059685,
+    "mass_kept": 0.04228990990668535
+  },
+  "kept": [
+    0,
+    2,
+    5,
+    6
+  ],
+  "bm25_scores": [
+    5.0757184713207275,
+    2.6674260477039584,
+    5.128423866057294,
+    1.9969551435625155,
+    2.4521415840049525,
+    3.0400421218906155,
+    6.19761155108021,
+    2.9527584897218166,
+    1.8556395803750514,
+    2.9937271994525023
+  ],
+  "probe_seconds": 0.34771835105493665,
+  "preparation_seconds": 0.00564085878431797,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "bb0cecb6380fb3c2c0c01787a3518168002478abd25d46a2c38eb8146576bba5",
+  "branches": {
+    "h0": {
+      "text": "Wales",
+      "token_ids": [
+        54,
+        3831,
+        151645
+      ],
+      "input_tokens": 1164,
+      "output_tokens": 3,
+      "seconds": 0.40937793301418424,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Antigua and Barbuda",
+      "token_ids": [
+        17117,
+        90746,
+        323,
+        46042,
+        8053,
+        151645
+      ],
+      "input_tokens": 534,
+      "output_tokens": 6,
+      "seconds": 0.33256131736561656,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.0965468501672149
+}

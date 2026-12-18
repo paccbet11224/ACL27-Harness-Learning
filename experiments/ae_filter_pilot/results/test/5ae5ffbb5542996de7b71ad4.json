@@ -1,0 +1,71 @@
+{
+  "id": "5ae5ffbb5542996de7b71ad4",
+  "features": {
+    "bm25_max": 18.779129038465683,
+    "bm25_mean": 4.3029885286417855,
+    "bm25_boundary_margin": 0.2324681836701341,
+    "bm25_kept_share": 0.7056850940642418,
+    "question_tokens": 31,
+    "context_tokens": 1556,
+    "filtered_context_tokens": 582,
+    "logit_entropy": 0.0006302096298895776,
+    "logit_max_probability": 0.9999414682388306,
+    "ae": 0.49194225668907166,
+    "mass_context": 0.1450761966407299,
+    "mass_kept": 0.09313960373401642
+  },
+  "kept": [
+    0,
+    4,
+    7,
+    8
+  ],
+  "bm25_scores": [
+    4.609294252475416,
+    0.6106749203757581,
+    1.9990945831032991,
+    2.423794974766509,
+    3.6904236412480063,
+    1.8758428500883593,
+    2.7006957821045248,
+    3.2867017137302152,
+    18.779129038465683,
+    3.054233530060081
+  ],
+  "probe_seconds": 0.5219712886027992,
+  "preparation_seconds": 0.008229801896959543,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Argentinian",
+      "token_ids": [
+        2735,
+        43409,
+        1103,
+        151645
+      ],
+      "input_tokens": 1678,
+      "output_tokens": 4,
+      "seconds": 0.6222713990136981,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Argentine",
+      "token_ids": [
+        2735,
+        26872,
+        151645
+      ],
+      "input_tokens": 673,
+      "output_tokens": 3,
+      "seconds": 0.3107644207775593,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.4646801548078656
+}

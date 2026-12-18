@@ -1,0 +1,103 @@
+{
+  "id": "5ae3e5245542996836b02be7",
+  "features": {
+    "bm25_max": 2.588067504483537,
+    "bm25_mean": 1.7124128149463815,
+    "bm25_boundary_margin": 0.2991269177907836,
+    "bm25_kept_share": 0.5504263363633837,
+    "question_tokens": 13,
+    "context_tokens": 914,
+    "filtered_context_tokens": 517,
+    "logit_entropy": 0.007509944029152393,
+    "logit_max_probability": 0.9990726709365845,
+    "ae": 0.5517783164978027,
+    "mass_context": 0.21504460275173187,
+    "mass_kept": 0.08871545270085335
+  },
+  "kept": [
+    0,
+    2,
+    6,
+    7
+  ],
+  "bm25_scores": [
+    2.588067504483537,
+    0.9220154550162174,
+    2.3424104503291954,
+    1.0253347977032479,
+    1.8861930060473826,
+    1.236856671957245,
+    2.3097732420755577,
+    2.185319923838166,
+    1.0985646948297694,
+    1.5295924031834949
+  ],
+  "probe_seconds": 0.312127904035151,
+  "preparation_seconds": 0.005883275996893644,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "a romantic drama film about a young couple's love story",
+      "token_ids": [
+        64,
+        23467,
+        19584,
+        4531,
+        911,
+        264,
+        3908,
+        5625,
+        594,
+        2948,
+        3364,
+        151645
+      ],
+      "input_tokens": 591,
+      "output_tokens": 12,
+      "seconds": 0.5373010630719364,
+      "truncated": false
+    },
+    "h0": {
+      "text": "a romantic drama film about a young woman's love affair with a wealthy man, leading to her rejection by his family and eventual death",
+      "token_ids": [
+        64,
+        23467,
+        19584,
+        4531,
+        911,
+        264,
+        3908,
+        5220,
+        594,
+        2948,
+        29917,
+        448,
+        264,
+        27894,
+        883,
+        11,
+        6388,
+        311,
+        1059,
+        36901,
+        553,
+        806,
+        2997,
+        323,
+        41735,
+        4545,
+        151645
+      ],
+      "input_tokens": 1019,
+      "output_tokens": 27,
+      "seconds": 1.154356230981648,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 2.0109894247725606
+}

@@ -1,0 +1,9 @@
+# Screening protocol
+Written after the first Llama panel and 63 partial Qwen2.5 items. Exploratory, not a preregistration.
+- Fixed switches H2,H3,H4,H5 in even parity 0000 1111 1010 0101 1100 0011 1001 0110. Main effects alias three-way interactions. No claim of unique pairwise effects.
+- DB and ALF primary score is binary success times 100. ScienceWorld uses signed terminal score, and peak and 100% completion are diagnostic. Report separately.
+- For each dataset and model measure best minus worst. Full panel oracle gap = mean of model maxima minus max of mean. Both selected on test, optimistic diagnostic.
+- For every balanced half split, compare using a model's own 10 development items vs pooling the 4 models' 10 development items to select a configuration. Evaluate on complementary items. Average over tied winners. Also compare to picking with only the OTHER architecture families on development items (both Qwen excluded together). This is a split-half selectability diagnostic, not CAP.
+- Balance by category, even/even halves or floor/ceiling. Share splits across models. Spearman correlation of configuration rankings across halves, report fraction defined. Cross-model interaction = model-by-arm residual after subtracting both main effects. Estimate reproducible component with cross-half product. Small panel and dependent splits preclude sweeping claims.
+- Native Llama interface control on ALF 0000/1111, identical 20 games. Not part of main 1920.
+- Added a native DB interface diagnostic following early format failures, on the two models with server tool parsing enabled for the control (Llama 3.2 and Qwen3), first sampled question per SQL category and arms 0000/1111. The native control uses chat history and 192 tokens without newline stop. This changes several interface choices together.

@@ -1,0 +1,70 @@
+{
+  "id": "5ac3dd7d5542997ea680c956",
+  "features": {
+    "bm25_max": 13.577710218597796,
+    "bm25_mean": 4.178022491084542,
+    "bm25_boundary_margin": 0.006036599217161154,
+    "bm25_kept_share": 0.6369858463430876,
+    "question_tokens": 24,
+    "context_tokens": 850,
+    "filtered_context_tokens": 339,
+    "logit_entropy": 1.1981681780071085e-07,
+    "logit_max_probability": 1.0,
+    "ae": 0.5411026477813721,
+    "mass_context": 0.19008514285087585,
+    "mass_kept": 0.05638786591589451
+  },
+  "kept": [
+    2,
+    4,
+    5,
+    6
+  ],
+  "bm25_scores": [
+    2.7601627093225476,
+    3.233838223504791,
+    13.577710218597796,
+    1.7232358372669971,
+    3.2398748227219523,
+    3.9321536338509584,
+    5.863673250068716,
+    2.2955959542870548,
+    2.5942224866552843,
+    2.5597577745693374
+  ],
+  "probe_seconds": 0.3103686519898474,
+  "preparation_seconds": 0.005605220794677734,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Emily Dickinson",
+      "token_ids": [
+        84048,
+        97237,
+        151645
+      ],
+      "input_tokens": 966,
+      "output_tokens": 3,
+      "seconds": 0.37372938403859735,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Emily Dickinson",
+      "token_ids": [
+        84048,
+        97237,
+        151645
+      ],
+      "input_tokens": 424,
+      "output_tokens": 3,
+      "seconds": 0.21985189896076918,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 0.9107494037598372
+}

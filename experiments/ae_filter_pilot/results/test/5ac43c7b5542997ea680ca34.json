@@ -1,0 +1,73 @@
+{
+  "id": "5ac43c7b5542997ea680ca34",
+  "features": {
+    "bm25_max": 8.34271069682834,
+    "bm25_mean": 4.329672653217001,
+    "bm25_boundary_margin": 1.4954819926778087,
+    "bm25_kept_share": 0.6654787331121377,
+    "question_tokens": 32,
+    "context_tokens": 1003,
+    "filtered_context_tokens": 359,
+    "logit_entropy": 0.0030185063369572163,
+    "logit_max_probability": 0.9996646642684937,
+    "ae": 0.5407719686627388,
+    "mass_context": 0.20899973437190056,
+    "mass_kept": 0.10279532708227634
+  },
+  "kept": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "bm25_scores": [
+    1.5171218630734913,
+    7.647372588912701,
+    7.819561739300193,
+    5.003405695489945,
+    1.403899116824444,
+    3.1943545864123224,
+    3.446093002093627,
+    8.34271069682834,
+    3.507923702812136,
+    1.4142835404228147
+  ],
+  "probe_seconds": 0.34315967420116067,
+  "preparation_seconds": 0.005699446890503168,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Walcha",
+      "token_ids": [
+        88298,
+        6447,
+        151645
+      ],
+      "input_tokens": 1127,
+      "output_tokens": 3,
+      "seconds": 0.4062976851128042,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Walcha and Tamworth",
+      "token_ids": [
+        88298,
+        6447,
+        323,
+        28888,
+        19501,
+        151645
+      ],
+      "input_tokens": 452,
+      "output_tokens": 6,
+      "seconds": 0.3125518881715834,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.0689320606179535
+}

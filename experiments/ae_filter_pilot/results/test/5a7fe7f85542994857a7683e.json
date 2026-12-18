@@ -1,0 +1,70 @@
+{
+  "id": "5a7fe7f85542994857a7683e",
+  "features": {
+    "bm25_max": 9.241891258900253,
+    "bm25_mean": 3.8757742868635185,
+    "bm25_boundary_margin": 1.3576853491123173,
+    "bm25_kept_share": 0.6427066807729859,
+    "question_tokens": 22,
+    "context_tokens": 1510,
+    "filtered_context_tokens": 780,
+    "logit_entropy": 1.0059779924631584e-05,
+    "logit_max_probability": 0.9999994039535522,
+    "ae": 0.4772896394133568,
+    "mass_context": 0.14188642986118793,
+    "mass_kept": 0.026613313239067793
+  },
+  "kept": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "bm25_scores": [
+    2.337062658861892,
+    2.189952285364597,
+    2.327077758827132,
+    2.5796483840132183,
+    6.929237729646419,
+    9.241891258900253,
+    4.580952591943006,
+    4.157778692863702,
+    1.6140481644635742,
+    2.8000933437513846
+  ],
+  "probe_seconds": 0.4884606101550162,
+  "preparation_seconds": 0.008551354054361582,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Vienna",
+      "token_ids": [
+        35544,
+        14950,
+        151645
+      ],
+      "input_tokens": 863,
+      "output_tokens": 3,
+      "seconds": 0.352408928796649,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Vienna",
+      "token_ids": [
+        35544,
+        14950,
+        151645
+      ],
+      "input_tokens": 1624,
+      "output_tokens": 3,
+      "seconds": 0.5534735531546175,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.4043271457776427
+}

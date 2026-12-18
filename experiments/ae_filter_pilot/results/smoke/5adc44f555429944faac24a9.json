@@ -1,0 +1,77 @@
+{
+  "id": "5adc44f555429944faac24a9",
+  "features": {
+    "bm25_max": 4.183413838952521,
+    "bm25_mean": 3.032338373456374,
+    "bm25_boundary_margin": 0.2762977135053606,
+    "bm25_kept_share": 0.5233325751314133,
+    "question_tokens": 20,
+    "context_tokens": 1051,
+    "filtered_context_tokens": 407,
+    "logit_entropy": 0.00025137720513157547,
+    "logit_max_probability": 0.9999798536300659,
+    "ae": 0.5396504625678062,
+    "mass_context": 0.21792684122920036,
+    "mass_kept": 0.08721846155822277
+  },
+  "kept": [
+    0,
+    1,
+    7,
+    9
+  ],
+  "bm25_scores": [
+    4.038886435410838,
+    4.183413838952521,
+    2.453951167704765,
+    3.0064767167810427,
+    1.882478567159622,
+    2.0933573660837634,
+    3.383267485240639,
+    3.987349023397896,
+    1.6346379350866542,
+    3.6595651987459994
+  ],
+  "probe_seconds": 0.3466746020130813,
+  "preparation_seconds": 0.005947095807641745,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "bb0cecb6380fb3c2c0c01787a3518168002478abd25d46a2c38eb8146576bba5",
+  "branches": {
+    "h0": {
+      "text": "Verve Records",
+      "token_ids": [
+        53,
+        5852,
+        21566,
+        151645
+      ],
+      "input_tokens": 1164,
+      "output_tokens": 4,
+      "seconds": 0.44211343210190535,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Cooltempo / Chrysalis",
+      "token_ids": [
+        56750,
+        3888,
+        78,
+        608,
+        910,
+        884,
+        19222,
+        285,
+        151645
+      ],
+      "input_tokens": 490,
+      "output_tokens": 9,
+      "seconds": 0.4102053181268275,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.2062723729759455
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "counts": {
+    "train": {
+      "questions": 100,
+      "branches": 200
+    },
+    "test": {
+      "questions": 200,
+      "branches": 400
+    }
+  },
+  "repeated_20_questions_same_ae_kept_and_token_ids": true,
+  "repeated_feature_max_abs_difference": 1.7763568394002505e-15,
+  "repetition_note": "BM25 set summation order produces floating-point differences <1e-12; AE, selections and token IDs match exactly",
+  "frozen_hashes_verified": true,
+  "primary_recomputed": true
+}

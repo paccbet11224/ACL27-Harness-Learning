@@ -1,0 +1,74 @@
+{
+  "id": "5a8f141e55429918e830d181",
+  "features": {
+    "bm25_max": 4.601865295159215,
+    "bm25_mean": 2.53616493455939,
+    "bm25_boundary_margin": 0.42919612897865544,
+    "bm25_kept_share": 0.5935041574727837,
+    "question_tokens": 12,
+    "context_tokens": 1335,
+    "filtered_context_tokens": 497,
+    "logit_entropy": 0.0017760265618562698,
+    "logit_max_probability": 0.9998319149017334,
+    "ae": 0.5317923054099083,
+    "mass_context": 0.20275980792939663,
+    "mass_kept": 0.09145443793386221
+  },
+  "kept": [
+    0,
+    1,
+    4,
+    9
+  ],
+  "bm25_scores": [
+    3.886698309276003,
+    2.6279976292447906,
+    2.198801500266135,
+    1.1761987334550181,
+    4.601865295159215,
+    1.9946154658635602,
+    1.9280762372280478,
+    1.585688231636197,
+    1.4260248501680577,
+    3.935683093296878
+  ],
+  "probe_seconds": 0.477016837336123,
+  "preparation_seconds": 0.007055864669382572,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Victorian England",
+      "token_ids": [
+        36125,
+        22090,
+        9448,
+        151645
+      ],
+      "input_tokens": 1439,
+      "output_tokens": 4,
+      "seconds": 0.568906132131815,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Nanny McPhee",
+      "token_ids": [
+        45,
+        12888,
+        4483,
+        47,
+        49053,
+        151645
+      ],
+      "input_tokens": 571,
+      "output_tokens": 6,
+      "seconds": 0.33624907908961177,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.3905774508602917
+}

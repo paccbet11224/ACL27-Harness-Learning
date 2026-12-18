@@ -1,0 +1,72 @@
+{
+  "id": "5ab30f9a554299233954fef2",
+  "features": {
+    "bm25_max": 7.930101106006381,
+    "bm25_mean": 1.900498007928682,
+    "bm25_boundary_margin": 0.02821451821940779,
+    "bm25_kept_share": 0.7062313199012834,
+    "question_tokens": 11,
+    "context_tokens": 1793,
+    "filtered_context_tokens": 605,
+    "logit_entropy": 3.8374324162759876e-08,
+    "logit_max_probability": 1.0,
+    "ae": 0.5138237848877907,
+    "mass_context": 0.18553614988923073,
+    "mass_kept": 0.1019894857890904
+  },
+  "kept": [
+    4,
+    5,
+    7,
+    8
+  ],
+  "bm25_scores": [
+    1.033522802834876,
+    1.0549591341311881,
+    0.6121917403437115,
+    1.051483437786727,
+    3.3242058515040296,
+    7.930101106006381,
+    0.9706110625805421,
+    1.083173652350596,
+    1.0844315562313234,
+    0.8602997355174473
+  ],
+  "probe_seconds": 0.5505222589708865,
+  "preparation_seconds": 0.008993629831820726,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Daniel Radcliffe",
+      "token_ids": [
+        40586,
+        20605,
+        79456,
+        151645
+      ],
+      "input_tokens": 1896,
+      "output_tokens": 4,
+      "seconds": 0.6568451188504696,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Daniel Radcliffe",
+      "token_ids": [
+        40586,
+        20605,
+        79456,
+        151645
+      ],
+      "input_tokens": 677,
+      "output_tokens": 4,
+      "seconds": 0.3434945638291538,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.5613694679923356
+}

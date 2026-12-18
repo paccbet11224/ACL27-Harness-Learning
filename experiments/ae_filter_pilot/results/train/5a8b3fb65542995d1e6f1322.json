@@ -1,0 +1,70 @@
+{
+  "id": "5a8b3fb65542995d1e6f1322",
+  "features": {
+    "bm25_max": 4.502152611634721,
+    "bm25_mean": 1.959516047379782,
+    "bm25_boundary_margin": 0.0015415551726736254,
+    "bm25_kept_share": 0.6277296278323906,
+    "question_tokens": 12,
+    "context_tokens": 1017,
+    "filtered_context_tokens": 497,
+    "logit_entropy": 0.0019796013366431,
+    "logit_max_probability": 0.9997934699058533,
+    "ae": 0.5994659066200256,
+    "mass_context": 0.16743011213839054,
+    "mass_kept": 0.1069452352821827
+  },
+  "kept": [
+    2,
+    6,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    0.49934910823955153,
+    0.8626349279517014,
+    2.6719630737568694,
+    2.1318595837427665,
+    1.11340781673506,
+    1.7038251301073504,
+    4.502152611634721,
+    0.9836211154883135,
+    2.13340113891544,
+    2.992945967226045
+  ],
+  "probe_seconds": 0.3430486051365733,
+  "preparation_seconds": 0.0061101289466023445,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Northern Ireland",
+      "token_ids": [
+        71091,
+        14648,
+        151645
+      ],
+      "input_tokens": 1121,
+      "output_tokens": 3,
+      "seconds": 0.40576361306011677,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Northern Ireland",
+      "token_ids": [
+        71091,
+        14648,
+        151645
+      ],
+      "input_tokens": 571,
+      "output_tokens": 3,
+      "seconds": 0.2461236361414194,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.0023520328104496
+}

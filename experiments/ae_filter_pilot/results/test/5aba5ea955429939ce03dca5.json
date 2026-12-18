@@ -1,0 +1,78 @@
+{
+  "id": "5aba5ea955429939ce03dca5",
+  "features": {
+    "bm25_max": 13.374817315206245,
+    "bm25_mean": 6.77882760213973,
+    "bm25_boundary_margin": 0.2326117020008711,
+    "bm25_kept_share": 0.5742966241452906,
+    "question_tokens": 32,
+    "context_tokens": 1081,
+    "filtered_context_tokens": 413,
+    "logit_entropy": 0.0012611809652298689,
+    "logit_max_probability": 0.9998748302459717,
+    "ae": 0.5004069656133652,
+    "mass_context": 0.18723522685468197,
+    "mass_kept": 0.09060825873166323
+  },
+  "kept": [
+    2,
+    6,
+    7,
+    9
+  ],
+  "bm25_scores": [
+    4.920794911396399,
+    3.169732478917067,
+    13.374817315206245,
+    6.029589529074883,
+    6.099141013502851,
+    2.5987113865833678,
+    12.035695008030796,
+    6.331752715503722,
+    6.039728626205101,
+    7.188313036976853
+  ],
+  "probe_seconds": 0.35312381107360125,
+  "preparation_seconds": 0.006388770416378975,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Chronicles of Barsetshire",
+      "token_ids": [
+        67753,
+        4342,
+        315,
+        4716,
+        746,
+        14909,
+        151645
+      ],
+      "input_tokens": 507,
+      "output_tokens": 7,
+      "seconds": 0.34645372023805976,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Chronicles of Barsetshire",
+      "token_ids": [
+        67753,
+        4342,
+        315,
+        4716,
+        746,
+        14909,
+        151645
+      ],
+      "input_tokens": 1205,
+      "output_tokens": 7,
+      "seconds": 0.5494754887185991,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.256781296338886
+}

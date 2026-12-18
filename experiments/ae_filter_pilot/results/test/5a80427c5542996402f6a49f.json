@@ -1,0 +1,70 @@
+{
+  "id": "5a80427c5542996402f6a49f",
+  "features": {
+    "bm25_max": 3.2865158033390447,
+    "bm25_mean": 1.9315164497483157,
+    "bm25_boundary_margin": 0.20814376594879525,
+    "bm25_kept_share": 0.565324796817299,
+    "question_tokens": 10,
+    "context_tokens": 1125,
+    "filtered_context_tokens": 391,
+    "logit_entropy": 3.81504516866471e-09,
+    "logit_max_probability": 1.0,
+    "ae": 0.6665806472301483,
+    "mass_context": 0.11833714134991169,
+    "mass_kept": 0.037585253827273846
+  },
+  "kept": [
+    0,
+    1,
+    4,
+    6
+  ],
+  "bm25_scores": [
+    2.2148013271690443,
+    2.9924031662891624,
+    0.9395356732985727,
+    1.3604718030187228,
+    2.4256211482351198,
+    0.840271313802746,
+    3.2865158033390447,
+    1.413197591487529,
+    2.006657561220249,
+    1.8356891096229657
+  ],
+  "probe_seconds": 0.35436474718153477,
+  "preparation_seconds": 0.0063672480173408985,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Bill Miner",
+      "token_ids": [
+        27476,
+        89912,
+        151645
+      ],
+      "input_tokens": 1227,
+      "output_tokens": 3,
+      "seconds": 0.4185607759281993,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Bill Miner",
+      "token_ids": [
+        27476,
+        89912,
+        151645
+      ],
+      "input_tokens": 462,
+      "output_tokens": 3,
+      "seconds": 0.22245224425569177,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.0030288100242615
+}

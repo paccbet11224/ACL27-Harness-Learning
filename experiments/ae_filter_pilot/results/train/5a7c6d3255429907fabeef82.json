@@ -1,0 +1,74 @@
+{
+  "id": "5a7c6d3255429907fabeef82",
+  "features": {
+    "bm25_max": 8.390537543415078,
+    "bm25_mean": 4.541448347155859,
+    "bm25_boundary_margin": 1.158301848949578,
+    "bm25_kept_share": 0.6180750764470317,
+    "question_tokens": 21,
+    "context_tokens": 1261,
+    "filtered_context_tokens": 463,
+    "logit_entropy": 0.00039791400195099413,
+    "logit_max_probability": 0.9999645948410034,
+    "ae": 0.5267238840460777,
+    "mass_context": 0.14433914795517921,
+    "mass_kept": 0.05815242789685726
+  },
+  "kept": [
+    0,
+    6,
+    7,
+    9
+  ],
+  "bm25_scores": [
+    4.799289189959222,
+    3.6409873410096436,
+    3.1105269866911804,
+    2.9724899865636405,
+    3.6011376669205277,
+    2.099015063768935,
+    7.70747662766938,
+    7.172256982442353,
+    1.9207660831186244,
+    8.390537543415078
+  ],
+  "probe_seconds": 0.44163616886362433,
+  "preparation_seconds": 0.006827905308455229,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Live It Up!",
+      "token_ids": [
+        20324,
+        1084,
+        3138,
+        0,
+        151645
+      ],
+      "input_tokens": 546,
+      "output_tokens": 5,
+      "seconds": 0.30910167610272765,
+      "truncated": false
+    },
+    "h0": {
+      "text": "The Memory of Justice",
+      "token_ids": [
+        785,
+        13850,
+        315,
+        11745,
+        151645
+      ],
+      "input_tokens": 1374,
+      "output_tokens": 5,
+      "seconds": 0.5708625498227775,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.329716444015503
+}

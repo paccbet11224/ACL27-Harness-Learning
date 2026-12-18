@@ -1,0 +1,72 @@
+{
+  "id": "5a7f5e0455429969796c1a12",
+  "features": {
+    "bm25_max": 10.355710050651139,
+    "bm25_mean": 3.335752946608577,
+    "bm25_boundary_margin": 0.1644168090333178,
+    "bm25_kept_share": 0.6277319121788275,
+    "question_tokens": 14,
+    "context_tokens": 1702,
+    "filtered_context_tokens": 644,
+    "logit_entropy": 1.8894918962786278e-09,
+    "logit_max_probability": 1.0,
+    "ae": 0.5001965165138245,
+    "mass_context": 0.20188017189502716,
+    "mass_kept": 0.15880474587902427
+  },
+  "kept": [
+    2,
+    3,
+    5,
+    7
+  ],
+  "bm25_scores": [
+    2.323586841034938,
+    1.9844528112453328,
+    4.271416209710851,
+    10.355710050651139,
+    1.8331521103466988,
+    2.963672880233125,
+    1.6661397456377915,
+    3.3487866167124865,
+    2.799256071199807,
+    1.8113561293135985
+  ],
+  "probe_seconds": 0.5425549088977277,
+  "preparation_seconds": 0.008745525032281876,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "John Lee Hancock",
+      "token_ids": [
+        13079,
+        12066,
+        80267,
+        151645
+      ],
+      "input_tokens": 1808,
+      "output_tokens": 4,
+      "seconds": 0.6438142200931907,
+      "truncated": false
+    },
+    "hF": {
+      "text": "John Lee Hancock",
+      "token_ids": [
+        13079,
+        12066,
+        80267,
+        151645
+      ],
+      "input_tokens": 719,
+      "output_tokens": 4,
+      "seconds": 0.3431149651296437,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.5397179359570146
+}

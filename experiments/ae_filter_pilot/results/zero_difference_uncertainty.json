@@ -1,0 +1,6 @@
+{
+  "observed_nonzero_score_differences": 0,
+  "n": 200,
+  "one_sided_95_percent_upper_probability": 0.014867039231272083,
+  "assumptions": "fixed trained selectors; iid questions from same population; descriptive post-evaluation binomial zero-event bound; does not cover retraining or model shifts"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "5ae446175542995ad6573d1f",
+  "features": {
+    "bm25_max": 7.00771682573574,
+    "bm25_mean": 3.5495009703623417,
+    "bm25_boundary_margin": 0.7079152304925955,
+    "bm25_kept_share": 0.608989785502979,
+    "question_tokens": 18,
+    "context_tokens": 2163,
+    "filtered_context_tokens": 656,
+    "logit_entropy": 0.00020785623928532004,
+    "logit_max_probability": 0.9999829530715942,
+    "ae": 0.5142257958650589,
+    "mass_context": 0.23169968277215958,
+    "mass_kept": 0.07711318787187338
+  },
+  "kept": [
+    1,
+    3,
+    4,
+    8
+  ],
+  "bm25_scores": [
+    2.6850800521125464,
+    7.00771682573574,
+    3.1776443723752985,
+    6.201065348689411,
+    4.52175656854274,
+    2.9132496089308475,
+    1.9734613568919115,
+    1.8996194896873269,
+    3.885559602867894,
+    1.2298564777896948
+  ],
+  "probe_seconds": 0.6698102322407067,
+  "preparation_seconds": 0.010378571227192879,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "David Wells",
+      "token_ids": [
+        22286,
+        36858,
+        151645
+      ],
+      "input_tokens": 735,
+      "output_tokens": 3,
+      "seconds": 0.3164305710233748,
+      "truncated": false
+    },
+    "h0": {
+      "text": "David Wells",
+      "token_ids": [
+        22286,
+        36858,
+        151645
+      ],
+      "input_tokens": 2273,
+      "output_tokens": 3,
+      "seconds": 0.7394015803001821,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.7375933211296797
+}

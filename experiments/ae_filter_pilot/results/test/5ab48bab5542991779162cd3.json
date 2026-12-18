@@ -1,0 +1,74 @@
+{
+  "id": "5ab48bab5542991779162cd3",
+  "features": {
+    "bm25_max": 8.381446768335055,
+    "bm25_mean": 3.5801147298267018,
+    "bm25_boundary_margin": 0.21107100754702346,
+    "bm25_kept_share": 0.6331588356688764,
+    "question_tokens": 20,
+    "context_tokens": 1289,
+    "filtered_context_tokens": 597,
+    "logit_entropy": 1.0440056310504885e-14,
+    "logit_max_probability": 1.0,
+    "ae": 0.49991828203201294,
+    "mass_context": 0.1600371738895774,
+    "mass_kept": 0.12446162989363074
+  },
+  "kept": [
+    2,
+    5,
+    7,
+    8
+  ],
+  "bm25_scores": [
+    2.705672435309829,
+    3.189477379185994,
+    3.4005483867330173,
+    1.6933177695806712,
+    1.586579784022911,
+    4.327511150405192,
+    2.015459144396523,
+    6.558306433507425,
+    8.381446768335055,
+    1.9428280467904007
+  ],
+  "probe_seconds": 0.4378216699697077,
+  "preparation_seconds": 0.006791767198592424,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Tie Domi",
+      "token_ids": [
+        51,
+        645,
+        20751,
+        72,
+        151645
+      ],
+      "input_tokens": 1401,
+      "output_tokens": 5,
+      "seconds": 0.5731891831383109,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Tie Domi",
+      "token_ids": [
+        51,
+        645,
+        20751,
+        72,
+        151645
+      ],
+      "input_tokens": 678,
+      "output_tokens": 5,
+      "seconds": 0.36973200738430023,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.388961112126708
+}

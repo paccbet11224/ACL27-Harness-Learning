@@ -1,0 +1,76 @@
+{
+  "id": "5ac2d052554299218029db73",
+  "features": {
+    "bm25_max": 5.860472101492378,
+    "bm25_mean": 1.8364401263419257,
+    "bm25_boundary_margin": 0.23363247372800489,
+    "bm25_kept_share": 0.6669501812658046,
+    "question_tokens": 14,
+    "context_tokens": 1298,
+    "filtered_context_tokens": 490,
+    "logit_entropy": 0.009985565207898617,
+    "logit_max_probability": 0.9988502264022827,
+    "ae": 0.5176938623189926,
+    "mass_context": 0.18556049466133118,
+    "mass_kept": 0.10268265521153808
+  },
+  "kept": [
+    1,
+    3,
+    7,
+    8
+  ],
+  "bm25_scores": [
+    0.8326585541550827,
+    5.860472101492378,
+    1.0571815891759242,
+    2.0354162708445105,
+    1.2093929764017823,
+    1.0091519969578615,
+    0.2171717251179695,
+    2.3279162352753575,
+    2.0243361438632,
+    1.790703670135195
+  ],
+  "probe_seconds": 0.445593168027699,
+  "preparation_seconds": 0.007212871219962835,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Seoul, South Korea",
+      "token_ids": [
+        1514,
+        10965,
+        11,
+        4882,
+        11862,
+        151645
+      ],
+      "input_tokens": 566,
+      "output_tokens": 6,
+      "seconds": 0.34773202473297715,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Seoul, South Korea",
+      "token_ids": [
+        1514,
+        10965,
+        11,
+        4882,
+        11862,
+        151645
+      ],
+      "input_tokens": 1405,
+      "output_tokens": 6,
+      "seconds": 0.6086500021629035,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.4105518599972129
+}

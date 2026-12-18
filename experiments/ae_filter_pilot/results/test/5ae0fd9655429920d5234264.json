@@ -1,0 +1,86 @@
+{
+  "id": "5ae0fd9655429920d5234264",
+  "features": {
+    "bm25_max": 7.463043054954525,
+    "bm25_mean": 4.764640380987412,
+    "bm25_boundary_margin": 0.1002756990443423,
+    "bm25_kept_share": 0.48142528144911373,
+    "question_tokens": 25,
+    "context_tokens": 1414,
+    "filtered_context_tokens": 725,
+    "logit_entropy": 0.001624592114239931,
+    "logit_max_probability": 0.999835729598999,
+    "ae": 0.522283636033535,
+    "mass_context": 0.12724895402789116,
+    "mass_kept": 0.09017043933272362
+  },
+  "kept": [
+    0,
+    1,
+    3,
+    5
+  ],
+  "bm25_scores": [
+    5.278164001205372,
+    7.463043054954525,
+    4.4546177196335055,
+    4.734327189751177,
+    3.2801928683163295,
+    5.462649118295701,
+    3.963989843508984,
+    4.634051490706835,
+    4.061494385373554,
+    4.313874138128129
+  ],
+  "probe_seconds": 0.46478170482441783,
+  "preparation_seconds": 0.007864706683903933,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Rudolph the Red-Nosed Reindeer",
+      "token_ids": [
+        49,
+        661,
+        42970,
+        279,
+        3731,
+        11250,
+        19586,
+        1032,
+        26976,
+        261,
+        151645
+      ],
+      "input_tokens": 1531,
+      "output_tokens": 11,
+      "seconds": 0.79576650634408,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Rudolph the Red-Nosed Reindeer",
+      "token_ids": [
+        49,
+        661,
+        42970,
+        279,
+        3731,
+        11250,
+        19586,
+        1032,
+        26976,
+        261,
+        151645
+      ],
+      "input_tokens": 811,
+      "output_tokens": 11,
+      "seconds": 0.5978802097961307,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.8676704638637602
+}

@@ -1,0 +1,72 @@
+{
+  "id": "5abb4b4a5542993f40c73aea",
+  "features": {
+    "bm25_max": 14.182813128091231,
+    "bm25_mean": 5.4747637289217375,
+    "bm25_boundary_margin": 0.13652810437524376,
+    "bm25_kept_share": 0.714130319107928,
+    "question_tokens": 21,
+    "context_tokens": 1509,
+    "filtered_context_tokens": 509,
+    "logit_entropy": 2.051390879387327e-08,
+    "logit_max_probability": 1.0,
+    "ae": 0.5378797203302383,
+    "mass_context": 0.14988800883293152,
+    "mass_kept": 0.08971077017486095
+  },
+  "kept": [
+    0,
+    4,
+    5,
+    8
+  ],
+  "bm25_scores": [
+    14.182813128091231,
+    3.4100798304213917,
+    2.968569595291081,
+    2.2010575869880262,
+    8.827437660028737,
+    12.5400889648373,
+    2.1376855835980777,
+    2.679615338882429,
+    3.5466079347966355,
+    2.253681666282467
+  ],
+  "probe_seconds": 0.48851118702441454,
+  "preparation_seconds": 0.008486771956086159,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "University of California",
+      "token_ids": [
+        30172,
+        315,
+        7043,
+        151645
+      ],
+      "input_tokens": 1622,
+      "output_tokens": 4,
+      "seconds": 0.5946674449369311,
+      "truncated": false
+    },
+    "hF": {
+      "text": "University of California",
+      "token_ids": [
+        30172,
+        315,
+        7043,
+        151645
+      ],
+      "input_tokens": 591,
+      "output_tokens": 4,
+      "seconds": 0.2743740067817271,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.3675715499557555
+}

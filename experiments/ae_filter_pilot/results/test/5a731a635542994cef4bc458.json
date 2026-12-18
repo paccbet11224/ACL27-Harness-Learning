@@ -1,0 +1,76 @@
+{
+  "id": "5a731a635542994cef4bc458",
+  "features": {
+    "bm25_max": 10.555903988275423,
+    "bm25_mean": 3.685240415426076,
+    "bm25_boundary_margin": 0.04872892894454761,
+    "bm25_kept_share": 0.6680735932030474,
+    "question_tokens": 17,
+    "context_tokens": 974,
+    "filtered_context_tokens": 442,
+    "logit_entropy": 1.3501849593922088e-07,
+    "logit_max_probability": 1.0,
+    "ae": 0.5317477136850357,
+    "mass_context": 0.20405543223023415,
+    "mass_kept": 0.10343244578689337
+  },
+  "kept": [
+    4,
+    5,
+    7,
+    9
+  ],
+  "bm25_scores": [
+    0.9562123777226352,
+    3.681081803985487,
+    0.9713251346081662,
+    0.9951079621589032,
+    5.381786257211751,
+    10.555903988275423,
+    3.5724417030295825,
+    4.952617083090688,
+    2.0561171112480903,
+    3.7298107329300345
+  ],
+  "probe_seconds": 0.347656792961061,
+  "preparation_seconds": 0.006127533037215471,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "The Handmaid's Tale",
+      "token_ids": [
+        785,
+        8536,
+        45242,
+        594,
+        54348,
+        151645
+      ],
+      "input_tokens": 521,
+      "output_tokens": 6,
+      "seconds": 0.33373936591669917,
+      "truncated": false
+    },
+    "h0": {
+      "text": "The Handmaid's Tale",
+      "token_ids": [
+        785,
+        8536,
+        45242,
+        594,
+        54348,
+        151645
+      ],
+      "input_tokens": 1083,
+      "output_tokens": 6,
+      "seconds": 0.5004177270457149,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.1893298020586371
+}

@@ -1,0 +1,74 @@
+{
+  "id": "5a77b9a35542995d83181280",
+  "features": {
+    "bm25_max": 7.040144788851386,
+    "bm25_mean": 2.3536151045448457,
+    "bm25_boundary_margin": 0.7242634380032085,
+    "bm25_kept_share": 0.7628414555607095,
+    "question_tokens": 19,
+    "context_tokens": 1257,
+    "filtered_context_tokens": 744,
+    "logit_entropy": 8.371222826042413e-09,
+    "logit_max_probability": 1.0,
+    "ae": 0.473418153822422,
+    "mass_context": 0.11113190092146397,
+    "mass_kept": 0.08430400677025318
+  },
+  "kept": [
+    3,
+    4,
+    6,
+    8
+  ],
+  "bm25_scores": [
+    0.6612501312743112,
+    0.7916888610875369,
+    2.4078326716364473,
+    3.5534050288449155,
+    4.228705794470657,
+    0.766811963810645,
+    3.132096109639656,
+    0.18740373202225646,
+    7.040144788851386,
+    0.766811963810645
+  ],
+  "probe_seconds": 0.4438272430561483,
+  "preparation_seconds": 0.0073921168223023415,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Ross Copperman",
+      "token_ids": [
+        92138,
+        42540,
+        1515,
+        151645
+      ],
+      "input_tokens": 824,
+      "output_tokens": 4,
+      "seconds": 0.3788212528452277,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Chris DeStefano",
+      "token_ids": [
+        31878,
+        1581,
+        623,
+        823,
+        5652,
+        151645
+      ],
+      "input_tokens": 1368,
+      "output_tokens": 6,
+      "seconds": 0.611599416937679,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.4430542727932334
+}

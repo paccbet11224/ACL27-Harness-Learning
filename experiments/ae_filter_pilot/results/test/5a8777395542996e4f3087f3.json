@@ -1,0 +1,73 @@
+{
+  "id": "5a8777395542996e4f3087f3",
+  "features": {
+    "bm25_max": 10.65378693407361,
+    "bm25_mean": 4.572128547427066,
+    "bm25_boundary_margin": 0.24637339292854055,
+    "bm25_kept_share": 0.5808724548987552,
+    "question_tokens": 24,
+    "context_tokens": 1211,
+    "filtered_context_tokens": 611,
+    "logit_entropy": 7.936048859846778e-06,
+    "logit_max_probability": 0.9999995231628418,
+    "ae": 0.49709097295999527,
+    "mass_context": 0.18921758234500885,
+    "mass_kept": 0.12120147980749607
+  },
+  "kept": [
+    0,
+    1,
+    2,
+    6
+  ],
+  "bm25_scores": [
+    4.56274622857328,
+    4.289926600590007,
+    10.65378693407361,
+    3.4325256779473055,
+    3.3803818468660647,
+    3.6217132816358326,
+    7.051775571329491,
+    1.6025364569848484,
+    3.082339668608743,
+    4.043553207661467
+  ],
+  "probe_seconds": 0.44170271791517735,
+  "preparation_seconds": 0.007061988115310669,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Jean-Marc Vallée",
+      "token_ids": [
+        67909,
+        5251,
+        8198,
+        78663,
+        7888,
+        151645
+      ],
+      "input_tokens": 1327,
+      "output_tokens": 6,
+      "seconds": 0.602231084369123,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Danny Boyle",
+      "token_ids": [
+        97010,
+        82059,
+        151645
+      ],
+      "input_tokens": 696,
+      "output_tokens": 3,
+      "seconds": 0.3115231590345502,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.3638978451490402
+}

@@ -1,0 +1,72 @@
+{
+  "id": "5a843de75542992ef85e23b4",
+  "features": {
+    "bm25_max": 5.828418041895962,
+    "bm25_mean": 3.320626657765721,
+    "bm25_boundary_margin": 0.06378942656084696,
+    "bm25_kept_share": 0.49926227355148806,
+    "question_tokens": 16,
+    "context_tokens": 1597,
+    "filtered_context_tokens": 658,
+    "logit_entropy": 0.0028612979222089052,
+    "logit_max_probability": 0.9997225403785706,
+    "ae": 0.5275177359580994,
+    "mass_context": 0.20944060385227203,
+    "mass_kept": 0.1127991359680891
+  },
+  "kept": [
+    0,
+    3,
+    5,
+    8
+  ],
+  "bm25_scores": [
+    5.828418041895962,
+    2.8262806051265232,
+    3.081768935834844,
+    3.549802952467606,
+    3.1268497983169414,
+    3.6690121726290768,
+    0.8130928173217385,
+    3.467613554164438,
+    3.531402980725285,
+    3.3120247191747922
+  ],
+  "probe_seconds": 0.512951462995261,
+  "preparation_seconds": 0.00795311899855733,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Wynn Palace",
+      "token_ids": [
+        54,
+        58260,
+        30296,
+        151645
+      ],
+      "input_tokens": 735,
+      "output_tokens": 4,
+      "seconds": 0.3406955860555172,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Wynn Palace",
+      "token_ids": [
+        54,
+        58260,
+        30296,
+        151645
+      ],
+      "input_tokens": 1705,
+      "output_tokens": 4,
+      "seconds": 0.6165877757593989,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.4796696761623025
+}

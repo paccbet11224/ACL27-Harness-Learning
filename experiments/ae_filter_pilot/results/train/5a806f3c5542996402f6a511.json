@@ -1,0 +1,72 @@
+{
+  "id": "5a806f3c5542996402f6a511",
+  "features": {
+    "bm25_max": 17.364930981813604,
+    "bm25_mean": 6.207697958428265,
+    "bm25_boundary_margin": 1.4022191970703375,
+    "bm25_kept_share": 0.6759062540017543,
+    "question_tokens": 35,
+    "context_tokens": 1318,
+    "filtered_context_tokens": 521,
+    "logit_entropy": 1.5604675809299806e-06,
+    "logit_max_probability": 0.9999998807907104,
+    "ae": 0.6124881505966187,
+    "mass_context": 0.17376497387886047,
+    "mass_kept": 0.12696053367108107
+  },
+  "kept": [
+    0,
+    1,
+    7,
+    9
+  ],
+  "bm25_scores": [
+    10.024117001243523,
+    8.176386496502381,
+    4.990565053926028,
+    1.7581807078984197,
+    2.532467552805863,
+    4.304097271616258,
+    2.351094604336756,
+    6.392784250996366,
+    4.18235566314346,
+    17.364930981813604
+  ],
+  "probe_seconds": 0.47078356985002756,
+  "preparation_seconds": 0.007348918821662664,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "The Love God",
+      "token_ids": [
+        785,
+        10689,
+        4264,
+        151645
+      ],
+      "input_tokens": 618,
+      "output_tokens": 4,
+      "seconds": 0.2807228001765907,
+      "truncated": false
+    },
+    "h0": {
+      "text": "The Love God",
+      "token_ids": [
+        785,
+        10689,
+        4264,
+        151645
+      ],
+      "input_tokens": 1445,
+      "output_tokens": 4,
+      "seconds": 0.5735456990078092,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.3337790267542005
+}

@@ -1,0 +1,74 @@
+{
+  "id": "5ae789615542997ec2727695",
+  "features": {
+    "bm25_max": 5.125859560006933,
+    "bm25_mean": 3.576298446286497,
+    "bm25_boundary_margin": 1.7648384035744034,
+    "bm25_kept_share": 0.5555713551385035,
+    "question_tokens": 20,
+    "context_tokens": 1121,
+    "filtered_context_tokens": 427,
+    "logit_entropy": 1.2556704120925133e-07,
+    "logit_max_probability": 1.0,
+    "ae": 0.5130373165011406,
+    "mass_context": 0.14941771142184734,
+    "mass_kept": 0.07268828665837646
+  },
+  "kept": [
+    1,
+    6,
+    7,
+    8
+  ],
+  "bm25_scores": [
+    2.6659671932177784,
+    5.026738620994878,
+    2.343573770476129,
+    2.859686401530059,
+    2.9229947259816007,
+    3.060300358437896,
+    5.125859560006933,
+    4.891152798817029,
+    4.825138762012299,
+    2.0415722713903657
+  ],
+  "probe_seconds": 0.349000530783087,
+  "preparation_seconds": 0.005937088746577501,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Martha Coolidge",
+      "token_ids": [
+        12061,
+        22410,
+        23931,
+        6478,
+        151645
+      ],
+      "input_tokens": 507,
+      "output_tokens": 5,
+      "seconds": 0.28221308207139373,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Martha Coolidge",
+      "token_ids": [
+        12061,
+        22410,
+        23931,
+        6478,
+        151645
+      ],
+      "input_tokens": 1233,
+      "output_tokens": 5,
+      "seconds": 0.47717913892120123,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.1156387780793011
+}

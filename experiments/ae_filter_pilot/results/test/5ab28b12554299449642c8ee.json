@@ -1,0 +1,74 @@
+{
+  "id": "5ab28b12554299449642c8ee",
+  "features": {
+    "bm25_max": 9.308144789027953,
+    "bm25_mean": 3.6064931016076924,
+    "bm25_boundary_margin": 2.0744940624240056,
+    "bm25_kept_share": 0.7050410903451153,
+    "question_tokens": 18,
+    "context_tokens": 1170,
+    "filtered_context_tokens": 454,
+    "logit_entropy": 1.931412043632008e-06,
+    "logit_max_probability": 0.9999998807907104,
+    "ae": 0.5077902898192406,
+    "mass_context": 0.16029169037938118,
+    "mass_kept": 0.07447453401982784
+  },
+  "kept": [
+    0,
+    3,
+    5,
+    8
+  ],
+  "bm25_scores": [
+    9.308144789027953,
+    1.9410784228168225,
+    1.2942012996491419,
+    4.471340608274131,
+    1.8560687204923538,
+    4.878356012070666,
+    2.3968465458501256,
+    1.9640861748656258,
+    6.769416877423492,
+    1.1853915656066147
+  ],
+  "probe_seconds": 0.35885275481268764,
+  "preparation_seconds": 0.006640017963945866,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Northumbrian dialect",
+      "token_ids": [
+        25221,
+        3551,
+        7266,
+        42279,
+        151645
+      ],
+      "input_tokens": 533,
+      "output_tokens": 5,
+      "seconds": 0.30732384929433465,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Northumbrian dialect",
+      "token_ids": [
+        25221,
+        3551,
+        7266,
+        42279,
+        151645
+      ],
+      "input_tokens": 1280,
+      "output_tokens": 5,
+      "seconds": 0.4858571537770331,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.1600422989577055
+}

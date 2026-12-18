@@ -1,0 +1,72 @@
+{
+  "id": "5adec62a55429975fa854f89",
+  "features": {
+    "bm25_max": 10.039200862125618,
+    "bm25_mean": 5.1932945501669625,
+    "bm25_boundary_margin": 0.028986789784442024,
+    "bm25_kept_share": 0.5317015809415913,
+    "question_tokens": 25,
+    "context_tokens": 2429,
+    "filtered_context_tokens": 693,
+    "logit_entropy": 0.48092561960220337,
+    "logit_max_probability": 0.8169578313827515,
+    "ae": 0.5219664499163628,
+    "mass_context": 0.2744279224425554,
+    "mass_kept": 0.07692264765501022
+  },
+  "kept": [
+    3,
+    5,
+    6,
+    8
+  ],
+  "bm25_scores": [
+    4.461426143997293,
+    4.575583869990864,
+    5.0801441594862355,
+    7.296244910043409,
+    3.761064136105593,
+    10.039200862125618,
+    5.109130949270678,
+    4.295923540884924,
+    5.168252504751536,
+    2.145974425013476
+  ],
+  "probe_seconds": 0.7296578111127019,
+  "preparation_seconds": 0.010766189079731703,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Battleground",
+      "token_ids": [
+        33,
+        1587,
+        64766,
+        151645
+      ],
+      "input_tokens": 779,
+      "output_tokens": 4,
+      "seconds": 0.3804405787959695,
+      "truncated": false
+    },
+    "h0": {
+      "text": "We Found Love",
+      "token_ids": [
+        1654,
+        12315,
+        10689,
+        151645
+      ],
+      "input_tokens": 2546,
+      "output_tokens": 4,
+      "seconds": 0.8335545412264764,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.9560089129954576
+}

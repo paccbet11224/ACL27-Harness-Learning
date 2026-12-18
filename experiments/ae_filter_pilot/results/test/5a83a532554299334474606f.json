@@ -1,0 +1,79 @@
+{
+  "id": "5a83a532554299334474606f",
+  "features": {
+    "bm25_max": 9.246831888818779,
+    "bm25_mean": 3.341621130230538,
+    "bm25_boundary_margin": 0.8206583938764558,
+    "bm25_kept_share": 0.6661630844068506,
+    "question_tokens": 19,
+    "context_tokens": 1883,
+    "filtered_context_tokens": 556,
+    "logit_entropy": 0.31597304344177246,
+    "logit_max_probability": 0.9256419539451599,
+    "ae": 0.5156332552433014,
+    "mass_context": 0.22515302523970604,
+    "mass_kept": 0.1110003013163805
+  },
+  "kept": [
+    2,
+    3,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    2.041174532518808,
+    2.0868647070920128,
+    6.182933089944552,
+    3.4149537170298236,
+    1.8169392011246468,
+    1.7357252138447283,
+    0.8805659342369971,
+    2.594295323153368,
+    9.246831888818779,
+    3.4159276945416592
+  ],
+  "probe_seconds": 0.5865908567793667,
+  "preparation_seconds": 0.0088943000882864,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Peterhouse, Cambridge",
+      "token_ids": [
+        36559,
+        7675,
+        11,
+        23641,
+        151645
+      ],
+      "input_tokens": 1994,
+      "output_tokens": 5,
+      "seconds": 0.7279022480361164,
+      "truncated": false
+    },
+    "hF": {
+      "text": "The Dragon School in Oxford and Haileybury",
+      "token_ids": [
+        785,
+        16145,
+        6022,
+        304,
+        25210,
+        323,
+        14101,
+        17801,
+        19603,
+        151645
+      ],
+      "input_tokens": 637,
+      "output_tokens": 10,
+      "seconds": 0.4601605930365622,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.785128964111209
+}

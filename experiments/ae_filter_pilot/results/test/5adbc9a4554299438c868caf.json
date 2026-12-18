@@ -1,0 +1,76 @@
+{
+  "id": "5adbc9a4554299438c868caf",
+  "features": {
+    "bm25_max": 10.931579717724397,
+    "bm25_mean": 4.162088805859989,
+    "bm25_boundary_margin": 0.6496937802520728,
+    "bm25_kept_share": 0.6739486892842362,
+    "question_tokens": 23,
+    "context_tokens": 1205,
+    "filtered_context_tokens": 399,
+    "logit_entropy": 2.023303657949782e-08,
+    "logit_max_probability": 1.0,
+    "ae": 0.48883186280727386,
+    "mass_context": 0.14693650230765343,
+    "mass_kept": 0.0678039537742734
+  },
+  "kept": [
+    1,
+    6,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    0.8048387157760253,
+    4.887878464020555,
+    3.164926270728256,
+    0.6479128562678935,
+    4.000846414898984,
+    0.7138361632209295,
+    4.914500135890442,
+    4.238184683768482,
+    7.316384636303928,
+    10.931579717724397
+  ],
+  "probe_seconds": 0.4391769180074334,
+  "preparation_seconds": 0.006497106049209833,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Charles Carroll of Carrollton",
+      "token_ids": [
+        53467,
+        46109,
+        315,
+        46109,
+        777,
+        151645
+      ],
+      "input_tokens": 483,
+      "output_tokens": 6,
+      "seconds": 0.31356608401983976,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Charles Carroll of Carrollton",
+      "token_ids": [
+        53467,
+        46109,
+        315,
+        46109,
+        777,
+        151645
+      ],
+      "input_tokens": 1319,
+      "output_tokens": 6,
+      "seconds": 0.6007056231610477,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.361222320701927
+}

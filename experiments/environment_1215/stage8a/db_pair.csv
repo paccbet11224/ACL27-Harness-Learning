@@ -1,0 +1,81 @@
+model,task,kind,change,correct_off,correct_on,status_off,status_on,sql_calls_off,sql_calls_on,sql_errors_off,sql_errors_on,dup_loops_off,dup_loops_on,turns_off,turns_on,prompt_tokens_off,prompt_tokens_on,completion_tokens_off,completion_tokens_on
+Qwen2.5-3B-Instruct,0,other,1,0.0,1.0,completed,completed,0,1,0,0,0,0,7,2,9049,2277,1037,152
+Qwen2.5-3B-Instruct,1,other,0,0.0,0.0,completed,completed,1,1,0,0,0,0,2,2,1523,2514,226,254
+Qwen2.5-3B-Instruct,2,other,-1,1.0,0.0,completed,completed,3,3,0,2,0,0,4,4,3429,5830,421,592
+Qwen2.5-3B-Instruct,3,other,0,0.0,0.0,task limit reached,completed,15,7,14,0,11,1,15,8,50303,15827,5056,1891
+Qwen2.5-3B-Instruct,17,counting,0,1.0,1.0,completed,completed,1,1,0,0,0,0,2,2,1530,2402,155,122
+Qwen2.5-3B-Instruct,18,counting,0,1.0,1.0,completed,completed,1,2,0,0,0,0,2,3,1556,4125,137,272
+Qwen2.5-3B-Instruct,19,counting,0,0.0,0.0,completed,completed,4,4,1,0,0,1,5,7,6254,11969,787,930
+Qwen2.5-3B-Instruct,20,counting,0,0.0,0.0,task limit reached,completed,2,1,1,0,0,0,15,2,31076,2420,2359,155
+Qwen2.5-3B-Instruct,34,comparison,0,1.0,1.0,completed,completed,1,1,0,0,0,0,2,2,1614,2515,176,174
+Qwen2.5-3B-Instruct,35,comparison,1,0.0,1.0,completed,completed,5,6,2,3,2,0,7,7,7279,12084,591,814
+Qwen2.5-3B-Instruct,36,comparison,0,0.0,0.0,completed,task limit reached,1,5,0,1,0,1,2,15,1489,32819,184,1395
+Qwen2.5-3B-Instruct,37,comparison,1,0.0,1.0,completed,completed,2,2,0,1,0,0,3,3,2701,4396,302,437
+Qwen2.5-3B-Instruct,51,ranking,0,1.0,1.0,completed,completed,1,1,0,0,0,0,2,2,1458,2415,132,147
+Qwen2.5-3B-Instruct,52,ranking,1,0.0,1.0,completed,completed,1,1,0,0,0,0,2,2,1486,2393,148,166
+Qwen2.5-3B-Instruct,53,ranking,0,1.0,1.0,completed,completed,1,4,0,2,0,1,2,5,1493,8085,128,520
+Qwen2.5-3B-Instruct,54,ranking,-1,1.0,0.0,completed,task limit reached,6,3,1,0,1,0,7,15,10123,34475,1364,1847
+Qwen2.5-3B-Instruct,68,aggregation-SUM,0,1.0,1.0,completed,completed,6,1,4,0,1,0,7,2,9373,2344,917,204
+Qwen2.5-3B-Instruct,69,aggregation-SUM,-1,1.0,0.0,completed,completed,2,0,0,0,0,0,3,12,2500,23463,300,1358
+Qwen2.5-3B-Instruct,70,aggregation-SUM,0,0.0,0.0,completed,completed,2,1,0,0,0,0,1,6,647,8971,155,690
+Qwen2.5-3B-Instruct,71,aggregation-SUM,0,0.0,0.0,completed,completed,2,0,0,0,0,0,3,5,2511,7525,292,920
+Qwen2.5-3B-Instruct,76,aggregation-MIN,0,1.0,1.0,completed,completed,1,1,0,0,0,0,2,2,1396,2284,120,117
+Qwen2.5-3B-Instruct,77,aggregation-MIN,0,0.0,0.0,completed,completed,1,1,0,0,0,0,4,2,8112,2343,2217,98
+Qwen2.5-3B-Instruct,78,aggregation-MIN,-1,1.0,0.0,completed,completed,1,4,0,0,0,1,2,5,1431,6994,151,591
+Qwen2.5-3B-Instruct,79,aggregation-MIN,0,0.0,0.0,completed,completed,2,1,0,0,1,0,1,2,684,2489,198,152
+Qwen2.5-3B-Instruct,84,aggregation-MAX,0,0.0,0.0,completed,completed,1,1,0,0,0,0,2,2,1398,2300,108,113
+Qwen2.5-3B-Instruct,85,aggregation-MAX,-1,1.0,0.0,completed,completed,1,1,0,0,0,0,2,2,1493,2392,164,176
+Qwen2.5-3B-Instruct,86,aggregation-MAX,0,1.0,1.0,completed,completed,2,2,0,0,0,0,3,3,2435,3749,276,278
+Qwen2.5-3B-Instruct,87,aggregation-MAX,0,0.0,0.0,completed,completed,2,2,1,0,0,0,3,3,2844,3803,490,337
+Qwen2.5-3B-Instruct,92,aggregation-AVG,-1,1.0,0.0,completed,completed,1,1,0,0,0,0,2,3,1471,4012,166,457
+Qwen2.5-3B-Instruct,93,aggregation-AVG,0,0.0,0.0,completed,completed,6,2,4,0,3,0,10,3,24934,3791,2423,296
+Qwen2.5-3B-Instruct,94,aggregation-AVG,-1,1.0,0.0,completed,completed,1,1,0,0,0,0,2,5,1455,7351,167,694
+Qwen2.5-3B-Instruct,95,aggregation-AVG,0,1.0,1.0,completed,completed,1,1,0,0,0,0,2,2,1458,2335,177,170
+Qwen2.5-3B-Instruct,100,INSERT,0,1.0,1.0,completed,completed,1,1,0,0,0,0,2,8,1484,13331,190,899
+Qwen2.5-3B-Instruct,101,INSERT,0,0.0,0.0,completed,completed,7,6,6,0,2,1,8,4,12104,6963,1030,1108
+Qwen2.5-3B-Instruct,102,INSERT,0,0.0,0.0,task limit reached,task limit reached,10,0,5,0,8,0,15,15,24149,28485,1299,715
+Qwen2.5-3B-Instruct,103,INSERT,-1,1.0,0.0,completed,task limit reached,1,2,0,0,0,1,2,15,1518,27157,109,625
+Qwen2.5-3B-Instruct,200,UPDATE,0,0.0,0.0,completed,completed,3,2,0,0,1,0,4,4,3557,5843,421,450
+Qwen2.5-3B-Instruct,201,UPDATE,0,1.0,1.0,completed,completed,1,3,0,0,0,1,3,9,2411,15533,295,729
+Qwen2.5-3B-Instruct,202,UPDATE,-1,1.0,0.0,completed,completed,2,2,0,0,0,0,3,5,2350,7054,271,306
+Qwen2.5-3B-Instruct,203,UPDATE,-1,1.0,0.0,completed,task limit reached,1,11,0,0,0,7,2,15,1439,31333,209,1403
+Qwen3-4B,0,other,0,1.0,1.0,completed,completed,2,1,1,0,0,0,3,2,2410,2278,140,133
+Qwen3-4B,1,other,0,0.0,0.0,completed,completed,1,1,0,0,0,0,2,2,1556,2488,248,163
+Qwen3-4B,2,other,1,0.0,1.0,task limit reached,completed,15,4,13,0,13,1,15,5,24625,7121,943,472
+Qwen3-4B,3,other,0,0.0,0.0,completed,completed,3,2,1,0,0,0,4,3,3480,3923,356,466
+Qwen3-4B,17,counting,0,1.0,1.0,completed,completed,1,1,0,0,0,0,2,2,1541,2425,129,117
+Qwen3-4B,18,counting,0,1.0,1.0,completed,completed,1,2,0,0,0,0,2,3,1585,4122,127,190
+Qwen3-4B,19,counting,0,0.0,0.0,completed,completed,4,1,1,0,0,0,5,2,7828,2515,393,256
+Qwen3-4B,20,counting,1,0.0,1.0,completed,completed,1,1,0,0,0,0,2,2,1527,2467,121,157
+Qwen3-4B,34,comparison,0,1.0,1.0,completed,completed,1,1,0,0,0,0,2,2,1641,2532,175,158
+Qwen3-4B,35,comparison,0,0.0,0.0,completed,completed,4,2,2,0,1,0,5,3,5105,3844,345,262
+Qwen3-4B,36,comparison,1,0.0,1.0,completed,completed,2,1,1,0,0,0,3,2,2607,2394,220,190
+Qwen3-4B,37,comparison,1,0.0,1.0,completed,completed,1,2,0,0,0,0,2,3,1587,4082,217,215
+Qwen3-4B,51,ranking,0,1.0,1.0,completed,completed,2,2,0,0,0,0,3,3,2495,3923,182,188
+Qwen3-4B,52,ranking,0,0.0,0.0,completed,completed,1,1,0,0,0,0,2,2,1509,2405,145,139
+Qwen3-4B,53,ranking,0,1.0,1.0,completed,completed,3,2,1,0,0,0,4,3,4066,4035,425,202
+Qwen3-4B,54,ranking,0,0.0,0.0,completed,completed,2,1,0,0,0,0,3,2,2901,2520,366,233
+Qwen3-4B,68,aggregation-SUM,0,1.0,1.0,completed,completed,2,1,1,0,0,0,3,2,2478,2374,187,152
+Qwen3-4B,69,aggregation-SUM,0,1.0,1.0,completed,completed,3,2,1,0,0,0,4,3,3924,3858,323,183
+Qwen3-4B,70,aggregation-SUM,0,0.0,0.0,completed,completed,3,1,1,0,0,0,4,2,3685,2380,222,136
+Qwen3-4B,71,aggregation-SUM,0,0.0,0.0,completed,completed,4,1,0,0,0,0,5,2,7467,2383,324,234
+Qwen3-4B,76,aggregation-MIN,0,1.0,1.0,completed,completed,1,1,0,0,0,0,2,2,1412,2307,104,109
+Qwen3-4B,77,aggregation-MIN,0,0.0,0.0,completed,completed,1,1,0,0,0,0,2,2,1453,2364,97,100
+Qwen3-4B,78,aggregation-MIN,0,0.0,0.0,task limit reached,completed,15,2,8,0,13,0,15,3,19842,3855,500,232
+Qwen3-4B,79,aggregation-MIN,0,0.0,0.0,completed,completed,4,1,2,0,0,0,5,2,4815,2489,227,122
+Qwen3-4B,84,aggregation-MAX,0,0.0,0.0,completed,completed,3,1,2,0,0,0,4,2,3586,2319,161,104
+Qwen3-4B,85,aggregation-MAX,0,1.0,1.0,completed,completed,2,1,1,0,0,0,3,2,2584,2387,167,132
+Qwen3-4B,86,aggregation-MAX,0,1.0,1.0,completed,completed,3,2,1,0,0,0,4,3,3536,3696,185,158
+Qwen3-4B,87,aggregation-MAX,0,0.0,0.0,completed,completed,3,1,1,0,0,0,4,2,3773,2393,297,155
+Qwen3-4B,92,aggregation-AVG,1,0.0,1.0,task limit reached,completed,15,2,8,0,12,0,15,3,21663,4098,656,339
+Qwen3-4B,93,aggregation-AVG,0,0.0,0.0,task limit reached,completed,15,1,15,0,13,0,15,2,29861,2415,873,296
+Qwen3-4B,94,aggregation-AVG,0,1.0,1.0,completed,completed,2,2,0,0,0,0,3,3,2500,3822,212,218
+Qwen3-4B,95,aggregation-AVG,0,1.0,1.0,completed,completed,2,1,0,0,0,0,3,2,2442,2343,207,150
+Qwen3-4B,100,INSERT,0,1.0,1.0,completed,completed,1,1,0,0,0,0,2,2,1415,2441,116,81
+Qwen3-4B,101,INSERT,0,0.0,0.0,completed,completed,0,0,0,0,0,0,2,2,1384,2442,93,121
+Qwen3-4B,102,INSERT,0,1.0,1.0,completed,completed,1,1,0,0,0,0,2,2,1606,2724,265,251
+Qwen3-4B,103,INSERT,0,1.0,1.0,completed,completed,3,4,0,0,0,1,4,5,3995,7745,378,364
+Qwen3-4B,200,UPDATE,1,0.0,1.0,completed,completed,1,2,0,0,0,0,3,3,2323,4334,226,319
+Qwen3-4B,201,UPDATE,0,1.0,1.0,completed,completed,1,1,0,0,0,0,2,2,1429,2577,100,71
+Qwen3-4B,202,UPDATE,0,1.0,1.0,completed,completed,1,1,0,0,0,0,2,2,1380,2492,76,58
+Qwen3-4B,203,UPDATE,0,1.0,1.0,completed,completed,1,2,0,0,0,0,2,3,1382,4136,76,279

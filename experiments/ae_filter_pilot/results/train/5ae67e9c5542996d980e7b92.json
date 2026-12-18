@@ -1,0 +1,75 @@
+{
+  "id": "5ae67e9c5542996d980e7b92",
+  "features": {
+    "bm25_max": 7.690261954008655,
+    "bm25_mean": 3.4843952125993143,
+    "bm25_boundary_margin": 0.21644674957261367,
+    "bm25_kept_share": 0.554903831427855,
+    "question_tokens": 19,
+    "context_tokens": 1253,
+    "filtered_context_tokens": 548,
+    "logit_entropy": 0.5382683277130127,
+    "logit_max_probability": 0.8758636116981506,
+    "ae": 0.5675333589315414,
+    "mass_context": 0.2742837183177471,
+    "mass_kept": 0.14124235697090626
+  },
+  "kept": [
+    0,
+    1,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    3.064087992840115,
+    4.976251944831045,
+    2.65770594275977,
+    2.2695809321405034,
+    2.847641243267501,
+    2.273310954414189,
+    2.7858160265271454,
+    2.6748544900816875,
+    7.690261954008655,
+    3.604440645122532
+  ],
+  "probe_seconds": 0.44337146217003465,
+  "preparation_seconds": 0.007061132695525885,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "a commemorative cross",
+      "token_ids": [
+        64,
+        41217,
+        62365,
+        5312,
+        151645
+      ],
+      "input_tokens": 629,
+      "output_tokens": 5,
+      "seconds": 0.31446276186034083,
+      "truncated": false
+    },
+    "h0": {
+      "text": "a US Navy destroyer escort",
+      "token_ids": [
+        64,
+        2274,
+        19036,
+        95189,
+        6155,
+        151645
+      ],
+      "input_tokens": 1364,
+      "output_tokens": 6,
+      "seconds": 0.6028962703421712,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.369222514797002
+}

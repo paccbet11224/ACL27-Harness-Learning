@@ -1,0 +1,168 @@
+{
+  "main": {
+    "models": [
+      "DeepSeek-V4.1-Flash@high",
+      "GLM-5.3-Flash@high",
+      "Inkling-2-Mini@max",
+      "Qwen4-35B-A3B-FP8@high",
+      "flint@default"
+    ],
+    "arms": [
+      "antigravity",
+      "claude-code",
+      "cline",
+      "codex",
+      "copilot-cli",
+      "deepseek-harness",
+      "fx",
+      "grok-build",
+      "hermes",
+      "kimi-code",
+      "mini-swe-agent",
+      "mistral-vibe",
+      "oh-my-pi",
+      "openclaw",
+      "opencode",
+      "openhands-sdk",
+      "pi",
+      "qwen-code",
+      "reasonix",
+      "zcode"
+    ],
+    "individual": [
+      "deepseek-harness",
+      "deepseek-harness",
+      "opencode",
+      "claude-code",
+      "zcode"
+    ],
+    "shared": "deepseek-harness"
+  },
+  "low": {
+    "models": [
+      "DeepSeek-V4.1-Flash@low",
+      "GLM-5.3-Flash@low",
+      "Inkling-2-Mini@max",
+      "Qwen4-35B-A3B-FP8@high",
+      "flint@default"
+    ],
+    "arms": [
+      "antigravity",
+      "claude-code",
+      "cline",
+      "codex",
+      "copilot-cli",
+      "deepseek-harness",
+      "fx",
+      "grok-build",
+      "hermes",
+      "kimi-code",
+      "mini-swe-agent",
+      "mistral-vibe",
+      "oh-my-pi",
+      "openclaw",
+      "opencode",
+      "openhands-sdk",
+      "pi",
+      "qwen-code",
+      "reasonix",
+      "zcode"
+    ],
+    "individual": [
+      "claude-code",
+      "opencode",
+      "opencode",
+      "claude-code",
+      "zcode"
+    ],
+    "shared": "opencode"
+  },
+  "seven": {
+    "models": [
+      "DeepSeek-V4.1-Flash@high",
+      "DeepSeek-V4.1-Flash@low",
+      "GLM-5.3-Flash@high",
+      "GLM-5.3-Flash@low",
+      "Inkling-2-Mini@max",
+      "Qwen4-35B-A3B-FP8@high",
+      "flint@default"
+    ],
+    "arms": [
+      "antigravity",
+      "claude-code",
+      "cline",
+      "codex",
+      "copilot-cli",
+      "deepseek-harness",
+      "fx",
+      "grok-build",
+      "hermes",
+      "kimi-code",
+      "mini-swe-agent",
+      "mistral-vibe",
+      "oh-my-pi",
+      "openclaw",
+      "opencode",
+      "openhands-sdk",
+      "pi",
+      "qwen-code",
+      "reasonix",
+      "zcode"
+    ],
+    "individual": [
+      "deepseek-harness",
+      "claude-code",
+      "deepseek-harness",
+      "opencode",
+      "opencode",
+      "claude-code",
+      "zcode"
+    ],
+    "shared": "deepseek-harness"
+  },
+  "all": {
+    "models": [
+      "DeepSeek-V4.1-Flash@high",
+      "DeepSeek-V4.1-Flash@low",
+      "GLM-5.3-Flash@high",
+      "GLM-5.3-Flash@low",
+      "Inkling-2-Mini@max",
+      "Qwen4-35B-A3B-FP8@high",
+      "Ripple-65B-Preview@default",
+      "flint@default"
+    ],
+    "arms": [
+      "antigravity",
+      "claude-code",
+      "cline",
+      "codex",
+      "copilot-cli",
+      "deepseek-harness",
+      "fx",
+      "grok-build",
+      "hermes",
+      "kimi-code",
+      "mini-swe-agent",
+      "mistral-vibe",
+      "oh-my-pi",
+      "openclaw",
+      "opencode",
+      "openhands-sdk",
+      "pi",
+      "qwen-code",
+      "reasonix",
+      "zcode"
+    ],
+    "individual": [
+      "deepseek-harness",
+      "claude-code",
+      "deepseek-harness",
+      "opencode",
+      "opencode",
+      "claude-code",
+      "kimi-code",
+      "zcode"
+    ],
+    "shared": "opencode"
+  }
+}

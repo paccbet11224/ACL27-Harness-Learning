@@ -1,0 +1,79 @@
+{
+  "id": "5ae19028554299234fd04293",
+  "features": {
+    "bm25_max": 6.815518502589897,
+    "bm25_mean": 3.2722978263909503,
+    "bm25_boundary_margin": 0.5212999789985067,
+    "bm25_kept_share": 0.6262699655627315,
+    "question_tokens": 17,
+    "context_tokens": 1251,
+    "filtered_context_tokens": 569,
+    "logit_entropy": 0.6632068157196045,
+    "logit_max_probability": 0.7192660570144653,
+    "ae": 0.7066027373075485,
+    "mass_context": 0.10950664710253477,
+    "mass_kept": 0.02949284529313445
+  },
+  "kept": [
+    2,
+    5,
+    6,
+    9
+  ],
+  "bm25_scores": [
+    2.147793367588385,
+    1.5391623610807401,
+    2.992536291059474,
+    2.354111045620309,
+    2.0057309461336974,
+    4.923047800742828,
+    6.815518502589897,
+    1.711525760976785,
+    2.4712363120609675,
+    5.76231587605642
+  ],
+  "probe_seconds": 0.44685053499415517,
+  "preparation_seconds": 0.007137627806514502,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "August 8, 1983",
+      "token_ids": [
+        31459,
+        220,
+        23,
+        11,
+        220,
+        16,
+        24,
+        23,
+        18,
+        151645
+      ],
+      "input_tokens": 1360,
+      "output_tokens": 10,
+      "seconds": 0.736310554202646,
+      "truncated": false
+    },
+    "hF": {
+      "text": "1981",
+      "token_ids": [
+        16,
+        24,
+        23,
+        16,
+        151645
+      ],
+      "input_tokens": 648,
+      "output_tokens": 5,
+      "seconds": 0.37784525798633695,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.569590779952705
+}

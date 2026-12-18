@@ -1,0 +1,80 @@
+{
+  "id": "5abff1845542997ec76fd47a",
+  "features": {
+    "bm25_max": 11.303292183331296,
+    "bm25_mean": 8.484816683618785,
+    "bm25_boundary_margin": 0.6033720739488295,
+    "bm25_kept_share": 0.4824180182891784,
+    "question_tokens": 31,
+    "context_tokens": 1715,
+    "filtered_context_tokens": 647,
+    "logit_entropy": 1.3033639334025793e-05,
+    "logit_max_probability": 0.9999991655349731,
+    "ae": 0.5296271070837975,
+    "mass_context": 0.23016298562288284,
+    "mass_kept": 0.09909671917557716
+  },
+  "kept": [
+    4,
+    6,
+    7,
+    8
+  ],
+  "bm25_scores": [
+    6.025175703390057,
+    7.010272922273355,
+    7.303600322861148,
+    8.76763304903498,
+    9.37100512298381,
+    8.14594871821563,
+    11.303292183331296,
+    10.228041815872135,
+    10.029945378396087,
+    6.663251619829341
+  ],
+  "probe_seconds": 0.5336011541076005,
+  "preparation_seconds": 0.00869879825040698,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "bb0cecb6380fb3c2c0c01787a3518168002478abd25d46a2c38eb8146576bba5",
+  "branches": {
+    "hF": {
+      "text": "Inside 25 Cromwell Street",
+      "token_ids": [
+        24480,
+        220,
+        17,
+        20,
+        91607,
+        9157,
+        6686,
+        151645
+      ],
+      "input_tokens": 739,
+      "output_tokens": 8,
+      "seconds": 0.47866083309054375,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Inside 25 Cromwell Street",
+      "token_ids": [
+        24480,
+        220,
+        17,
+        20,
+        91607,
+        9157,
+        6686,
+        151645
+      ],
+      "input_tokens": 1838,
+      "output_tokens": 8,
+      "seconds": 0.7717310818843544,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.7942686290480196
+}

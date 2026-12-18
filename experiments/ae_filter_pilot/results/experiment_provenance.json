@@ -1,0 +1,10 @@
+{
+  "official_model_revision_previously_verified": "b968826d9c46dd6066d109eabc6255188de91218",
+  "model_provenance_reference": "sources/model_previously_verified.json",
+  "weights_mount": "read-only",
+  "measurement_backend": "sdpa",
+  "dtype": "bfloat16",
+  "source_training_labels": 100,
+  "heldout_labels_used_for_fit": 0,
+  "policy_frozen_utc": "2026-11-25T18:44:59.305514+00:00"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "5a7211e655429971e9dc923c",
+  "features": {
+    "bm25_max": 19.091693338768575,
+    "bm25_mean": 6.216169220994762,
+    "bm25_boundary_margin": 2.5778561163045435,
+    "bm25_kept_share": 0.7876966552124962,
+    "question_tokens": 25,
+    "context_tokens": 1926,
+    "filtered_context_tokens": 453,
+    "logit_entropy": 3.471420768619282e-07,
+    "logit_max_probability": 1.0,
+    "ae": 0.5005428493022919,
+    "mass_context": 0.1429131831973791,
+    "mass_kept": 0.058362049981951714
+  },
+  "kept": [
+    0,
+    4,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    16.120913517915028,
+    2.7916565789771335,
+    2.8845639990047154,
+    0.7938843036027404,
+    19.091693338768575,
+    0.6975631347658091,
+    2.5863510534383503,
+    3.4431161040344502,
+    7.7309779591018195,
+    6.020972220338994
+  ],
+  "probe_seconds": 0.6057691248133779,
+  "preparation_seconds": 0.009408349171280861,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Yule Goat",
+      "token_ids": [
+        56,
+        1111,
+        92772,
+        151645
+      ],
+      "input_tokens": 540,
+      "output_tokens": 4,
+      "seconds": 0.27272016694769263,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Yule Goat",
+      "token_ids": [
+        56,
+        1111,
+        92772,
+        151645
+      ],
+      "input_tokens": 2043,
+      "output_tokens": 4,
+      "seconds": 0.7017917395569384,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.591248739976436
+}

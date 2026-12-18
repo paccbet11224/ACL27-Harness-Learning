@@ -1,0 +1,72 @@
+{
+  "id": "5a8f24cc55429924144829e7",
+  "features": {
+    "bm25_max": 12.600230858538394,
+    "bm25_mean": 3.4707230402836933,
+    "bm25_boundary_margin": 0.9459208647024786,
+    "bm25_kept_share": 0.6869412028711668,
+    "question_tokens": 26,
+    "context_tokens": 2094,
+    "filtered_context_tokens": 635,
+    "logit_entropy": 0.5831321477890015,
+    "logit_max_probability": 0.730989933013916,
+    "ae": 0.5286786928772926,
+    "mass_context": 0.22944894433021545,
+    "mass_kept": 0.08660761639475822
+  },
+  "kept": [
+    1,
+    4,
+    7,
+    9
+  ],
+  "bm25_scores": [
+    1.868280636599118,
+    4.11880673489868,
+    2.0001803174574047,
+    2.040104548219883,
+    12.600230858538394,
+    1.8561385722386452,
+    1.6916626635617633,
+    2.986025412922362,
+    1.409037063508581,
+    4.136763594892099
+  ],
+  "probe_seconds": 1.2330329180695117,
+  "preparation_seconds": 0.02796151489019394,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Battle of Dresden",
+      "token_ids": [
+        42893,
+        315,
+        85445,
+        151645
+      ],
+      "input_tokens": 2212,
+      "output_tokens": 4,
+      "seconds": 0.8151229349896312,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Battle of Dresden",
+      "token_ids": [
+        42893,
+        315,
+        85445,
+        151645
+      ],
+      "input_tokens": 723,
+      "output_tokens": 4,
+      "seconds": 0.3414382329210639,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 2.4192302618175745
+}

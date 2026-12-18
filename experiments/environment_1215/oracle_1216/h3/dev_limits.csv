@@ -1,0 +1,447 @@
+model,idx,mask,turn,stop,full,output,tools,repeated,outcome,y
+Llama-3.2-3B-Instruct,8,111,2,length,1,1024,1,0.0,completed,1
+Qwen2.5-3B-Instruct,17,100,1,length,1,1024,1,0.3528,context exceeded,0
+Qwen2.5-3B-Instruct,17,100,5,length,1,1024,0,0.9908,context exceeded,0
+Qwen2.5-3B-Instruct,17,100,6,length,1,1024,0,0.9908,context exceeded,0
+Qwen2.5-3B-Instruct,17,100,7,length,1,1024,0,0.9908,context exceeded,0
+Qwen2.5-3B-Instruct,17,100,8,length,1,1024,0,0.9908,context exceeded,0
+Qwen2.5-3B-Instruct,17,100,9,length,1,1024,0,0.9908,context exceeded,0
+Qwen2.5-3B-Instruct,17,100,10,length,1,1024,0,0.9908,context exceeded,0
+Qwen2.5-3B-Instruct,17,100,11,length,1,1024,0,0.9908,context exceeded,0
+Qwen2.5-3B-Instruct,17,100,12,length,1,1024,0,0.9908,context exceeded,0
+Qwen2.5-3B-Instruct,17,100,13,length,1,1024,0,0.9908,context exceeded,0
+Qwen2.5-3B-Instruct,17,100,14,length,0,477,0,0.9803,context exceeded,0
+Qwen2.5-3B-Instruct,27,001,4,length,1,1024,0,0.8954,context exceeded,0
+Qwen2.5-3B-Instruct,27,001,5,length,1,1024,0,0.8891,context exceeded,0
+Qwen2.5-3B-Instruct,27,001,6,length,1,1024,0,0.8891,context exceeded,0
+Qwen2.5-3B-Instruct,27,001,7,length,1,1024,0,0.8891,context exceeded,0
+Qwen2.5-3B-Instruct,27,001,8,length,1,1024,0,0.8891,context exceeded,0
+Qwen2.5-3B-Instruct,27,001,9,length,1,1024,0,0.8891,context exceeded,0
+Qwen2.5-3B-Instruct,27,001,10,length,1,1024,0,0.8891,context exceeded,0
+Qwen2.5-3B-Instruct,27,001,11,length,1,1024,0,0.8891,context exceeded,0
+Qwen2.5-3B-Instruct,27,001,12,length,1,1024,0,0.8891,context exceeded,0
+Qwen2.5-3B-Instruct,27,001,13,length,1,1024,0,0.8891,context exceeded,0
+Qwen2.5-3B-Instruct,27,001,14,length,0,103,0,0.0,context exceeded,0
+Qwen2.5-3B-Instruct,30,000,1,length,1,1024,1,0.7957,task limit reached,0
+Qwen2.5-3B-Instruct,30,000,7,length,1,1024,0,0.9279,task limit reached,0
+Qwen2.5-3B-Instruct,30,000,8,length,1,1024,0,0.9076,task limit reached,0
+Qwen2.5-3B-Instruct,30,000,9,length,1,1024,0,0.9076,task limit reached,0
+Qwen2.5-3B-Instruct,30,000,10,length,1,1024,0,0.9076,task limit reached,0
+Qwen2.5-3B-Instruct,30,000,11,length,1,1024,0,0.9076,task limit reached,0
+Qwen2.5-3B-Instruct,30,000,12,length,1,1024,0,0.9076,task limit reached,0
+Qwen2.5-3B-Instruct,30,000,13,length,1,1024,0,0.9076,task limit reached,0
+Qwen2.5-3B-Instruct,30,000,14,length,1,1024,0,0.9076,task limit reached,0
+Qwen2.5-3B-Instruct,30,000,15,length,0,803,0,0.8822,task limit reached,0
+Qwen2.5-3B-Instruct,26,000,3,length,1,1024,0,0.9237,task limit reached,0
+Qwen2.5-3B-Instruct,26,000,4,length,1,1024,0,0.8044,task limit reached,0
+Qwen2.5-3B-Instruct,26,000,5,length,1,1024,0,0.8184,task limit reached,0
+Qwen2.5-3B-Instruct,26,000,6,length,1,1024,0,0.8184,task limit reached,0
+Qwen2.5-3B-Instruct,26,000,7,length,1,1024,0,0.8158,task limit reached,0
+Qwen2.5-3B-Instruct,26,000,11,length,1,1024,0,0.8999,task limit reached,0
+Qwen2.5-3B-Instruct,26,000,12,length,1,1024,0,0.8158,task limit reached,0
+Qwen2.5-3B-Instruct,26,000,14,length,1,1024,0,0.811,task limit reached,0
+Qwen2.5-3B-Instruct,26,000,15,length,0,791,0,0.7551,task limit reached,0
+Qwen2.5-3B-Instruct,40,101,6,length,1,1024,0,0.9401,task limit reached,0
+Qwen2.5-3B-Instruct,40,101,7,length,1,1024,0,0.9112,task limit reached,0
+Qwen2.5-3B-Instruct,40,101,8,length,1,1024,0,0.9401,task limit reached,0
+Qwen2.5-3B-Instruct,40,101,9,length,1,1024,0,0.917,task limit reached,0
+Qwen2.5-3B-Instruct,40,101,10,length,1,1024,0,0.917,task limit reached,0
+Qwen2.5-3B-Instruct,40,101,11,length,1,1024,0,0.917,task limit reached,0
+Qwen2.5-3B-Instruct,40,101,12,length,1,1024,0,0.917,task limit reached,0
+Qwen2.5-3B-Instruct,40,101,13,length,1,1024,0,0.917,task limit reached,0
+Qwen2.5-3B-Instruct,40,101,14,length,1,1024,0,0.917,task limit reached,0
+Qwen2.5-3B-Instruct,40,101,15,length,0,275,0,0.6936,task limit reached,0
+Qwen2.5-3B-Instruct,22,100,9,length,1,1024,0,0.8925,task limit reached,0
+Qwen2.5-3B-Instruct,22,100,10,length,1,1024,0,0.8886,task limit reached,0
+Qwen2.5-3B-Instruct,22,100,11,length,1,1024,0,0.8886,task limit reached,0
+Qwen2.5-3B-Instruct,22,100,12,length,1,1024,0,0.8886,task limit reached,0
+Qwen2.5-3B-Instruct,22,100,13,length,1,1024,0,0.8886,task limit reached,0
+Qwen2.5-3B-Instruct,22,100,14,length,1,1024,0,0.8886,task limit reached,0
+Qwen2.5-3B-Instruct,22,100,15,length,1,1024,0,0.8886,task limit reached,0
+Qwen2.5-3B-Instruct,22,111,14,length,1,1024,0,0.8273,task limit reached,0
+Qwen2.5-3B-Instruct,33,000,7,length,1,1024,0,0.9428,task limit reached,0
+Qwen2.5-3B-Instruct,33,000,10,length,1,1024,0,0.8985,task limit reached,0
+Qwen2.5-3B-Instruct,33,000,11,length,1,1024,0,0.8533,task limit reached,0
+Qwen2.5-3B-Instruct,33,000,12,length,1,1024,0,0.8533,task limit reached,0
+Qwen2.5-3B-Instruct,33,000,13,length,1,1024,0,0.8533,task limit reached,0
+Qwen2.5-3B-Instruct,33,000,14,length,1,1024,0,0.8533,task limit reached,0
+Qwen2.5-3B-Instruct,33,000,15,length,1,1024,0,0.8533,task limit reached,0
+Qwen2.5-3B-Instruct,19,100,1,length,1,1024,1,0.8484,context exceeded,0
+Qwen2.5-3B-Instruct,19,100,6,length,1,1024,0,0.8925,context exceeded,0
+Qwen2.5-3B-Instruct,19,100,7,length,1,1024,0,0.969,context exceeded,0
+Qwen2.5-3B-Instruct,19,100,8,length,1,1024,0,0.8821,context exceeded,0
+Qwen2.5-3B-Instruct,19,100,9,length,1,1024,0,0.9091,context exceeded,0
+Qwen2.5-3B-Instruct,19,100,10,length,1,1024,0,0.9091,context exceeded,0
+Qwen2.5-3B-Instruct,19,100,11,length,1,1024,0,0.9091,context exceeded,0
+Qwen2.5-3B-Instruct,19,100,12,length,1,1024,0,0.9063,context exceeded,0
+Qwen2.5-3B-Instruct,19,100,13,length,1,1024,0,0.9091,context exceeded,0
+Qwen2.5-3B-Instruct,19,100,14,length,0,572,0,0.8384,context exceeded,0
+Qwen2.5-3B-Instruct,19,011,1,length,1,1024,1,0.8454,context exceeded,0
+Qwen2.5-3B-Instruct,19,011,2,length,1,1024,0,0.8698,context exceeded,0
+Qwen2.5-3B-Instruct,19,011,3,length,1,1024,0,0.8768,context exceeded,0
+Qwen2.5-3B-Instruct,19,011,4,length,1,1024,0,0.8768,context exceeded,0
+Qwen2.5-3B-Instruct,19,011,5,length,1,1024,0,0.8768,context exceeded,0
+Qwen2.5-3B-Instruct,19,011,6,length,1,1024,0,0.8768,context exceeded,0
+Qwen2.5-3B-Instruct,19,011,7,length,1,1024,0,0.8768,context exceeded,0
+Qwen2.5-3B-Instruct,19,011,8,length,1,1024,0,0.8768,context exceeded,0
+Qwen2.5-3B-Instruct,19,011,9,length,1,1024,0,0.8768,context exceeded,0
+Qwen2.5-3B-Instruct,19,011,10,length,1,1024,0,0.8768,context exceeded,0
+Qwen2.5-3B-Instruct,19,011,11,length,0,897,0,0.8594,context exceeded,0
+Qwen2.5-3B-Instruct,3,101,7,length,1,1024,0,0.9238,task limit reached,0
+Qwen2.5-3B-Instruct,3,101,8,length,1,1024,0,0.9238,task limit reached,0
+Qwen2.5-3B-Instruct,3,101,9,length,1,1024,0,0.9192,task limit reached,0
+Qwen2.5-3B-Instruct,3,101,10,length,1,1024,0,0.9192,task limit reached,0
+Qwen2.5-3B-Instruct,3,101,11,length,1,1024,0,0.9192,task limit reached,0
+Qwen2.5-3B-Instruct,3,101,12,length,1,1024,0,0.9192,task limit reached,0
+Qwen2.5-3B-Instruct,3,101,13,length,1,1024,0,0.9192,task limit reached,0
+Qwen2.5-3B-Instruct,3,101,14,length,1,1024,0,0.9192,task limit reached,0
+Qwen2.5-3B-Instruct,3,101,15,length,1,1024,0,0.9192,task limit reached,0
+Qwen2.5-3B-Instruct,5,111,6,length,1,1024,0,0.9246,completed,0
+Qwen2.5-3B-Instruct,24,101,5,length,1,1024,0,0.9741,task limit reached,0
+Qwen2.5-3B-Instruct,24,101,6,length,1,1024,0,0.9741,task limit reached,0
+Qwen2.5-3B-Instruct,24,101,7,length,1,1024,0,0.9887,task limit reached,0
+Qwen2.5-3B-Instruct,24,101,8,length,1,1024,0,0.9887,task limit reached,0
+Qwen2.5-3B-Instruct,24,101,9,length,1,1024,0,0.9622,task limit reached,0
+Qwen2.5-3B-Instruct,24,101,10,length,1,1024,0,0.9622,task limit reached,0
+Qwen2.5-3B-Instruct,24,101,11,length,1,1024,0,0.9622,task limit reached,0
+Qwen2.5-3B-Instruct,24,101,12,length,1,1024,0,0.9622,task limit reached,0
+Qwen2.5-3B-Instruct,24,101,13,length,1,1024,0,0.9622,task limit reached,0
+Qwen2.5-3B-Instruct,24,101,14,length,1,1024,0,0.9622,task limit reached,0
+Qwen2.5-3B-Instruct,24,101,15,length,0,44,0,0.2042,task limit reached,0
+Qwen2.5-3B-Instruct,13,100,14,length,1,1024,0,0.937,task limit reached,0
+Qwen2.5-3B-Instruct,13,100,15,length,1,1024,0,0.9326,task limit reached,0
+Qwen2.5-3B-Instruct,19,001,1,length,1,1024,1,0.8271,completed,0
+Qwen2.5-3B-Instruct,5,101,5,length,1,1024,0,0.9275,context exceeded,0
+Qwen2.5-3B-Instruct,5,101,6,length,1,1024,0,0.8831,context exceeded,0
+Qwen2.5-3B-Instruct,5,101,7,length,1,1024,0,0.8819,context exceeded,0
+Qwen2.5-3B-Instruct,5,101,8,length,1,1024,0,0.8819,context exceeded,0
+Qwen2.5-3B-Instruct,5,101,9,length,1,1024,0,0.8819,context exceeded,0
+Qwen2.5-3B-Instruct,5,101,10,length,1,1024,0,0.8819,context exceeded,0
+Qwen2.5-3B-Instruct,5,101,11,length,1,1024,0,0.8819,context exceeded,0
+Qwen2.5-3B-Instruct,5,101,12,length,1,1024,0,0.8819,context exceeded,0
+Qwen2.5-3B-Instruct,5,101,13,length,0,740,0,0.8372,context exceeded,0
+Qwen2.5-3B-Instruct,22,000,1,length,1,1024,1,0.855,completed,1
+Qwen2.5-3B-Instruct,43,100,1,length,1,1024,1,0.7303,context exceeded,0
+Qwen2.5-3B-Instruct,43,100,2,length,1,1024,0,0.7808,context exceeded,0
+Qwen2.5-3B-Instruct,43,100,3,length,1,1024,0,0.7794,context exceeded,0
+Qwen2.5-3B-Instruct,43,100,4,length,1,1024,0,0.7794,context exceeded,0
+Qwen2.5-3B-Instruct,43,100,5,length,1,1024,0,0.7794,context exceeded,0
+Qwen2.5-3B-Instruct,43,100,6,length,1,1024,0,0.7794,context exceeded,0
+Qwen2.5-3B-Instruct,43,100,7,length,1,1024,0,0.7794,context exceeded,0
+Qwen2.5-3B-Instruct,43,100,8,length,1,1024,0,0.7794,context exceeded,0
+Qwen2.5-3B-Instruct,43,100,9,length,1,1024,0,0.7794,context exceeded,0
+Qwen2.5-3B-Instruct,43,100,10,length,1,1024,0,0.7794,context exceeded,0
+Qwen2.5-3B-Instruct,43,100,11,length,0,935,0,0.7617,context exceeded,0
+Qwen2.5-3B-Instruct,16,100,5,length,1,1024,0,0.8547,context exceeded,0
+Qwen2.5-3B-Instruct,16,100,6,length,1,1024,0,0.8547,context exceeded,0
+Qwen2.5-3B-Instruct,16,100,7,length,1,1024,0,0.8547,context exceeded,0
+Qwen2.5-3B-Instruct,16,100,8,length,1,1024,0,0.8547,context exceeded,0
+Qwen2.5-3B-Instruct,16,100,9,length,1,1024,0,0.8547,context exceeded,0
+Qwen2.5-3B-Instruct,16,100,10,length,1,1024,0,0.8547,context exceeded,0
+Qwen2.5-3B-Instruct,16,100,11,length,1,1024,0,0.8547,context exceeded,0
+Qwen2.5-3B-Instruct,16,100,12,length,1,1024,0,0.8547,context exceeded,0
+Qwen2.5-3B-Instruct,16,100,13,length,0,68,0,0.0,context exceeded,0
+Qwen2.5-3B-Instruct,39,R1110,1,length,1,1024,1,0.8374,completed,0
+Qwen2.5-3B-Instruct,18,101,7,length,1,1024,0,0.9487,task limit reached,0
+Qwen2.5-3B-Instruct,18,101,8,length,1,1024,0,0.937,task limit reached,0
+Qwen2.5-3B-Instruct,18,101,9,length,1,1024,0,0.9464,task limit reached,0
+Qwen2.5-3B-Instruct,18,101,10,length,1,1024,0,0.9464,task limit reached,0
+Qwen2.5-3B-Instruct,18,101,11,length,1,1024,0,0.9464,task limit reached,0
+Qwen2.5-3B-Instruct,18,101,12,length,1,1024,0,0.9464,task limit reached,0
+Qwen2.5-3B-Instruct,18,101,13,length,1,1024,0,0.9464,task limit reached,0
+Qwen2.5-3B-Instruct,18,101,14,length,1,1024,0,0.9464,task limit reached,0
+Qwen2.5-3B-Instruct,18,101,15,length,1,1024,0,0.9464,task limit reached,0
+Qwen2.5-3B-Instruct,0,R1110,1,length,1,1024,1,0.8762,completed,0
+Qwen2.5-3B-Instruct,15,101,4,length,1,1024,0,0.8958,context exceeded,0
+Qwen2.5-3B-Instruct,15,101,5,length,1,1024,0,0.9011,context exceeded,0
+Qwen2.5-3B-Instruct,15,101,6,length,1,1024,0,0.9011,context exceeded,0
+Qwen2.5-3B-Instruct,15,101,7,length,1,1024,0,0.9011,context exceeded,0
+Qwen2.5-3B-Instruct,15,101,8,length,1,1024,0,0.9011,context exceeded,0
+Qwen2.5-3B-Instruct,15,101,9,length,1,1024,0,0.9011,context exceeded,0
+Qwen2.5-3B-Instruct,15,101,10,length,1,1024,0,0.9011,context exceeded,0
+Qwen2.5-3B-Instruct,15,101,11,length,1,1024,0,0.9011,context exceeded,0
+Qwen2.5-3B-Instruct,15,101,12,length,1,1024,0,0.9011,context exceeded,0
+Qwen2.5-3B-Instruct,15,101,13,length,1,1024,0,0.9011,context exceeded,0
+Qwen2.5-3B-Instruct,14,R1110,9,length,1,1024,0,0.8077,task limit reached,0
+Qwen2.5-3B-Instruct,14,R1110,10,length,1,1024,0,0.8077,task limit reached,0
+Qwen2.5-3B-Instruct,14,R1110,11,length,1,1024,0,0.8077,task limit reached,0
+Qwen2.5-3B-Instruct,14,R1110,12,length,1,1024,0,0.8077,task limit reached,0
+Qwen2.5-3B-Instruct,14,R1110,13,length,1,1024,0,0.8077,task limit reached,0
+Qwen2.5-3B-Instruct,14,R1110,14,length,1,1024,0,0.8077,task limit reached,0
+Qwen2.5-3B-Instruct,14,R1110,15,length,1,1024,0,0.8077,task limit reached,0
+Qwen2.5-3B-Instruct,44,100,5,length,1,1024,0,0.9585,task limit reached,0
+Qwen2.5-3B-Instruct,44,100,6,length,1,1024,0,0.9585,task limit reached,0
+Qwen2.5-3B-Instruct,44,100,7,length,1,1024,0,0.9585,task limit reached,0
+Qwen2.5-3B-Instruct,44,100,8,length,1,1024,0,0.9585,task limit reached,0
+Qwen2.5-3B-Instruct,44,100,9,length,1,1024,0,0.9585,task limit reached,0
+Qwen2.5-3B-Instruct,1,000,1,length,1,1024,1,0.8204,completed,0
+Qwen2.5-3B-Instruct,1,000,2,length,1,1024,1,0.0107,completed,0
+Qwen2.5-3B-Instruct,1,000,3,length,1,1024,1,0.0,completed,0
+Qwen2.5-3B-Instruct,0,111,5,length,1,1024,0,0.958,context exceeded,0
+Qwen2.5-3B-Instruct,0,111,6,length,1,1024,0,0.9301,context exceeded,0
+Qwen2.5-3B-Instruct,0,111,7,length,1,1024,0,0.9878,context exceeded,0
+Qwen2.5-3B-Instruct,0,111,8,length,1,1024,0,0.9392,context exceeded,0
+Qwen2.5-3B-Instruct,0,111,9,length,1,1024,0,0.9268,context exceeded,0
+Qwen2.5-3B-Instruct,0,111,10,length,1,1024,0,0.9268,context exceeded,0
+Qwen2.5-3B-Instruct,0,111,11,length,1,1024,0,0.9268,context exceeded,0
+Qwen2.5-3B-Instruct,0,111,12,length,1,1024,0,0.9268,context exceeded,0
+Qwen2.5-3B-Instruct,0,111,13,length,1,1024,0,0.9268,context exceeded,0
+Qwen2.5-3B-Instruct,0,111,14,length,0,897,0,0.9163,context exceeded,0
+Qwen2.5-3B-Instruct,30,100,1,length,1,1024,1,0.7951,task limit reached,0
+Qwen2.5-3B-Instruct,30,100,8,length,1,1024,0,0.9702,task limit reached,0
+Qwen2.5-3B-Instruct,30,100,9,length,1,1024,0,0.9381,task limit reached,0
+Qwen2.5-3B-Instruct,30,100,10,length,1,1024,0,0.937,task limit reached,0
+Qwen2.5-3B-Instruct,30,100,11,length,1,1024,0,0.937,task limit reached,0
+Qwen2.5-3B-Instruct,30,100,12,length,1,1024,0,0.937,task limit reached,0
+Qwen2.5-3B-Instruct,30,100,13,length,1,1024,0,0.937,task limit reached,0
+Qwen2.5-3B-Instruct,30,100,14,length,1,1024,0,0.937,task limit reached,0
+Qwen2.5-3B-Instruct,30,100,15,length,1,1024,0,0.937,task limit reached,0
+Qwen2.5-3B-Instruct,43,000,1,length,1,1024,1,0.716,context exceeded,0
+Qwen2.5-3B-Instruct,43,000,2,length,1,1024,1,0.0,context exceeded,0
+Qwen2.5-3B-Instruct,43,000,3,length,1,1024,1,0.0,context exceeded,0
+Qwen2.5-3B-Instruct,43,000,4,length,1,1024,0,0.7106,context exceeded,0
+Qwen2.5-3B-Instruct,43,000,5,length,1,1024,0,0.8358,context exceeded,0
+Qwen2.5-3B-Instruct,43,000,6,length,1,1024,0,0.6895,context exceeded,0
+Qwen2.5-3B-Instruct,43,000,7,length,1,1024,0,0.7466,context exceeded,0
+Qwen2.5-3B-Instruct,43,000,8,length,1,1024,0,0.7466,context exceeded,0
+Qwen2.5-3B-Instruct,43,000,9,length,1,1024,0,0.7466,context exceeded,0
+Qwen2.5-3B-Instruct,43,000,10,length,1,1024,0,0.7466,context exceeded,0
+Qwen2.5-3B-Instruct,43,000,11,length,1,1024,0,0.7466,context exceeded,0
+Qwen2.5-3B-Instruct,43,000,12,length,1,1024,0,0.7466,context exceeded,0
+Qwen2.5-3B-Instruct,43,000,13,length,0,872,0,0.711,context exceeded,0
+Qwen2.5-3B-Instruct,14,011,5,length,1,1024,0,0.8373,context exceeded,0
+Qwen2.5-3B-Instruct,14,011,6,length,1,1024,0,0.8336,context exceeded,0
+Qwen2.5-3B-Instruct,14,011,7,length,1,1024,0,0.835,context exceeded,0
+Qwen2.5-3B-Instruct,14,011,8,length,1,1024,0,0.835,context exceeded,0
+Qwen2.5-3B-Instruct,14,011,9,length,1,1024,0,0.835,context exceeded,0
+Qwen2.5-3B-Instruct,14,011,10,length,1,1024,0,0.835,context exceeded,0
+Qwen2.5-3B-Instruct,14,011,11,length,1,1024,0,0.835,context exceeded,0
+Qwen2.5-3B-Instruct,14,011,12,length,1,1024,0,0.835,context exceeded,0
+Qwen2.5-3B-Instruct,14,011,13,length,0,965,0,0.8233,context exceeded,0
+Qwen2.5-3B-Instruct,37,011,9,length,1,1024,0,0.9162,task limit reached,0
+Qwen2.5-3B-Instruct,37,011,10,length,1,1024,0,0.9144,task limit reached,0
+Qwen2.5-3B-Instruct,17,001,6,length,1,1024,0,0.8576,context exceeded,0
+Qwen2.5-3B-Instruct,17,001,7,length,1,1024,0,0.8533,context exceeded,0
+Qwen2.5-3B-Instruct,17,001,8,length,1,1024,0,0.8486,context exceeded,0
+Qwen2.5-3B-Instruct,17,001,9,length,1,1024,0,0.8486,context exceeded,0
+Qwen2.5-3B-Instruct,17,001,10,length,1,1024,0,0.8486,context exceeded,0
+Qwen2.5-3B-Instruct,17,001,11,length,1,1024,0,0.8486,context exceeded,0
+Qwen2.5-3B-Instruct,17,001,12,length,1,1024,0,0.8495,context exceeded,0
+Qwen2.5-3B-Instruct,17,001,13,length,1,1024,0,0.8495,context exceeded,0
+Qwen2.5-3B-Instruct,17,001,14,length,0,277,0,0.4583,context exceeded,0
+Qwen2.5-3B-Instruct,37,R1110,1,length,1,1024,1,0.5419,completed,0
+Qwen2.5-3B-Instruct,37,R1110,2,length,1,1024,0,0.5587,completed,0
+Qwen2.5-3B-Instruct,32,000,1,length,1,1024,1,0.8742,context exceeded,0
+Qwen2.5-3B-Instruct,32,000,2,length,1,1024,0,0.8912,context exceeded,0
+Qwen2.5-3B-Instruct,32,000,3,length,1,1024,0,0.8967,context exceeded,0
+Qwen2.5-3B-Instruct,32,000,4,length,1,1024,0,0.8983,context exceeded,0
+Qwen2.5-3B-Instruct,32,000,5,length,1,1024,0,0.9132,context exceeded,0
+Qwen2.5-3B-Instruct,32,000,6,length,1,1024,0,0.8772,context exceeded,0
+Qwen2.5-3B-Instruct,32,000,7,length,1,1024,0,0.8764,context exceeded,0
+Qwen2.5-3B-Instruct,32,000,8,length,1,1024,0,0.8764,context exceeded,0
+Qwen2.5-3B-Instruct,32,000,9,length,1,1024,0,0.8764,context exceeded,0
+Qwen2.5-3B-Instruct,32,000,10,length,1,1024,0,0.8764,context exceeded,0
+Qwen2.5-3B-Instruct,32,000,11,length,1,1024,0,0.8764,context exceeded,0
+Qwen2.5-3B-Instruct,32,000,12,length,0,138,0,0.047,context exceeded,0
+Qwen2.5-3B-Instruct,17,011,6,length,1,1024,0,0.9746,task limit reached,0
+Qwen2.5-3B-Instruct,17,011,8,length,1,1024,0,0.9746,task limit reached,0
+Qwen2.5-3B-Instruct,17,011,9,length,1,1024,0,0.934,task limit reached,0
+Qwen2.5-3B-Instruct,17,011,10,length,1,1024,0,0.934,task limit reached,0
+Qwen2.5-3B-Instruct,17,011,11,length,1,1024,0,0.934,task limit reached,0
+Qwen2.5-3B-Instruct,17,011,12,length,1,1024,0,0.934,task limit reached,0
+Qwen2.5-3B-Instruct,17,011,13,length,1,1024,0,0.934,task limit reached,0
+Qwen2.5-3B-Instruct,17,011,14,length,1,1024,0,0.934,task limit reached,0
+Qwen2.5-3B-Instruct,17,011,15,length,0,696,0,0.9028,task limit reached,0
+Qwen2.5-3B-Instruct,14,000,1,length,1,1024,1,0.7814,task limit reached,0
+Qwen2.5-3B-Instruct,14,000,7,length,1,1024,0,0.8936,task limit reached,0
+Qwen2.5-3B-Instruct,14,000,8,length,1,1024,0,0.8861,task limit reached,0
+Qwen2.5-3B-Instruct,14,000,9,length,1,1024,0,0.8875,task limit reached,0
+Qwen2.5-3B-Instruct,14,000,10,length,1,1024,0,0.8875,task limit reached,0
+Qwen2.5-3B-Instruct,14,000,11,length,1,1024,0,0.8875,task limit reached,0
+Qwen2.5-3B-Instruct,14,000,12,length,1,1024,0,0.8875,task limit reached,0
+Qwen2.5-3B-Instruct,14,000,15,length,0,572,0,0.7988,task limit reached,0
+Qwen2.5-3B-Instruct,15,001,6,length,1,1024,0,0.967,task limit reached,0
+Qwen2.5-3B-Instruct,15,001,7,length,1,1024,0,0.8325,task limit reached,0
+Qwen2.5-3B-Instruct,15,001,8,length,1,1024,0,0.8699,task limit reached,0
+Qwen2.5-3B-Instruct,15,001,9,length,1,1024,0,0.8699,task limit reached,0
+Qwen2.5-3B-Instruct,15,001,10,length,1,1024,0,0.8699,task limit reached,0
+Qwen2.5-3B-Instruct,15,001,11,length,1,1024,0,0.8699,task limit reached,0
+Qwen2.5-3B-Instruct,15,001,12,length,1,1024,0,0.8699,task limit reached,0
+Qwen2.5-3B-Instruct,15,001,13,length,1,1024,0,0.8699,task limit reached,0
+Qwen2.5-3B-Instruct,15,001,14,length,1,1024,0,0.8699,task limit reached,0
+Qwen2.5-3B-Instruct,15,001,15,length,0,204,0,0.5791,task limit reached,0
+Qwen2.5-3B-Instruct,3,111,5,length,1,1024,0,0.7877,context exceeded,0
+Qwen2.5-3B-Instruct,3,111,6,length,1,1024,0,0.7877,context exceeded,0
+Qwen2.5-3B-Instruct,3,111,7,length,1,1024,0,0.7877,context exceeded,0
+Qwen2.5-3B-Instruct,3,111,8,length,1,1024,0,0.7877,context exceeded,0
+Qwen2.5-3B-Instruct,3,111,9,length,1,1024,0,0.7877,context exceeded,0
+Qwen2.5-3B-Instruct,3,111,10,length,1,1024,0,0.7877,context exceeded,0
+Qwen2.5-3B-Instruct,3,111,11,length,1,1024,0,0.7877,context exceeded,0
+Qwen2.5-3B-Instruct,3,111,12,length,1,1024,0,0.7877,context exceeded,0
+Qwen2.5-3B-Instruct,3,111,13,length,1,1024,0,0.7877,context exceeded,0
+Qwen2.5-3B-Instruct,3,111,14,length,0,261,0,0.3879,context exceeded,0
+Qwen2.5-3B-Instruct,12,100,11,length,1,1024,0,0.9391,task limit reached,0
+Qwen2.5-3B-Instruct,12,100,12,length,1,1024,0,0.9391,task limit reached,0
+Qwen2.5-3B-Instruct,12,100,13,length,1,1024,0,0.9391,task limit reached,0
+Qwen2.5-3B-Instruct,12,100,14,length,1,1024,0,0.9391,task limit reached,0
+Qwen2.5-3B-Instruct,12,100,15,length,1,1024,0,0.9391,task limit reached,0
+Qwen2.5-3B-Instruct,6,011,12,length,1,1024,0,0.9411,task limit reached,0
+Qwen2.5-3B-Instruct,6,011,13,length,1,1024,0,0.9082,task limit reached,0
+Qwen2.5-3B-Instruct,6,011,14,length,1,1024,0,0.9082,task limit reached,0
+Qwen2.5-3B-Instruct,6,011,15,length,1,1024,0,0.9082,task limit reached,0
+Qwen2.5-3B-Instruct,42,000,7,length,1,1024,0,0.9643,task limit reached,0
+Qwen2.5-3B-Instruct,42,000,8,length,1,1024,0,0.9228,task limit reached,0
+Qwen2.5-3B-Instruct,42,000,9,length,1,1024,0,0.9643,task limit reached,0
+Qwen2.5-3B-Instruct,42,000,10,length,1,1024,0,0.9643,task limit reached,0
+Qwen2.5-3B-Instruct,42,000,11,length,1,1024,0,0.9643,task limit reached,0
+Qwen2.5-3B-Instruct,42,000,12,length,1,1024,0,0.9643,task limit reached,0
+Qwen2.5-3B-Instruct,42,000,13,length,1,1024,0,0.9643,task limit reached,0
+Qwen2.5-3B-Instruct,42,000,14,length,1,1024,0,0.9643,task limit reached,0
+Qwen2.5-3B-Instruct,42,000,15,length,1,1024,0,0.9643,task limit reached,0
+Qwen2.5-3B-Instruct,46,001,5,length,1,1024,0,0.8394,task limit reached,0
+Qwen2.5-3B-Instruct,23,111,1,length,1,1024,1,0.7484,task limit reached,0
+Qwen2.5-3B-Instruct,23,111,7,length,1,1024,0,0.9781,task limit reached,0
+Qwen2.5-3B-Instruct,23,111,8,length,1,1024,0,0.961,task limit reached,0
+Qwen2.5-3B-Instruct,23,111,9,length,1,1024,0,0.961,task limit reached,0
+Qwen2.5-3B-Instruct,23,111,10,length,1,1024,0,0.961,task limit reached,0
+Qwen2.5-3B-Instruct,23,111,11,length,1,1024,0,0.961,task limit reached,0
+Qwen2.5-3B-Instruct,23,111,12,length,1,1024,0,0.961,task limit reached,0
+Qwen2.5-3B-Instruct,23,111,13,length,1,1024,0,0.961,task limit reached,0
+Qwen2.5-3B-Instruct,23,111,14,length,1,1024,0,0.961,task limit reached,0
+Qwen2.5-3B-Instruct,23,111,15,length,0,683,0,0.9414,task limit reached,0
+Qwen2.5-3B-Instruct,37,101,7,length,1,1024,0,0.9652,task limit reached,0
+Qwen2.5-3B-Instruct,37,101,8,length,1,1024,0,0.9386,task limit reached,0
+Qwen2.5-3B-Instruct,37,101,9,length,1,1024,0,0.9417,task limit reached,0
+Qwen2.5-3B-Instruct,37,101,10,length,1,1024,0,0.9417,task limit reached,0
+Qwen2.5-3B-Instruct,37,101,11,length,1,1024,0,0.9417,task limit reached,0
+Qwen2.5-3B-Instruct,37,101,12,length,1,1024,0,0.9417,task limit reached,0
+Qwen2.5-3B-Instruct,37,101,13,length,1,1024,0,0.9417,task limit reached,0
+Qwen2.5-3B-Instruct,37,101,14,length,1,1024,0,0.9417,task limit reached,0
+Qwen2.5-3B-Instruct,37,101,15,length,1,1024,0,0.9417,task limit reached,0
+Qwen2.5-3B-Instruct,1,011,1,length,1,1024,1,0.8246,completed,0
+Qwen2.5-3B-Instruct,1,011,2,length,1,1024,1,0.0,completed,0
+Qwen2.5-3B-Instruct,1,011,3,length,1,1024,1,0.0,completed,0
+Qwen2.5-3B-Instruct,1,011,4,length,1,1024,1,0.012,completed,0
+Qwen2.5-3B-Instruct,25,001,4,length,1,1024,0,0.9327,context exceeded,0
+Qwen2.5-3B-Instruct,25,001,5,length,1,1024,0,0.8962,context exceeded,0
+Qwen2.5-3B-Instruct,25,001,6,length,1,1024,0,0.8962,context exceeded,0
+Qwen2.5-3B-Instruct,25,001,7,length,1,1024,0,0.8962,context exceeded,0
+Qwen2.5-3B-Instruct,25,001,8,length,1,1024,0,0.8962,context exceeded,0
+Qwen2.5-3B-Instruct,25,001,9,length,1,1024,0,0.8962,context exceeded,0
+Qwen2.5-3B-Instruct,25,001,10,length,1,1024,0,0.8962,context exceeded,0
+Qwen2.5-3B-Instruct,25,001,11,length,1,1024,0,0.8962,context exceeded,0
+Qwen2.5-3B-Instruct,25,001,12,length,1,1024,0,0.8962,context exceeded,0
+Qwen2.5-3B-Instruct,25,001,13,length,1,1024,0,0.8962,context exceeded,0
+Qwen2.5-3B-Instruct,25,001,14,length,0,330,0,0.6889,context exceeded,0
+Qwen2.5-3B-Instruct,14,111,6,length,1,1024,0,0.8947,context exceeded,0
+Qwen2.5-3B-Instruct,14,111,7,length,1,1024,0,0.8947,context exceeded,0
+Qwen2.5-3B-Instruct,14,111,8,length,1,1024,0,0.8947,context exceeded,0
+Qwen2.5-3B-Instruct,14,111,9,length,1,1024,0,0.8947,context exceeded,0
+Qwen2.5-3B-Instruct,14,111,10,length,1,1024,0,0.8947,context exceeded,0
+Qwen2.5-3B-Instruct,14,111,11,length,1,1024,0,0.8947,context exceeded,0
+Qwen2.5-3B-Instruct,14,111,12,length,1,1024,0,0.8947,context exceeded,0
+Qwen2.5-3B-Instruct,14,111,13,length,0,843,0,0.871,context exceeded,0
+Qwen2.5-3B-Instruct,4,R1111,5,length,1,1024,0,0.8158,task limit reached,0
+Qwen2.5-3B-Instruct,4,R1111,7,length,1,1024,0,0.8329,task limit reached,0
+Qwen2.5-3B-Instruct,4,R1111,9,length,1,1024,0,0.8329,task limit reached,0
+Qwen2.5-3B-Instruct,4,R1111,11,length,1,1024,0,0.8329,task limit reached,0
+Qwen2.5-3B-Instruct,4,R1111,13,length,1,1024,0,0.8329,task limit reached,0
+Qwen2.5-3B-Instruct,4,R1111,15,length,1,1024,0,0.8329,task limit reached,0
+Qwen2.5-3B-Instruct,16,001,10,length,1,1024,0,0.8633,task limit reached,0
+Qwen2.5-3B-Instruct,16,001,11,length,1,1024,0,0.8887,task limit reached,0
+Qwen2.5-3B-Instruct,16,001,12,length,1,1024,0,0.8887,task limit reached,0
+Qwen2.5-3B-Instruct,16,001,13,length,1,1024,0,0.8887,task limit reached,0
+Qwen2.5-3B-Instruct,16,001,14,length,1,1024,0,0.8887,task limit reached,0
+Qwen2.5-3B-Instruct,16,001,15,length,1,1024,0,0.8887,task limit reached,0
+Qwen2.5-3B-Instruct,3,000,1,length,1,1024,1,0.7857,task limit reached,0
+Qwen2.5-3B-Instruct,3,000,6,length,1,1024,0,0.9593,task limit reached,0
+Qwen2.5-3B-Instruct,3,000,8,length,1,1024,0,0.9355,task limit reached,0
+Qwen2.5-3B-Instruct,3,000,9,length,1,1024,0,0.9355,task limit reached,0
+Qwen2.5-3B-Instruct,3,000,10,length,1,1024,0,0.9355,task limit reached,0
+Qwen2.5-3B-Instruct,3,000,11,length,1,1024,0,0.9355,task limit reached,0
+Qwen2.5-3B-Instruct,3,000,12,length,1,1024,0,0.9355,task limit reached,0
+Qwen2.5-3B-Instruct,3,000,13,length,1,1024,0,0.9355,task limit reached,0
+Qwen2.5-3B-Instruct,3,000,14,length,1,1024,0,0.9355,task limit reached,0
+Qwen2.5-3B-Instruct,3,000,15,length,0,740,0,0.9107,task limit reached,0
+Qwen2.5-3B-Instruct,41,100,6,length,1,1024,0,0.9633,task limit reached,0
+Qwen2.5-3B-Instruct,41,100,7,length,1,1024,0,0.9146,task limit reached,0
+Qwen2.5-3B-Instruct,41,100,8,length,1,1024,0,0.9253,task limit reached,0
+Qwen2.5-3B-Instruct,41,100,9,length,1,1024,0,0.9253,task limit reached,0
+Qwen2.5-3B-Instruct,41,100,10,length,1,1024,0,0.9253,task limit reached,0
+Qwen2.5-3B-Instruct,41,100,11,length,1,1024,0,0.9253,task limit reached,0
+Qwen2.5-3B-Instruct,41,100,12,length,1,1024,0,0.9253,task limit reached,0
+Qwen2.5-3B-Instruct,41,100,13,length,1,1024,0,0.9253,task limit reached,0
+Qwen2.5-3B-Instruct,41,100,14,length,1,1024,0,0.9253,task limit reached,0
+Qwen2.5-3B-Instruct,41,100,15,length,0,981,0,0.9223,task limit reached,0
+Qwen2.5-3B-Instruct,22,011,5,length,1,1024,0,0.9574,completed,0
+Qwen2.5-3B-Instruct,22,011,6,length,1,1024,0,0.9574,completed,0
+Qwen2.5-3B-Instruct,22,011,8,length,1,1024,0,0.9927,completed,0
+Qwen2.5-3B-Instruct,25,111,12,length,1,1024,0,0.9375,task limit reached,0
+Qwen2.5-3B-Instruct,25,111,14,length,1,1024,0,0.9375,task limit reached,0
+Qwen2.5-3B-Instruct,0,100,4,length,1,1024,0,0.9731,context exceeded,0
+Qwen2.5-3B-Instruct,0,100,5,length,1,1024,0,0.9438,context exceeded,0
+Qwen2.5-3B-Instruct,0,100,6,length,1,1024,0,0.9438,context exceeded,0
+Qwen2.5-3B-Instruct,0,100,7,length,1,1024,0,0.9438,context exceeded,0
+Qwen2.5-3B-Instruct,0,100,8,length,1,1024,0,0.9438,context exceeded,0
+Qwen2.5-3B-Instruct,0,100,9,length,1,1024,0,0.9438,context exceeded,0
+Qwen2.5-3B-Instruct,0,100,10,length,1,1024,0,0.9438,context exceeded,0
+Qwen2.5-3B-Instruct,0,100,11,length,1,1024,0,0.914,context exceeded,0
+Qwen2.5-3B-Instruct,0,100,12,length,1,1024,0,0.914,context exceeded,0
+Qwen2.5-3B-Instruct,0,100,13,length,1,1024,0,0.914,context exceeded,0
+Qwen2.5-3B-Instruct,0,100,14,length,0,216,0,0.5887,context exceeded,0
+Qwen2.5-3B-Instruct,40,100,1,length,1,1024,2,0.2204,task limit reached,0
+Qwen2.5-3B-Instruct,40,100,7,length,1,1024,0,0.9185,task limit reached,0
+Qwen2.5-3B-Instruct,40,100,8,length,1,1024,0,0.9068,task limit reached,0
+Qwen2.5-3B-Instruct,40,100,9,length,1,1024,0,0.9068,task limit reached,0
+Qwen2.5-3B-Instruct,40,100,10,length,1,1024,0,0.9068,task limit reached,0
+Qwen2.5-3B-Instruct,40,100,11,length,1,1024,0,0.9068,task limit reached,0
+Qwen2.5-3B-Instruct,40,100,12,length,1,1024,0,0.9068,task limit reached,0
+Qwen2.5-3B-Instruct,40,100,13,length,1,1024,0,0.9068,task limit reached,0
+Qwen2.5-3B-Instruct,40,100,14,length,1,1024,0,0.9068,task limit reached,0
+Qwen2.5-3B-Instruct,40,100,15,length,1,1024,0,0.9068,task limit reached,0
+Qwen2.5-3B-Instruct,13,000,1,length,1,1024,1,0.6747,completed,0
+Qwen2.5-3B-Instruct,13,000,2,length,1,1024,1,0.0,completed,0
+Qwen2.5-3B-Instruct,20,000,4,length,1,1024,0,0.9701,context exceeded,0
+Qwen2.5-3B-Instruct,20,000,5,length,1,1024,0,0.9701,context exceeded,0
+Qwen2.5-3B-Instruct,20,000,6,length,1,1024,0,0.9701,context exceeded,0
+Qwen2.5-3B-Instruct,20,000,7,length,1,1024,0,0.9701,context exceeded,0
+Qwen2.5-3B-Instruct,20,000,8,length,1,1024,0,0.9701,context exceeded,0
+Qwen2.5-3B-Instruct,20,000,9,length,1,1024,0,0.9701,context exceeded,0
+Qwen2.5-3B-Instruct,20,000,10,length,1,1024,0,0.9701,context exceeded,0
+Qwen2.5-3B-Instruct,20,000,11,length,1,1024,0,0.9701,context exceeded,0
+Qwen2.5-3B-Instruct,20,000,12,length,1,1024,0,0.9701,context exceeded,0
+Qwen2.5-3B-Instruct,20,000,13,length,1,1024,0,0.9701,context exceeded,0
+Qwen2.5-3B-Instruct,20,000,14,length,0,730,0,0.9581,context exceeded,0
+Qwen2.5-3B-Instruct,40,001,4,length,1,1024,0,0.9452,context exceeded,0
+Qwen2.5-3B-Instruct,40,001,5,length,1,1024,0,0.9637,context exceeded,0
+Qwen2.5-3B-Instruct,40,001,6,length,1,1024,0,0.9422,context exceeded,0
+Qwen2.5-3B-Instruct,40,001,7,length,1,1024,0,0.9422,context exceeded,0
+Qwen2.5-3B-Instruct,40,001,8,length,1,1024,0,0.9422,context exceeded,0
+Qwen2.5-3B-Instruct,40,001,9,length,1,1024,0,0.9422,context exceeded,0
+Qwen2.5-3B-Instruct,40,001,10,length,1,1024,0,0.9422,context exceeded,0
+Qwen2.5-3B-Instruct,40,001,11,length,1,1024,0,0.9422,context exceeded,0
+Qwen2.5-3B-Instruct,40,001,12,length,1,1024,0,0.9422,context exceeded,0
+Qwen2.5-3B-Instruct,40,001,13,length,1,1024,0,0.9422,context exceeded,0
+Qwen2.5-3B-Instruct,40,001,14,length,0,653,0,0.9094,context exceeded,0
+Qwen2.5-3B-Instruct,40,011,7,length,1,1024,0,0.8827,task limit reached,0
+Qwen2.5-3B-Instruct,40,011,8,length,1,1024,0,0.8931,task limit reached,0
+Qwen2.5-3B-Instruct,40,011,9,length,1,1024,0,0.8931,task limit reached,0
+Qwen2.5-3B-Instruct,40,011,10,length,1,1024,0,0.8931,task limit reached,0
+Qwen2.5-3B-Instruct,40,011,11,length,1,1024,0,0.8931,task limit reached,0
+Qwen2.5-3B-Instruct,40,011,12,length,1,1024,0,0.8931,task limit reached,0
+Qwen2.5-3B-Instruct,40,011,13,length,1,1024,0,0.8931,task limit reached,0
+Qwen2.5-3B-Instruct,40,011,14,length,1,1024,0,0.8931,task limit reached,0
+Qwen2.5-3B-Instruct,40,011,15,length,1,1024,0,0.8931,task limit reached,0
+Qwen2.5-3B-Instruct,19,R1110,1,length,1,1024,1,0.8709,completed,1
+Qwen2.5-3B-Instruct,19,R1110,5,length,1,1024,0,0.83,completed,1
+Qwen2.5-3B-Instruct,19,R1110,8,length,1,1024,0,0.8143,completed,1
+Qwen2.5-3B-Instruct,19,R1110,9,length,1,1024,0,0.8143,completed,1
+Qwen2.5-3B-Instruct,19,R1110,10,length,1,1024,0,0.8328,completed,1
+Qwen2.5-3B-Instruct,3,R1111,5,length,1,1024,0,0.9127,context exceeded,0
+Qwen2.5-3B-Instruct,3,R1111,6,length,1,1024,0,0.9127,context exceeded,0
+Qwen2.5-3B-Instruct,3,R1111,7,length,1,1024,0,0.9127,context exceeded,0
+Qwen2.5-3B-Instruct,3,R1111,8,length,1,1024,0,0.9127,context exceeded,0
+Qwen2.5-3B-Instruct,3,R1111,9,length,1,1024,0,0.9127,context exceeded,0
+Qwen2.5-3B-Instruct,3,R1111,10,length,1,1024,0,0.9127,context exceeded,0
+Qwen2.5-3B-Instruct,3,R1111,11,length,1,1024,0,0.9127,context exceeded,0
+Qwen2.5-3B-Instruct,3,R1111,12,length,0,781,0,0.8849,context exceeded,0

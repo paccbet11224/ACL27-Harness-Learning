@@ -1,0 +1,71 @@
+{
+  "id": "5ae7edee554299540e5a56ad",
+  "features": {
+    "bm25_max": 8.936864971489456,
+    "bm25_mean": 5.506249500984262,
+    "bm25_boundary_margin": 0.048291722321650354,
+    "bm25_kept_share": 0.517406536969039,
+    "question_tokens": 24,
+    "context_tokens": 1221,
+    "filtered_context_tokens": 412,
+    "logit_entropy": 4.334741606726311e-05,
+    "logit_max_probability": 0.9999969005584717,
+    "ae": 0.7248366475105286,
+    "mass_context": 0.11645498313009739,
+    "mass_kept": 0.04887721873819828
+  },
+  "kept": [
+    2,
+    6,
+    7,
+    9
+  ],
+  "bm25_scores": [
+    3.8934641438159585,
+    3.9605035884112265,
+    5.747142180188387,
+    4.4625911097181525,
+    4.07974880416293,
+    4.4776420459499455,
+    6.817707243037427,
+    8.936864971489456,
+    5.698850457866737,
+    6.98798046520239
+  ],
+  "probe_seconds": 0.44072093488648534,
+  "preparation_seconds": 0.006576830055564642,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Canary Islands",
+      "token_ids": [
+        6713,
+        658,
+        22235,
+        151645
+      ],
+      "input_tokens": 1337,
+      "output_tokens": 4,
+      "seconds": 0.5369162680581212,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Ohio River",
+      "token_ids": [
+        65117,
+        10948,
+        151645
+      ],
+      "input_tokens": 498,
+      "output_tokens": 3,
+      "seconds": 0.2227606549859047,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.2083066599443555
+}

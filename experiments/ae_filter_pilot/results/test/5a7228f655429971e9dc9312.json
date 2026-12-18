@@ -1,0 +1,70 @@
+{
+  "id": "5a7228f655429971e9dc9312",
+  "features": {
+    "bm25_max": 13.086077945090981,
+    "bm25_mean": 6.74302164628156,
+    "bm25_boundary_margin": 0.7618009709489284,
+    "bm25_kept_share": 0.564030824449006,
+    "question_tokens": 32,
+    "context_tokens": 1520,
+    "filtered_context_tokens": 487,
+    "logit_entropy": 9.888942997804406e-09,
+    "logit_max_probability": 1.0,
+    "ae": 0.5277058929204941,
+    "mass_context": 0.16938666254281998,
+    "mass_kept": 0.05829056212678552
+  },
+  "kept": [
+    0,
+    6,
+    7,
+    8
+  ],
+  "bm25_scores": [
+    8.531489032885847,
+    7.330166382970874,
+    4.0168949420111275,
+    5.619517637772406,
+    4.859816469844392,
+    4.83661808818843,
+    8.091967353919802,
+    13.086077945090981,
+    8.323186252400193,
+    2.7344823577315696
+  ],
+  "probe_seconds": 0.48884215764701366,
+  "preparation_seconds": 0.00821039080619812,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "The Company",
+      "token_ids": [
+        785,
+        8188,
+        151645
+      ],
+      "input_tokens": 580,
+      "output_tokens": 3,
+      "seconds": 0.2436767122708261,
+      "truncated": false
+    },
+    "h0": {
+      "text": "The Company",
+      "token_ids": [
+        785,
+        8188,
+        151645
+      ],
+      "input_tokens": 1644,
+      "output_tokens": 3,
+      "seconds": 0.5550635070540011,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.2971053109504282
+}

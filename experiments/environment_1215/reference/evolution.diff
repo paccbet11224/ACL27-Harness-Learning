@@ -1,0 +1,20 @@
+--- official
++++ Profile
+@@ -59,7 +59,7 @@
+   self.history=[];self.trace=[];self.calls=[];self.rewards=[];self.turn=0;self.harness=PLUGIN.Harness();self._h2_suppressed=False
+   bind=getattr(self.harness,'bind_task_context',None)
+   if callable(bind):bind(public_task_context(index))
+-  self.h2_prevalidated_actions=True
++  self.h2_prevalidated_actions=getattr(self.harness,'h2_active',True)
+   self.tools=copy.deepcopy(TASK.tools);before=copy.deepcopy(self.tools);self.tools=self.harness.h3(self.tools)
+   def skeleton(tools):
+    t=copy.deepcopy(tools)
+@@ -100,7 +100,7 @@
+   if self.cold:payload_history[0]['content']+=getattr(self.harness,'h5_message_prefix','\n\nProcedural guidance:\n')+self.cold[0]
+   if feedback and not getattr(self.harness,'h4_persistent',False):payload_history.append(item)
+   fixed=MANIFEST['agent'];body={k:v for k,v in fixed.items() if k!='url'}
+-  body.update(messages=payload_history,tools=self.tools,tool_choice='auto',parallel_tool_calls=False)
++  body.update(messages=payload_history,tools=self.tools,tool_choice='auto')
+   call={'turn':self.turn,'request':body};self.calls.append(call)
+   for attempt in range(3):
+    try:

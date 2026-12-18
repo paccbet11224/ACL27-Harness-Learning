@@ -1,0 +1,71 @@
+{
+  "id": "5ae2dfd155429928c423951b",
+  "features": {
+    "bm25_max": 5.811305295021672,
+    "bm25_mean": 4.209333235394437,
+    "bm25_boundary_margin": 0.22667138130089093,
+    "bm25_kept_share": 0.5030353675287035,
+    "question_tokens": 31,
+    "context_tokens": 1061,
+    "filtered_context_tokens": 395,
+    "logit_entropy": 0.3292429447174072,
+    "logit_max_probability": 0.9030166864395142,
+    "ae": 0.5525111556053162,
+    "mass_context": 0.18159979209303856,
+    "mass_kept": 0.05391294043511152
+  },
+  "kept": [
+    0,
+    3,
+    4,
+    7
+  ],
+  "bm25_scores": [
+    4.7099402740038405,
+    2.91904418807225,
+    3.7483976008851965,
+    5.215198247351098,
+    5.811305295021672,
+    3.9122773284080794,
+    4.48326889270295,
+    5.437991094797665,
+    3.527785396913132,
+    2.3281240357884943
+  ],
+  "probe_seconds": 0.34647167893126607,
+  "preparation_seconds": 0.005877637304365635,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Mount View",
+      "token_ids": [
+        16284,
+        2738,
+        151645
+      ],
+      "input_tokens": 487,
+      "output_tokens": 3,
+      "seconds": 0.22045706026256084,
+      "truncated": false
+    },
+    "h0": {
+      "text": "City of Newcastle",
+      "token_ids": [
+        12730,
+        315,
+        43126,
+        151645
+      ],
+      "input_tokens": 1184,
+      "output_tokens": 4,
+      "seconds": 0.4405684629455209,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.0146337100304663
+}

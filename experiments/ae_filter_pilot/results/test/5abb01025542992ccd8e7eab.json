@@ -1,0 +1,81 @@
+{
+  "id": "5abb01025542992ccd8e7eab",
+  "features": {
+    "bm25_max": 8.556090849499551,
+    "bm25_mean": 2.0183880168639377,
+    "bm25_boundary_margin": 0.0450582731143756,
+    "bm25_kept_share": 0.744058465743167,
+    "question_tokens": 11,
+    "context_tokens": 1389,
+    "filtered_context_tokens": 568,
+    "logit_entropy": 0.03289533406496048,
+    "logit_max_probability": 0.9947593808174133,
+    "ae": 0.5339050963521004,
+    "mass_context": 0.22723666951060295,
+    "mass_kept": 0.11844895407557487
+  },
+  "kept": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "bm25_scores": [
+    0.8839696896084813,
+    0.1808684115346617,
+    0.27093241983779554,
+    0.993914993742325,
+    1.8216315064111854,
+    1.9037553781948837,
+    8.556090849499551,
+    1.866689779525561,
+    2.6914509038017553,
+    1.0145762364831763
+  ],
+  "probe_seconds": 0.45573730301111937,
+  "preparation_seconds": 0.007013979833573103,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Neil J. Welch and Thomas P. Puccio",
+      "token_ids": [
+        61940,
+        619,
+        13,
+        84163,
+        323,
+        11108,
+        393,
+        13,
+        393,
+        14570,
+        815,
+        151645
+      ],
+      "input_tokens": 1492,
+      "output_tokens": 12,
+      "seconds": 0.8206546558067203,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Federal Bureau of Investigation",
+      "token_ids": [
+        56753,
+        21802,
+        315,
+        46897,
+        151645
+      ],
+      "input_tokens": 640,
+      "output_tokens": 5,
+      "seconds": 0.3110653660260141,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.5958600407466292
+}

@@ -1,0 +1,72 @@
+{
+  "id": "5a7c6b6655429935c91b519a",
+  "features": {
+    "bm25_max": 4.921217458915229,
+    "bm25_mean": 3.3727062668514036,
+    "bm25_boundary_margin": 0.32027383868606485,
+    "bm25_kept_share": 0.5144597236005815,
+    "question_tokens": 16,
+    "context_tokens": 1269,
+    "filtered_context_tokens": 400,
+    "logit_entropy": 0.2841144800186157,
+    "logit_max_probability": 0.9220290184020996,
+    "ae": 0.5433202460408211,
+    "mass_context": 0.18437496200203896,
+    "mass_kept": 0.11428876128047705
+  },
+  "kept": [
+    1,
+    3,
+    6,
+    8
+  ],
+  "bm25_scores": [
+    2.469237547651884,
+    4.272827916472241,
+    3.145535102095621,
+    3.905346020935065,
+    3.585072182249,
+    1.507500316830715,
+    4.251823941980686,
+    2.7573111014373684,
+    4.921217458915229,
+    2.9111910799462315
+  ],
+  "probe_seconds": 0.4435166362673044,
+  "preparation_seconds": 0.00693672988563776,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "town meeting",
+      "token_ids": [
+        27831,
+        6438,
+        151645
+      ],
+      "input_tokens": 477,
+      "output_tokens": 3,
+      "seconds": 0.2205324424430728,
+      "truncated": false
+    },
+    "h0": {
+      "text": "town meeting legislative body",
+      "token_ids": [
+        27831,
+        6438,
+        26645,
+        2487,
+        151645
+      ],
+      "input_tokens": 1377,
+      "output_tokens": 5,
+      "seconds": 0.5742490570992231,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.2466468061320484
+}

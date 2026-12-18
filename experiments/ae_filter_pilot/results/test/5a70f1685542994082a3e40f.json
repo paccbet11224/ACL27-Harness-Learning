@@ -1,0 +1,80 @@
+{
+  "id": "5a70f1685542994082a3e40f",
+  "features": {
+    "bm25_max": 8.094134576389704,
+    "bm25_mean": 3.752479714932774,
+    "bm25_boundary_margin": 0.7415459053322189,
+    "bm25_kept_share": 0.668885317639449,
+    "question_tokens": 26,
+    "context_tokens": 1133,
+    "filtered_context_tokens": 428,
+    "logit_entropy": 0.00010437064338475466,
+    "logit_max_probability": 0.9999923706054688,
+    "ae": 0.5530642345547676,
+    "mass_context": 0.20596925728023052,
+    "mass_kept": 0.10336791351437569
+  },
+  "kept": [
+    1,
+    2,
+    5,
+    8
+  ],
+  "bm25_scores": [
+    3.746560016964272,
+    6.061593721716163,
+    8.094134576389704,
+    1.1298903482135216,
+    0.5909971654002523,
+    6.455951640181622,
+    0.9321700736808396,
+    3.248648677089127,
+    4.488105922296491,
+    2.776745007395745
+  ],
+  "probe_seconds": 0.35618275171145797,
+  "preparation_seconds": 0.006372922100126743,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Violin Sonata No. 4",
+      "token_ids": [
+        49717,
+        258,
+        94351,
+        2308,
+        13,
+        220,
+        19,
+        151645
+      ],
+      "input_tokens": 515,
+      "output_tokens": 8,
+      "seconds": 0.394351783208549,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Violin Sonata No. 4",
+      "token_ids": [
+        49717,
+        258,
+        94351,
+        2308,
+        13,
+        220,
+        19,
+        151645
+      ],
+      "input_tokens": 1251,
+      "output_tokens": 8,
+      "seconds": 0.5833360110409558,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.3415964962914586
+}

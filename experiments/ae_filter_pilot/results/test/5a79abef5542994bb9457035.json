@@ -1,0 +1,70 @@
+{
+  "id": "5a79abef5542994bb9457035",
+  "features": {
+    "bm25_max": 8.011408764923019,
+    "bm25_mean": 3.613921731062258,
+    "bm25_boundary_margin": 0.9791804351091691,
+    "bm25_kept_share": 0.5946659352347488,
+    "question_tokens": 20,
+    "context_tokens": 1443,
+    "filtered_context_tokens": 487,
+    "logit_entropy": 3.0065902478781936e-07,
+    "logit_max_probability": 1.0,
+    "ae": 0.5222675427794456,
+    "mass_context": 0.1782037429511547,
+    "mass_kept": 0.04328534938395023
+  },
+  "kept": [
+    2,
+    4,
+    7,
+    8
+  ],
+  "bm25_scores": [
+    2.88577940017285,
+    2.9248533504514467,
+    5.253037743077291,
+    2.8610437492625307,
+    8.011408764923019,
+    2.7857327789516924,
+    2.676634016596747,
+    3.9040337855606158,
+    4.322281167112274,
+    0.514412554514106
+  ],
+  "probe_seconds": 0.48608651803806424,
+  "preparation_seconds": 0.007443338166922331,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "East Anglia",
+      "token_ids": [
+        36340,
+        7416,
+        23350,
+        151645
+      ],
+      "input_tokens": 1555,
+      "output_tokens": 4,
+      "seconds": 0.5833774548955262,
+      "truncated": false
+    },
+    "hF": {
+      "text": "England",
+      "token_ids": [
+        66208,
+        151645
+      ],
+      "input_tokens": 568,
+      "output_tokens": 2,
+      "seconds": 0.21288569178432226,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.2911646110005677
+}

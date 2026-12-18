@@ -1,0 +1,71 @@
+{
+  "id": "5abbb5125542992ccd8e7f78",
+  "features": {
+    "bm25_max": 9.982461634706207,
+    "bm25_mean": 7.229093051050079,
+    "bm25_boundary_margin": 0.10930979189258583,
+    "bm25_kept_share": 0.4631970686504729,
+    "question_tokens": 40,
+    "context_tokens": 1410,
+    "filtered_context_tokens": 509,
+    "logit_entropy": 0.06251900643110275,
+    "logit_max_probability": 0.9910554885864258,
+    "ae": 0.5057839527726173,
+    "mass_context": 0.23378121852874756,
+    "mass_kept": 0.07283653039485216
+  },
+  "kept": [
+    3,
+    5,
+    7,
+    8
+  ],
+  "bm25_scores": [
+    6.919879897213029,
+    5.460066720608534,
+    6.704985680991786,
+    9.982461634706207,
+    6.3170631638823265,
+    8.906359115898082,
+    6.796965510934007,
+    7.029189689105615,
+    7.566936662769092,
+    6.607022434392106
+  ],
+  "probe_seconds": 0.4748967648483813,
+  "preparation_seconds": 0.00715441070497036,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "bb0cecb6380fb3c2c0c01787a3518168002478abd25d46a2c38eb8146576bba5",
+  "branches": {
+    "h0": {
+      "text": "The Libertine",
+      "token_ids": [
+        785,
+        51081,
+        482,
+        151645
+      ],
+      "input_tokens": 1542,
+      "output_tokens": 4,
+      "seconds": 0.5752112530171871,
+      "truncated": false
+    },
+    "hF": {
+      "text": "One Shot",
+      "token_ids": [
+        3966,
+        32347,
+        151645
+      ],
+      "input_tokens": 610,
+      "output_tokens": 3,
+      "seconds": 0.2421559221111238,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.3009841819293797
+}

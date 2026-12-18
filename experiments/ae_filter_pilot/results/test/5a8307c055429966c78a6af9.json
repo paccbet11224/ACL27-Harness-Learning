@@ -1,0 +1,74 @@
+{
+  "id": "5a8307c055429966c78a6af9",
+  "features": {
+    "bm25_max": 17.68855195849098,
+    "bm25_mean": 8.080388307796818,
+    "bm25_boundary_margin": 0.88435442780251,
+    "bm25_kept_share": 0.5650047199556179,
+    "question_tokens": 25,
+    "context_tokens": 1308,
+    "filtered_context_tokens": 467,
+    "logit_entropy": 1.0134997729949191e-08,
+    "logit_max_probability": 1.0,
+    "ae": 0.7605178505182266,
+    "mass_context": 0.11486811935901642,
+    "mass_kept": 0.060152062214910984
+  },
+  "kept": [
+    3,
+    4,
+    5,
+    8
+  ],
+  "bm25_scores": [
+    6.352945273910525,
+    5.270623597341309,
+    3.519502342662831,
+    9.09409525386615,
+    17.68855195849098,
+    9.473678266364919,
+    8.20974082606364,
+    6.970585364889503,
+    9.398249851071851,
+    4.825910343306454
+  ],
+  "probe_seconds": 0.4692955710925162,
+  "preparation_seconds": 0.007284127175807953,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "UFC Fight Pass",
+      "token_ids": [
+        52,
+        6754,
+        18629,
+        9970,
+        151645
+      ],
+      "input_tokens": 552,
+      "output_tokens": 5,
+      "seconds": 0.31025829538702965,
+      "truncated": false
+    },
+    "h0": {
+      "text": "UFC Fight Pass",
+      "token_ids": [
+        52,
+        6754,
+        18629,
+        9970,
+        151645
+      ],
+      "input_tokens": 1424,
+      "output_tokens": 5,
+      "seconds": 0.5998337990604341,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.3880216851830482
+}

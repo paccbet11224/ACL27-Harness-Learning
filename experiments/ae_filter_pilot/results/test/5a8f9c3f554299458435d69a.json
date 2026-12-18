@@ -1,0 +1,68 @@
+{
+  "id": "5a8f9c3f554299458435d69a",
+  "features": {
+    "bm25_max": 10.008036060672662,
+    "bm25_mean": 4.405776617362638,
+    "bm25_boundary_margin": 0.04441186321193813,
+    "bm25_kept_share": 0.5764540735502057,
+    "question_tokens": 37,
+    "context_tokens": 799,
+    "filtered_context_tokens": 390,
+    "logit_entropy": 4.4960820844153204e-08,
+    "logit_max_probability": 1.0,
+    "ae": 0.47976017743349075,
+    "mass_context": 0.134129136800766,
+    "mass_kept": 0.10084222164005041
+  },
+  "kept": [
+    2,
+    6,
+    7,
+    9
+  ],
+  "bm25_scores": [
+    2.5963302678273177,
+    3.1516343047684057,
+    10.008036060672662,
+    3.650440504847017,
+    2.9129925583300427,
+    2.6197868524354035,
+    4.765364643222521,
+    6.850163312093455,
+    3.7293029031088056,
+    3.7737147663207438
+  ],
+  "probe_seconds": 0.30706857284531,
+  "preparation_seconds": 0.005387831944972277,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "CBS",
+      "token_ids": [
+        58903,
+        151645
+      ],
+      "input_tokens": 928,
+      "output_tokens": 2,
+      "seconds": 0.33914772886782885,
+      "truncated": false
+    },
+    "hF": {
+      "text": "CBS",
+      "token_ids": [
+        58903,
+        151645
+      ],
+      "input_tokens": 489,
+      "output_tokens": 2,
+      "seconds": 0.19145855912938714,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 0.8442491251043975
+}

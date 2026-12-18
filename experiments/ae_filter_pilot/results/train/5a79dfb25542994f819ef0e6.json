@@ -1,0 +1,74 @@
+{
+  "id": "5a79dfb25542994f819ef0e6",
+  "features": {
+    "bm25_max": 12.906453269389349,
+    "bm25_mean": 6.426558268739403,
+    "bm25_boundary_margin": 0.15219803940593746,
+    "bm25_kept_share": 0.5501220182422268,
+    "question_tokens": 29,
+    "context_tokens": 1234,
+    "filtered_context_tokens": 429,
+    "logit_entropy": 2.5017552265915732e-11,
+    "logit_max_probability": 1.0,
+    "ae": 0.5273156017065048,
+    "mass_context": 0.14015434309840202,
+    "mass_kept": 0.09145338647067547
+  },
+  "kept": [
+    0,
+    6,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    9.32957298694117,
+    4.125910859123713,
+    4.9611048787312395,
+    4.583121836505589,
+    4.9467090797373725,
+    3.9115813968625477,
+    12.906453269389349,
+    6.383242584931661,
+    6.535440624337599,
+    6.5824451708337985
+  ],
+  "probe_seconds": 0.4427035371772945,
+  "preparation_seconds": 0.007036496885120869,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Wings of Lebanon",
+      "token_ids": [
+        54,
+        819,
+        315,
+        39271,
+        151645
+      ],
+      "input_tokens": 1355,
+      "output_tokens": 5,
+      "seconds": 0.5703328819945455,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Wings of Lebanon",
+      "token_ids": [
+        54,
+        819,
+        315,
+        39271,
+        151645
+      ],
+      "input_tokens": 520,
+      "output_tokens": 5,
+      "seconds": 0.3085233559831977,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.330020034685731
+}

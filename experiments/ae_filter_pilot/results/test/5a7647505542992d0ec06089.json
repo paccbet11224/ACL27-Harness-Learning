@@ -1,0 +1,72 @@
+{
+  "id": "5a7647505542992d0ec06089",
+  "features": {
+    "bm25_max": 6.523303381254683,
+    "bm25_mean": 1.7244362070997752,
+    "bm25_boundary_margin": 0.6585612349355061,
+    "bm25_kept_share": 0.7714633814229075,
+    "question_tokens": 14,
+    "context_tokens": 1015,
+    "filtered_context_tokens": 407,
+    "logit_entropy": 8.373609965139917e-13,
+    "logit_max_probability": 1.0,
+    "ae": 0.4891878068447113,
+    "mass_context": 0.09661615267395973,
+    "mass_kept": 0.020234208554029465
+  },
+  "kept": [
+    1,
+    2,
+    7,
+    9
+  ],
+  "bm25_scores": [
+    1.258718799160222,
+    1.9172800340957281,
+    2.1492363628839324,
+    0.2598257480213647,
+    0.3733094461294686,
+    1.1627785453217832,
+    0.5025307049787054,
+    6.523303381254683,
+    0.38380495361334765,
+    2.7135740955385153
+  ],
+  "probe_seconds": 0.3434588359668851,
+  "preparation_seconds": 0.005882242228835821,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Chino Moreno",
+      "token_ids": [
+        1143,
+        3313,
+        78175,
+        151645
+      ],
+      "input_tokens": 483,
+      "output_tokens": 4,
+      "seconds": 0.25523165334016085,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Chino Moreno",
+      "token_ids": [
+        1143,
+        3313,
+        78175,
+        151645
+      ],
+      "input_tokens": 1121,
+      "output_tokens": 4,
+      "seconds": 0.4424571651034057,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.0484212832525373
+}

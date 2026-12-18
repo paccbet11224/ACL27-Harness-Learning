@@ -1,0 +1,76 @@
+{
+  "id": "5a8bd43c5542997f31a41dd6",
+  "features": {
+    "bm25_max": 23.303871697128933,
+    "bm25_mean": 6.118705978116349,
+    "bm25_boundary_margin": 0.370833620193733,
+    "bm25_kept_share": 0.7399433790490549,
+    "question_tokens": 45,
+    "context_tokens": 939,
+    "filtered_context_tokens": 412,
+    "logit_entropy": 1.7296024452662095e-06,
+    "logit_max_probability": 0.9999998807907104,
+    "ae": 0.49749191105365753,
+    "mass_context": 0.16718736104667187,
+    "mass_kept": 0.061328873969614506
+  },
+  "kept": [
+    2,
+    4,
+    5,
+    7
+  ],
+  "bm25_scores": [
+    2.595976670242528,
+    3.3017549657582084,
+    11.677366030398634,
+    2.640830563471955,
+    23.303871697128933,
+    6.621133455071129,
+    3.1942674050046254,
+    3.6725885859519414,
+    2.5202158171485682,
+    1.6590545909869634
+  ],
+  "probe_seconds": 0.34141331212595105,
+  "preparation_seconds": 0.005813299212604761,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Otto Dix's painting",
+      "token_ids": [
+        84795,
+        983,
+        75143,
+        594,
+        18824,
+        151645
+      ],
+      "input_tokens": 1076,
+      "output_tokens": 6,
+      "seconds": 0.5041554979979992,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Otto Dix's painting",
+      "token_ids": [
+        84795,
+        983,
+        75143,
+        594,
+        18824,
+        151645
+      ],
+      "input_tokens": 518,
+      "output_tokens": 6,
+      "seconds": 0.3318220442160964,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.1844499199651182
+}

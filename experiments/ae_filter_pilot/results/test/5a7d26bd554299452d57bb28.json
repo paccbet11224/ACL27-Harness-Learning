@@ -1,0 +1,74 @@
+{
+  "id": "5a7d26bd554299452d57bb28",
+  "features": {
+    "bm25_max": 9.105196688436738,
+    "bm25_mean": 2.3457436767220923,
+    "bm25_boundary_margin": 0.11917336546999602,
+    "bm25_kept_share": 0.7491901493063191,
+    "question_tokens": 13,
+    "context_tokens": 988,
+    "filtered_context_tokens": 387,
+    "logit_entropy": 0.003018757328391075,
+    "logit_max_probability": 0.9996646642684937,
+    "ae": 0.7394222021102905,
+    "mass_context": 0.11166547611355782,
+    "mass_kept": 0.049067913088947535
+  },
+  "kept": [
+    0,
+    4,
+    6,
+    7
+  ],
+  "bm25_scores": [
+    2.6285214225298748,
+    1.750512575649327,
+    1.2297622055381254,
+    0.4435035559533023,
+    3.970676501891848,
+    1.3467016738211792,
+    9.105196688436738,
+    1.869685941119323,
+    0.5543755742525377,
+    0.5585006280286675
+  ],
+  "probe_seconds": 0.3428216641768813,
+  "preparation_seconds": 0.005818269215524197,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Johnny Lujack",
+      "token_ids": [
+        87860,
+        444,
+        9635,
+        473,
+        151645
+      ],
+      "input_tokens": 1093,
+      "output_tokens": 5,
+      "seconds": 0.4737353748641908,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Johnny Lujack",
+      "token_ids": [
+        87860,
+        444,
+        9635,
+        473,
+        151645
+      ],
+      "input_tokens": 461,
+      "output_tokens": 5,
+      "seconds": 0.2823391850106418,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.1060094949789345
+}

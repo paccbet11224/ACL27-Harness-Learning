@@ -1,0 +1,74 @@
+{
+  "id": "5add56ad5542992200553abf",
+  "features": {
+    "bm25_max": 16.483906056009033,
+    "bm25_mean": 4.078069697176595,
+    "bm25_boundary_margin": 0.06088525361069674,
+    "bm25_kept_share": 0.8323341552958995,
+    "question_tokens": 24,
+    "context_tokens": 2076,
+    "filtered_context_tokens": 557,
+    "logit_entropy": 0.007511028554290533,
+    "logit_max_probability": 0.9990707635879517,
+    "ae": 0.4900924414396286,
+    "mass_context": 0.21317545883357525,
+    "mass_kept": 0.11686136666685343
+  },
+  "kept": [
+    0,
+    1,
+    3,
+    8
+  ],
+  "bm25_scores": [
+    1.3366502880025442,
+    4.799486286160716,
+    1.189991413205114,
+    11.323124336200562,
+    1.044839443708764,
+    0.9548029225538647,
+    1.2330128389795885,
+    1.2757650343918474,
+    16.483906056009033,
+    1.1391183525539157
+  ],
+  "probe_seconds": 0.6646305192261934,
+  "preparation_seconds": 0.009718292858451605,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Beau Rivage",
+      "token_ids": [
+        3430,
+        2863,
+        50668,
+        424,
+        151645
+      ],
+      "input_tokens": 2192,
+      "output_tokens": 5,
+      "seconds": 0.8049912918359041,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Beau Rivage",
+      "token_ids": [
+        3430,
+        2863,
+        50668,
+        424,
+        151645
+      ],
+      "input_tokens": 642,
+      "output_tokens": 5,
+      "seconds": 0.37791136419400573,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.8588154297322035
+}

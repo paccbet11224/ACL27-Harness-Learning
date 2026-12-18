@@ -1,0 +1,10 @@
+{
+  "cmu_reversal_columns":25, "db_models_beating_full":9,
+  "rank3_pct":65.139, "projection":40.441,"permuted":17.224,"prediction":14.361,
+  "mf_gain":7.62, "mf_pop":8.24,
+  "scratch_7":6.667,"scratch_28":76.167,"cap_15":78.167,"cap_36":76.000,"pop_7":75.833,
+  "gap_pp":5.816,"balanced_pp":3.819,"weighted_pp":-0.860,
+  "reversal_dev":19,"reversal_retained":12,"reversal_all_rounds":3,"holm":0,
+  "profile_pct":60.330,"global_pct":59.288,"screen_pct":63.422,
+  "transfer_pct":60.998,"selection_gain_pp":0.007,"winner_pct":70.165
+}

@@ -1,0 +1,84 @@
+{
+  "id": "5ac2410d5542996366519952",
+  "features": {
+    "bm25_max": 9.704247625838427,
+    "bm25_mean": 4.478211500290413,
+    "bm25_boundary_margin": 0.008628042621850796,
+    "bm25_kept_share": 0.49661880070387443,
+    "question_tokens": 15,
+    "context_tokens": 1415,
+    "filtered_context_tokens": 503,
+    "logit_entropy": 0.0007859058096073568,
+    "logit_max_probability": 0.9999251365661621,
+    "ae": 0.5155845507979393,
+    "mass_context": 0.17137285694479942,
+    "mass_kept": 0.061675313860177994
+  },
+  "kept": [
+    0,
+    1,
+    3,
+    4
+  ],
+  "bm25_scores": [
+    9.704247625838427,
+    4.129516352905617,
+    3.226665613894225,
+    4.383012557375104,
+    4.022863709606082,
+    4.014235666984232,
+    3.957349740057028,
+    3.795838629197792,
+    3.6451662115327634,
+    3.903218895512867
+  ],
+  "probe_seconds": 0.4631439382210374,
+  "preparation_seconds": 0.007903933059424162,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "The Church Of The Lord Jesus With Signs Following",
+      "token_ids": [
+        785,
+        9257,
+        4940,
+        576,
+        10214,
+        10588,
+        3085,
+        58024,
+        22713,
+        151645
+      ],
+      "input_tokens": 1522,
+      "output_tokens": 10,
+      "seconds": 0.7636289047077298,
+      "truncated": false
+    },
+    "hF": {
+      "text": "The Church Of The Lord Jesus With Signs Following",
+      "token_ids": [
+        785,
+        9257,
+        4940,
+        576,
+        10214,
+        10588,
+        3085,
+        58024,
+        22713,
+        151645
+      ],
+      "input_tokens": 579,
+      "output_tokens": 10,
+      "seconds": 0.4780430579558015,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.7141797710210085
+}

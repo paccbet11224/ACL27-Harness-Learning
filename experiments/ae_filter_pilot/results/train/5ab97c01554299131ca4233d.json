@@ -1,0 +1,70 @@
+{
+  "id": "5ab97c01554299131ca4233d",
+  "features": {
+    "bm25_max": 6.928247148484759,
+    "bm25_mean": 3.2427978877167476,
+    "bm25_boundary_margin": 0.27470164939673714,
+    "bm25_kept_share": 0.5834099031103779,
+    "question_tokens": 18,
+    "context_tokens": 1425,
+    "filtered_context_tokens": 655,
+    "logit_entropy": 3.1721929527606108e-09,
+    "logit_max_probability": 1.0,
+    "ae": 0.4887448698282242,
+    "mass_context": 0.1623158734291792,
+    "mass_kept": 0.056344217620790005
+  },
+  "kept": [
+    1,
+    5,
+    7,
+    9
+  ],
+  "bm25_scores": [
+    2.9130867383659127,
+    3.18778838776265,
+    2.212836910616654,
+    2.8421072797601137,
+    1.3192587058120808,
+    6.928247148484759,
+    2.8663255102112086,
+    4.300151592226027,
+    1.3555597176078498,
+    4.502616886320223
+  ],
+  "probe_seconds": 0.4661149298772216,
+  "preparation_seconds": 0.00777455186471343,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Michael Che",
+      "token_ids": [
+        25516,
+        8436,
+        151645
+      ],
+      "input_tokens": 1535,
+      "output_tokens": 3,
+      "seconds": 0.536770414095372,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Michael Che",
+      "token_ids": [
+        25516,
+        8436,
+        151645
+      ],
+      "input_tokens": 735,
+      "output_tokens": 3,
+      "seconds": 0.3176485002040863,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.3297636327333748
+}

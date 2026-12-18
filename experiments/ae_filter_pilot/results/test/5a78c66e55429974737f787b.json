@@ -1,0 +1,76 @@
+{
+  "id": "5a78c66e55429974737f787b",
+  "features": {
+    "bm25_max": 9.387049920833153,
+    "bm25_mean": 2.0922285219187042,
+    "bm25_boundary_margin": 0.075291122959249,
+    "bm25_kept_share": 0.7662832322415599,
+    "question_tokens": 12,
+    "context_tokens": 1589,
+    "filtered_context_tokens": 490,
+    "logit_entropy": 1.0238294834152839e-07,
+    "logit_max_probability": 1.0,
+    "ae": 0.5376095548272133,
+    "mass_context": 0.18659618310630322,
+    "mass_kept": 0.08830398693680763
+  },
+  "kept": [
+    2,
+    3,
+    5,
+    6
+  ],
+  "bm25_scores": [
+    0.4934977161294314,
+    1.5825593670211004,
+    3.227034565787058,
+    1.7604613670378997,
+    0.3461577310006107,
+    9.387049920833153,
+    1.6578504899803495,
+    1.4536691285532983,
+    0.5231760280812556,
+    0.49082890476288843
+  ],
+  "probe_seconds": 0.5287788971327245,
+  "preparation_seconds": 0.007986143697053194,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Wu-Tang Clan",
+      "token_ids": [
+        54,
+        84,
+        9285,
+        524,
+        54595,
+        151645
+      ],
+      "input_tokens": 563,
+      "output_tokens": 6,
+      "seconds": 0.3372489237226546,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Wu-Tang Clan",
+      "token_ids": [
+        54,
+        84,
+        9285,
+        524,
+        54595,
+        151645
+      ],
+      "input_tokens": 1693,
+      "output_tokens": 6,
+      "seconds": 0.6881432668305933,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.5636321590282023
+}

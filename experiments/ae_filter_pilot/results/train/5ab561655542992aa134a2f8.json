@@ -1,0 +1,72 @@
+{
+  "id": "5ab561655542992aa134a2f8",
+  "features": {
+    "bm25_max": 9.894746597112654,
+    "bm25_mean": 4.1036945598134995,
+    "bm25_boundary_margin": 0.5706303003097353,
+    "bm25_kept_share": 0.5864578378422004,
+    "question_tokens": 21,
+    "context_tokens": 1280,
+    "filtered_context_tokens": 453,
+    "logit_entropy": 5.551727827457498e-11,
+    "logit_max_probability": 1.0,
+    "ae": 0.50670425593853,
+    "mass_context": 0.1743218470364809,
+    "mass_kept": 0.047429364174604416
+  },
+  "kept": [
+    2,
+    7,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    2.4289137522404527,
+    2.720695692863768,
+    4.241935370083795,
+    2.8661039595775324,
+    3.6605102333253945,
+    1.9768745410067152,
+    3.3174090319908816,
+    5.698615886298673,
+    4.23114053363513,
+    9.894746597112654
+  ],
+  "probe_seconds": 0.44209479400888085,
+  "preparation_seconds": 0.0070164999924600124,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Rob Ashford",
+      "token_ids": [
+        14465,
+        14595,
+        8187,
+        151645
+      ],
+      "input_tokens": 536,
+      "output_tokens": 4,
+      "seconds": 0.2752775549888611,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Edie Adams",
+      "token_ids": [
+        2715,
+        645,
+        26234,
+        151645
+      ],
+      "input_tokens": 1393,
+      "output_tokens": 4,
+      "seconds": 0.5391952553763986,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.264889085199684
+}

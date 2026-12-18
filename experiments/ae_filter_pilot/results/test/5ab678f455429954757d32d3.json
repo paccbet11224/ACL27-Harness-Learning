@@ -1,0 +1,74 @@
+{
+  "id": "5ab678f455429954757d32d3",
+  "features": {
+    "bm25_max": 4.1540392180435095,
+    "bm25_mean": 1.6210876521612594,
+    "bm25_boundary_margin": 1.000945732391697,
+    "bm25_kept_share": 0.7207764498527192,
+    "question_tokens": 15,
+    "context_tokens": 986,
+    "filtered_context_tokens": 373,
+    "logit_entropy": 0.0012343941489234567,
+    "logit_max_probability": 0.9998766183853149,
+    "ae": 0.512462355196476,
+    "mass_context": 0.17523381114006042,
+    "mass_kept": 0.080946059897542
+  },
+  "kept": [
+    3,
+    5,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    0.7738952621603499,
+    0.8298658153467386,
+    0.7198030203146909,
+    4.1540392180435095,
+    0.6561488262025076,
+    2.536243607997538,
+    0.7511221657976708,
+    0.7956234035419137,
+    1.8308115477384357,
+    3.1633236544692376
+  ],
+  "probe_seconds": 0.3431524410843849,
+  "preparation_seconds": 0.005743477027863264,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Loch Shiel",
+      "token_ids": [
+        4262,
+        331,
+        1417,
+        13029,
+        151645
+      ],
+      "input_tokens": 1093,
+      "output_tokens": 5,
+      "seconds": 0.46880615083500743,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Loch Shiel",
+      "token_ids": [
+        4262,
+        331,
+        1417,
+        13029,
+        151645
+      ],
+      "input_tokens": 450,
+      "output_tokens": 5,
+      "seconds": 0.2823997102677822,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.1014855201356113
+}

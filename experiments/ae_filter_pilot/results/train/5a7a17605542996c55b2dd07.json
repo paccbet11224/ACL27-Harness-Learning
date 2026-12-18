@@ -1,0 +1,72 @@
+{
+  "id": "5a7a17605542996c55b2dd07",
+  "features": {
+    "bm25_max": 10.690304465848385,
+    "bm25_mean": 4.865561840108013,
+    "bm25_boundary_margin": 0.8684425923745307,
+    "bm25_kept_share": 0.5730936010585754,
+    "question_tokens": 25,
+    "context_tokens": 1173,
+    "filtered_context_tokens": 573,
+    "logit_entropy": 2.6137388431379804e-06,
+    "logit_max_probability": 0.9999998807907104,
+    "ae": 0.5177856460213661,
+    "mass_context": 0.1654688585549593,
+    "mass_kept": 0.11793433502316475
+  },
+  "kept": [
+    2,
+    5,
+    6,
+    8
+  ],
+  "bm25_scores": [
+    3.8175043034158227,
+    4.111108627431093,
+    5.766687685122209,
+    3.7845524710375344,
+    3.0635359360422147,
+    10.690304465848385,
+    6.447680190430686,
+    2.7919982598132855,
+    4.979551219805623,
+    3.202695242133281
+  ],
+  "probe_seconds": 0.43490482307970524,
+  "preparation_seconds": 0.006597049999982119,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Church of England",
+      "token_ids": [
+        83810,
+        315,
+        9448,
+        151645
+      ],
+      "input_tokens": 1290,
+      "output_tokens": 4,
+      "seconds": 0.5289538609795272,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Church of England",
+      "token_ids": [
+        83810,
+        315,
+        9448,
+        151645
+      ],
+      "input_tokens": 659,
+      "output_tokens": 4,
+      "seconds": 0.34064483270049095,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.3124700640328228
+}

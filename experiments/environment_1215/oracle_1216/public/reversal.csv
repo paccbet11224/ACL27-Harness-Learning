@@ -1,0 +1,11 @@
+model_a,model_b,a,b,A_own_pp,B_own_pp,joint_p,holm
+DeepSeek-V4.1-Flash@high,GLM-5.3-Flash@high,deepseek-harness,deepseek-harness,0.0,0.0,1.0,1.0
+DeepSeek-V4.1-Flash@high,Inkling-2-Mini@max,deepseek-harness,opencode,-0.1027,-0.1733,0.5161483851614839,1.0
+DeepSeek-V4.1-Flash@high,Qwen4-35B-A3B-FP8@high,deepseek-harness,claude-code,-1.528,0.8667,0.6464353564643536,1.0
+DeepSeek-V4.1-Flash@high,flint@default,deepseek-harness,zcode,-0.8475,4.7381,0.5964403559644036,1.0
+GLM-5.3-Flash@high,Inkling-2-Mini@max,deepseek-harness,opencode,-9.0909,-0.1733,0.9906009399060094,1.0
+GLM-5.3-Flash@high,Qwen4-35B-A3B-FP8@high,deepseek-harness,claude-code,-1.3418,0.8667,0.6305369463053695,1.0
+GLM-5.3-Flash@high,flint@default,deepseek-harness,zcode,0.3595,4.7381,0.46535346465353467,1.0
+Inkling-2-Mini@max,Qwen4-35B-A3B-FP8@high,opencode,claude-code,6.4137,4.1602,0.11358864113588642,1.0
+Inkling-2-Mini@max,flint@default,opencode,zcode,1.0208,3.1266,0.37676232376762325,1.0
+Qwen4-35B-A3B-FP8@high,flint@default,claude-code,zcode,3.5889,1.4188,0.257974202579742,1.0

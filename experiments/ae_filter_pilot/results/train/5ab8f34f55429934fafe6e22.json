@@ -1,0 +1,68 @@
+{
+  "id": "5ab8f34f55429934fafe6e22",
+  "features": {
+    "bm25_max": 7.394636301641462,
+    "bm25_mean": 1.7911277678132662,
+    "bm25_boundary_margin": 0.6197057657046985,
+    "bm25_kept_share": 0.809061464238064,
+    "question_tokens": 13,
+    "context_tokens": 1265,
+    "filtered_context_tokens": 544,
+    "logit_entropy": 8.143161380758102e-07,
+    "logit_max_probability": 1.0,
+    "ae": 0.5217953100800514,
+    "mass_context": 0.1479285266250372,
+    "mass_kept": 0.09504033578559756
+  },
+  "kept": [
+    0,
+    2,
+    4,
+    5
+  ],
+  "bm25_scores": [
+    2.2406026479643217,
+    0.42868582978711567,
+    2.2191593103920426,
+    0.37059418147469436,
+    7.394636301641462,
+    2.6369262846467385,
+    0.41096562365166484,
+    1.5994535446873441,
+    0.21834120429213333,
+    0.39191274959514466
+  ],
+  "probe_seconds": 0.43744926108047366,
+  "preparation_seconds": 0.006419198587536812,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Australian",
+      "token_ids": [
+        74241,
+        151645
+      ],
+      "input_tokens": 1370,
+      "output_tokens": 2,
+      "seconds": 0.4680236750282347,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Australian",
+      "token_ids": [
+        74241,
+        151645
+      ],
+      "input_tokens": 618,
+      "output_tokens": 2,
+      "seconds": 0.2135025579482317,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.1267309258691967
+}

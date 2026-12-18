@@ -1,0 +1,74 @@
+{
+  "id": "5a83d7d05542992ef85e237a",
+  "features": {
+    "bm25_max": 13.000579129480773,
+    "bm25_mean": 5.564430191209458,
+    "bm25_boundary_margin": 1.2384029144533253,
+    "bm25_kept_share": 0.5920688409888963,
+    "question_tokens": 27,
+    "context_tokens": 1184,
+    "filtered_context_tokens": 423,
+    "logit_entropy": 2.5310388082289137e-05,
+    "logit_max_probability": 0.9999982118606567,
+    "ae": 0.4904959052801132,
+    "mass_context": 0.1427437849342823,
+    "mass_kept": 0.097778903786093
+  },
+  "kept": [
+    1,
+    3,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    3.5948711528168955,
+    13.000579129480773,
+    4.723813985039422,
+    7.927597141775108,
+    4.082973428683131,
+    3.78219988562074,
+    3.318847037369322,
+    3.1963390818349975,
+    5.962216899492748,
+    6.054864169981435
+  ],
+  "probe_seconds": 0.44274094281718135,
+  "preparation_seconds": 0.00690553430467844,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Statue of Liberty",
+      "token_ids": [
+        15878,
+        361,
+        315,
+        31392,
+        151645
+      ],
+      "input_tokens": 1303,
+      "output_tokens": 5,
+      "seconds": 0.5738629181869328,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Statue of Liberty",
+      "token_ids": [
+        15878,
+        361,
+        315,
+        31392,
+        151645
+      ],
+      "input_tokens": 512,
+      "output_tokens": 5,
+      "seconds": 0.28513129986822605,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.3100728751160204
+}

@@ -1,0 +1,74 @@
+{
+  "id": "5abeb9935542994516f45403",
+  "features": {
+    "bm25_max": 9.85651780161767,
+    "bm25_mean": 3.4992268062613383,
+    "bm25_boundary_margin": 1.1646001704387237,
+    "bm25_kept_share": 0.6736127663489367,
+    "question_tokens": 22,
+    "context_tokens": 1049,
+    "filtered_context_tokens": 582,
+    "logit_entropy": 5.61552693234546e-10,
+    "logit_max_probability": 1.0,
+    "ae": 0.5227782800793648,
+    "mass_context": 0.12319339253008366,
+    "mass_kept": 0.06147535890340805
+  },
+  "kept": [
+    0,
+    2,
+    6,
+    9
+  ],
+  "bm25_scores": [
+    4.774736072082411,
+    2.5346429614022825,
+    5.240741484939463,
+    1.0645538497184155,
+    2.386524738858694,
+    2.2272795695333674,
+    9.85651780161767,
+    1.7305760258747618,
+    1.4774524267453084,
+    3.699243131841006
+  ],
+  "probe_seconds": 0.35036317724734545,
+  "preparation_seconds": 0.006438462063670158,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Peter Hooton",
+      "token_ids": [
+        36559,
+        472,
+        1905,
+        263,
+        151645
+      ],
+      "input_tokens": 1163,
+      "output_tokens": 5,
+      "seconds": 0.48452146677300334,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Peter Hooton",
+      "token_ids": [
+        36559,
+        472,
+        1905,
+        263,
+        151645
+      ],
+      "input_tokens": 666,
+      "output_tokens": 5,
+      "seconds": 0.3792106732726097,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.2217551530338824
+}

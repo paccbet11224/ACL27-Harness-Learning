@@ -1,0 +1,76 @@
+{
+  "id": "5add1cca5542992ae4cec476",
+  "features": {
+    "bm25_max": 12.95575701755463,
+    "bm25_mean": 3.9954642023994564,
+    "bm25_boundary_margin": 0.7651621976402159,
+    "bm25_kept_share": 0.6947937308421175,
+    "question_tokens": 32,
+    "context_tokens": 1402,
+    "filtered_context_tokens": 581,
+    "logit_entropy": 2.4868032633129644e-10,
+    "logit_max_probability": 1.0,
+    "ae": 0.4785762429237366,
+    "mass_context": 0.12765837274491787,
+    "mass_kept": 0.09727798867970705
+  },
+  "kept": [
+    1,
+    5,
+    6,
+    9
+  ],
+  "bm25_scores": [
+    2.9593410275134406,
+    6.4858102018077055,
+    2.0448274610449007,
+    1.4119685498056629,
+    2.560677261189445,
+    3.7245032251536565,
+    12.95575701755463,
+    1.8032382639352542,
+    1.4143546641934175,
+    4.594164351796447
+  ],
+  "probe_seconds": 0.4696006318554282,
+  "preparation_seconds": 0.007354231085628271,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Jenny Kastein",
+      "token_ids": [
+        41,
+        17835,
+        730,
+        5525,
+        258,
+        151645
+      ],
+      "input_tokens": 674,
+      "output_tokens": 6,
+      "seconds": 0.4126437180675566,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Jenny Kastein",
+      "token_ids": [
+        41,
+        17835,
+        730,
+        5525,
+        258,
+        151645
+      ],
+      "input_tokens": 1525,
+      "output_tokens": 6,
+      "seconds": 0.6270900550298393,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.519149849191308
+}

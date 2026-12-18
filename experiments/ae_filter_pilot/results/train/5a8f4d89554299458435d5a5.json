@@ -1,0 +1,71 @@
+{
+  "id": "5a8f4d89554299458435d5a5",
+  "features": {
+    "bm25_max": 6.019689907314054,
+    "bm25_mean": 2.5799409206373767,
+    "bm25_boundary_margin": 0.3835398204623064,
+    "bm25_kept_share": 0.5806529171020081,
+    "question_tokens": 12,
+    "context_tokens": 1426,
+    "filtered_context_tokens": 673,
+    "logit_entropy": 0.6877713799476624,
+    "logit_max_probability": 0.5620337128639221,
+    "ae": 0.5155266225337982,
+    "mass_context": 0.2264023795723915,
+    "mass_kept": 0.1523607186973095
+  },
+  "kept": [
+    0,
+    5,
+    6,
+    9
+  ],
+  "bm25_scores": [
+    6.019689907314054,
+    2.5481939126870063,
+    2.1380501307582778,
+    0.616196321197535,
+    0.8019506378921262,
+    3.079147876764613,
+    2.9499306979613507,
+    2.2590747450982422,
+    2.4554412435512503,
+    2.9317337331493127
+  ],
+  "probe_seconds": 0.4641235638409853,
+  "preparation_seconds": 0.007735250983387232,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Indonesia",
+      "token_ids": [
+        1425,
+        56672,
+        151645
+      ],
+      "input_tokens": 1530,
+      "output_tokens": 3,
+      "seconds": 0.5296667939983308,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Philadelphia, Pennsylvania",
+      "token_ids": [
+        89424,
+        11,
+        19771,
+        151645
+      ],
+      "input_tokens": 747,
+      "output_tokens": 4,
+      "seconds": 0.34898425405845046,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.35184586327523
+}

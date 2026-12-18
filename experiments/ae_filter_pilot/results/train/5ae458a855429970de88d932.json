@@ -1,0 +1,72 @@
+{
+  "id": "5ae458a855429970de88d932",
+  "features": {
+    "bm25_max": 11.788282657521645,
+    "bm25_mean": 4.402621877375234,
+    "bm25_boundary_margin": 0.7129788535027144,
+    "bm25_kept_share": 0.6144170071489997,
+    "question_tokens": 16,
+    "context_tokens": 1402,
+    "filtered_context_tokens": 553,
+    "logit_entropy": 6.595298612799283e-11,
+    "logit_max_probability": 1.0,
+    "ae": 0.7494089156389236,
+    "mass_context": 0.0775963943451643,
+    "mass_kept": 0.03490563854575157
+  },
+  "kept": [
+    1,
+    2,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    3.147373151599866,
+    11.788282657521645,
+    5.763739437811934,
+    2.2763219843719127,
+    3.6001364191426477,
+    2.0697666043324996,
+    2.4978897857716684,
+    3.3842732534777316,
+    5.185320207077074,
+    4.313115272645362
+  ],
+  "probe_seconds": 0.4533802908845246,
+  "preparation_seconds": 0.007252243813127279,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "The Big One",
+      "token_ids": [
+        785,
+        6164,
+        3776,
+        151645
+      ],
+      "input_tokens": 631,
+      "output_tokens": 4,
+      "seconds": 0.2773705869913101,
+      "truncated": false
+    },
+    "h0": {
+      "text": "The Big One",
+      "token_ids": [
+        785,
+        6164,
+        3776,
+        151645
+      ],
+      "input_tokens": 1510,
+      "output_tokens": 4,
+      "seconds": 0.5494239772669971,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.288870076648891
+}

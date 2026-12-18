@@ -1,0 +1,72 @@
+{
+  "id": "5a76b6bc5542993735360181",
+  "features": {
+    "bm25_max": 8.869812411587128,
+    "bm25_mean": 3.4975606556740266,
+    "bm25_boundary_margin": 1.542302356775432,
+    "bm25_kept_share": 0.7163428592563653,
+    "question_tokens": 13,
+    "context_tokens": 1282,
+    "filtered_context_tokens": 457,
+    "logit_entropy": 2.3130768411760982e-09,
+    "logit_max_probability": 1.0,
+    "ae": 0.5147195905447006,
+    "mass_context": 0.13276911061257124,
+    "mass_kept": 0.03416741522960365
+  },
+  "kept": [
+    1,
+    6,
+    7,
+    8
+  ],
+  "bm25_scores": [
+    1.5596582445485316,
+    7.150198316949221,
+    1.6217629488296295,
+    1.60000984542082,
+    1.8146037166099156,
+    1.620998359586964,
+    5.677609203159303,
+    3.3569060733853475,
+    8.869812411587128,
+    1.7040474366634073
+  ],
+  "probe_seconds": 0.43811602191999555,
+  "preparation_seconds": 0.006565510295331478,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "bb0cecb6380fb3c2c0c01787a3518168002478abd25d46a2c38eb8146576bba5",
+  "branches": {
+    "hF": {
+      "text": "New York City",
+      "token_ids": [
+        3564,
+        4261,
+        4311,
+        151645
+      ],
+      "input_tokens": 532,
+      "output_tokens": 4,
+      "seconds": 0.2757369810715318,
+      "truncated": false
+    },
+    "h0": {
+      "text": "New York City",
+      "token_ids": [
+        3564,
+        4261,
+        4311,
+        151645
+      ],
+      "input_tokens": 1388,
+      "output_tokens": 4,
+      "seconds": 0.5346912019886076,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.2563952752389014
+}

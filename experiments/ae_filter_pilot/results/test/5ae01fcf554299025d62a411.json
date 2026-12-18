@@ -1,0 +1,84 @@
+{
+  "id": "5ae01fcf554299025d62a411",
+  "features": {
+    "bm25_max": 7.820194981789938,
+    "bm25_mean": 2.1108393327239305,
+    "bm25_boundary_margin": 0.050007261859096985,
+    "bm25_kept_share": 0.6388901396180103,
+    "question_tokens": 13,
+    "context_tokens": 1549,
+    "filtered_context_tokens": 668,
+    "logit_entropy": 0.6352793574333191,
+    "logit_max_probability": 0.7250775694847107,
+    "ae": 0.738019585609436,
+    "mass_context": 0.18378828465938568,
+    "mass_kept": 0.09712273254990578
+  },
+  "kept": [
+    1,
+    2,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    1.3025406919805516,
+    1.8732929163575582,
+    1.9201521076866161,
+    1.0481630274313207,
+    0.8907981256019926,
+    1.2433533782824149,
+    1.8222970922585895,
+    1.3152966517326374,
+    1.8723043541176865,
+    7.820194981789938
+  ],
+  "probe_seconds": 0.4915898418985307,
+  "preparation_seconds": 0.008787706028670073,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "students aged 11 to 18 in Boston, Lincolnshire, England",
+      "token_ids": [
+        37218,
+        19749,
+        220,
+        16,
+        16,
+        311,
+        220,
+        16,
+        23,
+        304,
+        10196,
+        11,
+        24379,
+        14909,
+        11,
+        9448,
+        151645
+      ],
+      "input_tokens": 1654,
+      "output_tokens": 17,
+      "seconds": 1.026642524637282,
+      "truncated": false
+    },
+    "hF": {
+      "text": "secondary students",
+      "token_ids": [
+        18699,
+        4143,
+        151645
+      ],
+      "input_tokens": 743,
+      "output_tokens": 3,
+      "seconds": 0.31503047328442335,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.8436618759296834
+}

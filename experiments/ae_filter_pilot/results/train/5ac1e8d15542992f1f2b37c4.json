@@ -1,0 +1,70 @@
+{
+  "id": "5ac1e8d15542992f1f2b37c4",
+  "features": {
+    "bm25_max": 10.722777094658463,
+    "bm25_mean": 6.458945712750466,
+    "bm25_boundary_margin": 0.4234173554718099,
+    "bm25_kept_share": 0.5223353530727703,
+    "question_tokens": 22,
+    "context_tokens": 1350,
+    "filtered_context_tokens": 438,
+    "logit_entropy": 0.001237998018041253,
+    "logit_max_probability": 0.9998824596405029,
+    "ae": 0.5269471555948257,
+    "mass_context": 0.17080681212246418,
+    "mass_kept": 0.07797634974122047
+  },
+  "kept": [
+    0,
+    2,
+    5,
+    9
+  ],
+  "bm25_scores": [
+    7.545592993865113,
+    5.040040943070283,
+    10.722777094658463,
+    5.499462389340954,
+    3.78490172741502,
+    8.034454582369083,
+    4.4267923585570035,
+    7.01111486710924,
+    5.089787948538457,
+    7.4345322225810495
+  ],
+  "probe_seconds": 0.4570870320312679,
+  "preparation_seconds": 0.006911789998412132,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Mumbai",
+      "token_ids": [
+        44,
+        29855,
+        151645
+      ],
+      "input_tokens": 522,
+      "output_tokens": 3,
+      "seconds": 0.24105159007012844,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Delhi",
+      "token_ids": [
+        16532,
+        6023,
+        151645
+      ],
+      "input_tokens": 1464,
+      "output_tokens": 3,
+      "seconds": 0.5233783330768347,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.2297030570916831
+}

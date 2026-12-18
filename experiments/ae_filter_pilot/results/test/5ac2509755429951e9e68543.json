@@ -1,0 +1,68 @@
+{
+  "id": "5ac2509755429951e9e68543",
+  "features": {
+    "bm25_max": 6.268941618192129,
+    "bm25_mean": 2.5059433720884363,
+    "bm25_boundary_margin": 0.48072433691007843,
+    "bm25_kept_share": 0.5925721181313249,
+    "question_tokens": 22,
+    "context_tokens": 927,
+    "filtered_context_tokens": 366,
+    "logit_entropy": 0.0002194016706198454,
+    "logit_max_probability": 0.9999827146530151,
+    "ae": 0.4685080349445343,
+    "mass_context": 0.14110167510807514,
+    "mass_kept": 0.047336175572127104
+  },
+  "kept": [
+    3,
+    4,
+    5,
+    7
+  ],
+  "bm25_scores": [
+    1.704872662589656,
+    1.6948820972867784,
+    1.6752906745863327,
+    2.1957212892480498,
+    6.268941618192129,
+    2.468317468392503,
+    1.704872662589656,
+    3.9165413433233174,
+    1.7149969523379713,
+    1.7149969523379713
+  ],
+  "probe_seconds": 0.3378092781640589,
+  "preparation_seconds": 0.005211671348661184,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "British",
+      "token_ids": [
+        51861,
+        151645
+      ],
+      "input_tokens": 1041,
+      "output_tokens": 2,
+      "seconds": 0.36901026498526335,
+      "truncated": false
+    },
+    "hF": {
+      "text": "British",
+      "token_ids": [
+        51861,
+        151645
+      ],
+      "input_tokens": 449,
+      "output_tokens": 2,
+      "seconds": 0.1885361960157752,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 0.9017613031901419
+}

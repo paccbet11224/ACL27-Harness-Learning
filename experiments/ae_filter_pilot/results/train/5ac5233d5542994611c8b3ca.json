@@ -1,0 +1,72 @@
+{
+  "id": "5ac5233d5542994611c8b3ca",
+  "features": {
+    "bm25_max": 8.711965488154881,
+    "bm25_mean": 3.9028698729632394,
+    "bm25_boundary_margin": 0.6143377693682974,
+    "bm25_kept_share": 0.6311066876208574,
+    "question_tokens": 15,
+    "context_tokens": 1326,
+    "filtered_context_tokens": 493,
+    "logit_entropy": 0.01409134827554226,
+    "logit_max_probability": 0.9980643391609192,
+    "ae": 0.6944524645805359,
+    "mass_context": 0.13067334331572056,
+    "mass_kept": 0.06809359416365623
+  },
+  "kept": [
+    2,
+    3,
+    4,
+    9
+  ],
+  "bm25_scores": [
+    1.4390190280479187,
+    2.5700644409556705,
+    4.241437137468917,
+    5.467982702508808,
+    6.209887449278064,
+    3.627099368100619,
+    1.4109445872475506,
+    3.447734100875352,
+    1.9025644269946203,
+    8.711965488154881
+  ],
+  "probe_seconds": 0.46950633358210325,
+  "preparation_seconds": 0.007361732888966799,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "punishment shooting",
+      "token_ids": [
+        64907,
+        16025,
+        10441,
+        151645
+      ],
+      "input_tokens": 1433,
+      "output_tokens": 4,
+      "seconds": 0.5675671952776611,
+      "truncated": false
+    },
+    "hF": {
+      "text": "punishment shooting",
+      "token_ids": [
+        64907,
+        16025,
+        10441,
+        151645
+      ],
+      "input_tokens": 570,
+      "output_tokens": 4,
+      "seconds": 0.2767396178096533,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.322523693088442
+}

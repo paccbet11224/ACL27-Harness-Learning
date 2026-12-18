@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": [
+    "official answer scoring fixtures",
+    "300 blind records; disjoint question IDs/text",
+    "deterministic top4 filter; original order",
+    "gold fields rejected",
+    "paired identical-policy zero interval",
+    "all 3 data file hashes match upstream LFS"
+  ],
+  "upstream_hashes": {
+    "train-00000-of-00002.parquet": "76d3bb3048a7cc73c1958107c0c5872a00d7e7d00c105b81e92f6769e7822e68",
+    "train-00001-of-00002.parquet": "713661628434fbb19fff7392e2e321e4ed107e3c7c7784d0690946e5f722763f",
+    "validation-00000-of-00001.parquet": "c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6"
+  }
+}

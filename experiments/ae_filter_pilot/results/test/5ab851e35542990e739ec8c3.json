@@ -1,0 +1,72 @@
+{
+  "id": "5ab851e35542990e739ec8c3",
+  "features": {
+    "bm25_max": 12.14966415895175,
+    "bm25_mean": 3.480079871374783,
+    "bm25_boundary_margin": 0.9699296321555995,
+    "bm25_kept_share": 0.6892634331858906,
+    "question_tokens": 22,
+    "context_tokens": 1318,
+    "filtered_context_tokens": 603,
+    "logit_entropy": 8.016667561605573e-05,
+    "logit_max_probability": 0.9999938011169434,
+    "ae": 0.47725559771060944,
+    "mass_context": 0.1250449288636446,
+    "mass_kept": 0.04787356033921242
+  },
+  "kept": [
+    1,
+    4,
+    6,
+    9
+  ],
+  "bm25_scores": [
+    2.0856481965489113,
+    3.055577828704511,
+    1.5051220977347968,
+    1.7332844367736564,
+    4.532845563975576,
+    2.0629148160156103,
+    4.248830447417118,
+    1.7756653624278873,
+    1.6512458051980197,
+    12.14966415895175
+  ],
+  "probe_seconds": 0.4721814361400902,
+  "preparation_seconds": 0.00705265486612916,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Karnataka",
+      "token_ids": [
+        42,
+        1885,
+        60124,
+        151645
+      ],
+      "input_tokens": 1432,
+      "output_tokens": 4,
+      "seconds": 0.569479146040976,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Karnataka",
+      "token_ids": [
+        42,
+        1885,
+        60124,
+        151645
+      ],
+      "input_tokens": 687,
+      "output_tokens": 4,
+      "seconds": 0.34046121686697006,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.3905506301671267
+}

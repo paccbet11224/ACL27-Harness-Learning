@@ -1,0 +1,4 @@
+bit,dev_edge,dev_choices,test_accuracy_pct,delta_vs_dev_shared_pp,posthoc_edge,posthoc_accuracy_pct,delta_vs_test_shared_pp
+T,011->111,111 / 011 / 011 / 111,64.9306,1.7361,001->101,65.9722,2.6042
+S,101->111,111 / 111 / 101 / 101,66.2326,3.0382,101->111,66.6667,3.2986
+C,100->101,101 / 101 / 101 / 101,63.3681,0.1736,100->101,66.9271,3.559

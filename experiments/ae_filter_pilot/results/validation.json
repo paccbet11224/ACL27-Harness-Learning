@@ -1,0 +1,48 @@
+{
+  "logits_max_difference": 0.0,
+  "repeated_features_equal": true,
+  "full_backend_ae_abs_difference": 0.22883546352386475,
+  "repeated_greedy_ids_equal": true,
+  "probe": {
+    "features": {
+      "logit_entropy": 0.0006836050888523459,
+      "logit_max_probability": 0.9999376535415649,
+      "ae": 0.5391900986433029,
+      "mass_context": 0.12597489170730114,
+      "mass_kept": 0.0521813090890646
+    },
+    "seconds": 0.6930467281490564,
+    "same_qk_reference": [
+      {
+        "layer": 32,
+        "mean_error": 0.00011730194091796875,
+        "max_head_error": 0.007001399993896484
+      },
+      {
+        "layer": 33,
+        "mean_error": 0.0005687177181243896,
+        "max_head_error": 0.010631650686264038
+      },
+      {
+        "layer": 34,
+        "mean_error": 0.0004031062126159668,
+        "max_head_error": 0.008191525936126709
+      },
+      {
+        "layer": 35,
+        "mean_error": 2.1159648895263672e-05,
+        "max_head_error": 0.0017597675323486328
+      }
+    ]
+  },
+  "runtime": {
+    "torch": "2.5.1+cu121",
+    "transformers": "4.51.3",
+    "python": "3.11.10",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "layers": 36,
+    "heads": 32,
+    "model_config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+    "allocated_gib": 15.25645112991333
+  }
+}

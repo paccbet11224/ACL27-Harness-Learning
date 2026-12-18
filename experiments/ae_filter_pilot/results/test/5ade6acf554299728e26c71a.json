@@ -1,0 +1,80 @@
+{
+  "id": "5ade6acf554299728e26c71a",
+  "features": {
+    "bm25_max": 7.527041955240951,
+    "bm25_mean": 2.068334287437662,
+    "bm25_boundary_margin": 0.9918176161364487,
+    "bm25_kept_share": 0.793080959649602,
+    "question_tokens": 18,
+    "context_tokens": 1168,
+    "filtered_context_tokens": 350,
+    "logit_entropy": 0.5303807258605957,
+    "logit_max_probability": 0.7772951126098633,
+    "ae": 0.7554276436567307,
+    "mass_context": 0.09167049266397953,
+    "mass_kept": 0.03711316455155611
+  },
+  "kept": [
+    4,
+    6,
+    7,
+    9
+  ],
+  "bm25_scores": [
+    0.612773987785544,
+    1.2666743033814334,
+    0.5231880823645866,
+    0.5783320371200507,
+    7.527041955240951,
+    0.5453650773583256,
+    3.567583370535611,
+    3.050448170277921,
+    0.7534439707943069,
+    2.258491919517882
+  ],
+  "probe_seconds": 0.35708362609148026,
+  "preparation_seconds": 0.005986915901303291,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Yasujirō Ozu",
+      "token_ids": [
+        56,
+        300,
+        9635,
+        404,
+        55661,
+        506,
+        25655,
+        151645
+      ],
+      "input_tokens": 1278,
+      "output_tokens": 8,
+      "seconds": 0.5833063879981637,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Yasujirō Ozu",
+      "token_ids": [
+        56,
+        300,
+        9635,
+        404,
+        55661,
+        506,
+        25655,
+        151645
+      ],
+      "input_tokens": 430,
+      "output_tokens": 8,
+      "seconds": 0.37291453313082457,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.3206202099099755
+}

@@ -1,0 +1,70 @@
+from switch import *
+from check_data import load,dataset
+from db import MODELS,make,release
+import json,asyncio,contextlib,io,time,gzip,os,hashlib
+from openai import AsyncOpenAI,APIConnectionError
+import httpx
+mi=int(sys.argv[1])
+model=MODELS[mi]
+mode=sys.argv[2]
+destination=HERE/'runs'/os.environ['ENGINE']/('dev' if mode in ('dev','pilot') else 'old')/model
+destination.mkdir(parents=True,exist_ok=True)
+ids=[0,17,34,51,68,76,85,92,100,200,2,103]
+if mode=='probe':ids=[0]
+if mode in ('dev','pilot'):ids=list(range(48))
+if mode=='pilot':ids=ids[::8]
+assert mode in ('probe','old','pilot','dev')
+masks=['100','101'] if mode not in ('dev','pilot') else ['000','100','001','101','011','111']
+class BadRequest(BaseException):
+    pass
+async def main():
+    client=AsyncOpenAI(base_url='http://127.0.0.1:'+os.environ['LOCAL_PORT']+'/v1',api_key="local",max_retries=0,timeout=420,http_client=httpx.AsyncClient(trust_env=False,timeout=420,limits=httpx.Limits(max_connections=6,max_keepalive_connections=6,keepalive_expiry=2)))
+    assert (await client.models.list()).data[0].id==model
+    task=make('0111')
+    if mode in ('dev','pilot'):task.dataset=dataset(load(HERE/'dev.jsonl'))
+    lim=asyncio.Semaphore(int(os.environ.get('PARALLEL','2')))
+    async def one(i,mask):
+        async with lim:
+            p=destination/f'{i}_{mask}.json.gz'
+            if p.exists():return json.load(gzip.open(p))
+            start=time.monotonic()
+            async def provider(req,n):
+                try:
+                    for attempt in range(3):
+                        try:
+                            ans=await client.chat.completions.create(**req)
+                            break
+                        except APIConnectionError as err:
+                            print('transport',model,i,mask,n,attempt,type(err.__cause__).__name__,file=sys.stderr,flush=True)
+                            if attempt==2:raise
+                            await asyncio.sleep(1+attempt)
+                    return ans.model_dump(exclude_none=True)
+                except Exception as e:
+                    state=track.get()
+                    record=dict(message=str(e)[:400],status=getattr(e,'status_code',None),t=state,request=req)
+                    with gzip.open(destination/f'{i}_{mask}.{time.time_ns()}.fault.gz','wt') as f:json.dump(record,f)
+                    raise BadRequest(str(e)[:180])
+            try:
+                rec=await run(task,model,mask,i,provider)
+            except BadRequest as e:
+                raise RuntimeError(str(e))
+            rec['elapsed']=time.monotonic()-start
+            with gzip.open(str(p)+'.part','wt') as f:json.dump(rec,f)
+            os.replace(str(p)+'.part',p)
+            print(model,i,mask,rec['correct'],rec['turns'],len(rec['sql']),round(rec['elapsed'],1),file=sys.stderr,flush=True)
+            return rec
+    try:
+        for start in range(0,len(ids),int(os.environ.get('PARALLEL','2'))):
+            batch=ids[start:start+int(os.environ.get('PARALLEL','2'))]
+            for mask in masks:
+                with contextlib.redirect_stdout(io.StringIO()):
+                    out=await asyncio.gather(*(one(i,mask) for i in batch),return_exceptions=True)
+                for rec in out:
+                    if isinstance(rec,BaseException):raise rec
+                    if mode=='probe':
+                        print('sql',len(rec['sql']),'tools',sum(bool(c['response']['choices'][0]['message'].get('tool_calls')) for c in rec['calls']),'turns',rec['turns'])
+                        assert any(c['response']['choices'][0]['message'].get('tool_calls') for c in rec['calls'])
+    finally:
+        release(task)
+        await client.close()
+asyncio.run(main())

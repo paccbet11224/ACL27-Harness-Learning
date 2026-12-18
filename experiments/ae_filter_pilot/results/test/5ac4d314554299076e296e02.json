@@ -1,0 +1,70 @@
+{
+  "id": "5ac4d314554299076e296e02",
+  "features": {
+    "bm25_max": 6.914698072019086,
+    "bm25_mean": 4.458118592809739,
+    "bm25_boundary_margin": 0.025753721916063732,
+    "bm25_kept_share": 0.5524556312669119,
+    "question_tokens": 28,
+    "context_tokens": 1941,
+    "filtered_context_tokens": 704,
+    "logit_entropy": 8.848762433899537e-08,
+    "logit_max_probability": 1.0,
+    "ae": 0.510402224957943,
+    "mass_context": 0.18756601586937904,
+    "mass_kept": 0.12660541012883186
+  },
+  "kept": [
+    0,
+    4,
+    5,
+    7
+  ],
+  "bm25_scores": [
+    6.577577911956018,
+    3.2941061304578385,
+    2.879983178962699,
+    4.016290428396742,
+    6.877194793065289,
+    6.914698072019086,
+    2.464212018860078,
+    4.259656437494217,
+    3.063564241307272,
+    4.233902715578154
+  ],
+  "probe_seconds": 0.6227893210016191,
+  "preparation_seconds": 0.00921512907370925,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Magic Johnson",
+      "token_ids": [
+        43538,
+        11351,
+        151645
+      ],
+      "input_tokens": 794,
+      "output_tokens": 3,
+      "seconds": 0.3476668386720121,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Magic Johnson",
+      "token_ids": [
+        43538,
+        11351,
+        151645
+      ],
+      "input_tokens": 2062,
+      "output_tokens": 3,
+      "seconds": 0.6861167196184397,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.667278758250177
+}

@@ -1,0 +1,70 @@
+{
+  "id": "5ae71b7e554299572ea546e6",
+  "features": {
+    "bm25_max": 4.215353015854636,
+    "bm25_mean": 3.441217775423783,
+    "bm25_boundary_margin": 0.09767234385050294,
+    "bm25_kept_share": 0.4668181532863371,
+    "question_tokens": 14,
+    "context_tokens": 3707,
+    "filtered_context_tokens": 1200,
+    "logit_entropy": 1.0417348761393441e-07,
+    "logit_max_probability": 1.0,
+    "ae": 0.48224905878305435,
+    "mass_context": 0.1933954767882824,
+    "mass_kept": 0.09446783363819122
+  },
+  "kept": [
+    0,
+    2,
+    3,
+    6
+  ],
+  "bm25_scores": [
+    3.9367097358535474,
+    2.751686178336546,
+    3.7021250559516927,
+    4.210041462134599,
+    2.693044611035771,
+    2.9595619938341873,
+    4.215353015854636,
+    3.60445271210119,
+    3.4925886904221652,
+    2.846614298713498
+  ],
+  "probe_seconds": 1.1182221020571887,
+  "preparation_seconds": 0.017112245317548513,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "bb0cecb6380fb3c2c0c01787a3518168002478abd25d46a2c38eb8146576bba5",
+  "branches": {
+    "hF": {
+      "text": "Prince",
+      "token_ids": [
+        67932,
+        151645
+      ],
+      "input_tokens": 1275,
+      "output_tokens": 2,
+      "seconds": 0.3834987380541861,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Albert Magnoli",
+      "token_ids": [
+        66622,
+        20300,
+        14225,
+        151645
+      ],
+      "input_tokens": 3813,
+      "output_tokens": 4,
+      "seconds": 1.2420915216207504,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 2.7629195721819997
+}

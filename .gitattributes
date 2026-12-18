@@ -1,0 +1,8 @@
+*.csv -text
+*.jsonl -text
+*.py text eol=lf
+*.md text eol=lf
+*.sha256 text eol=lf
+*.json -text
+*.yaml text eol=lf
+*.sh text eol=lf

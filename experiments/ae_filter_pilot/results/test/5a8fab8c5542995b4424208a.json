@@ -1,0 +1,84 @@
+{
+  "id": "5a8fab8c5542995b4424208a",
+  "features": {
+    "bm25_max": 3.8801557923491723,
+    "bm25_mean": 1.5795817233131149,
+    "bm25_boundary_margin": 0.13758775193794914,
+    "bm25_kept_share": 0.6997971787119514,
+    "question_tokens": 12,
+    "context_tokens": 1269,
+    "filtered_context_tokens": 621,
+    "logit_entropy": 4.5941297344143095e-07,
+    "logit_max_probability": 1.0,
+    "ae": 0.5033651292324066,
+    "mass_context": 0.17151319980621338,
+    "mass_kept": 0.04669070057570934
+  },
+  "kept": [
+    2,
+    3,
+    4,
+    7
+  ],
+  "bm25_scores": [
+    0.09123799960498964,
+    1.310488195858077,
+    3.5240089933823464,
+    1.736204086513809,
+    1.9134994629494728,
+    1.59861633457586,
+    1.4493914863401525,
+    3.8801557923491723,
+    0.14874253261058262,
+    0.1434723489466856
+  ],
+  "probe_seconds": 0.44316617120057344,
+  "preparation_seconds": 0.007215987890958786,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "No one is mentioned in the context who set Nietzsche's philosophical novel to music.",
+      "token_ids": [
+        2753,
+        825,
+        374,
+        9733,
+        304,
+        279,
+        2266,
+        879,
+        738,
+        93106,
+        594,
+        40803,
+        11514,
+        311,
+        4627,
+        13,
+        151645
+      ],
+      "input_tokens": 694,
+      "output_tokens": 17,
+      "seconds": 0.7410217160359025,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Richard Strauss",
+      "token_ids": [
+        41215,
+        93411,
+        151645
+      ],
+      "input_tokens": 1373,
+      "output_tokens": 3,
+      "seconds": 0.5019904146902263,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.69473542785272
+}

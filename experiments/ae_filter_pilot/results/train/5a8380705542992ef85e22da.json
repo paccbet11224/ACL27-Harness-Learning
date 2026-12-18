@@ -1,0 +1,75 @@
+{
+  "id": "5a8380705542992ef85e22da",
+  "features": {
+    "bm25_max": 7.086498687243167,
+    "bm25_mean": 2.6733286412022945,
+    "bm25_boundary_margin": 0.013840165330198051,
+    "bm25_kept_share": 0.5784243080147746,
+    "question_tokens": 17,
+    "context_tokens": 1324,
+    "filtered_context_tokens": 592,
+    "logit_entropy": 0.2601674497127533,
+    "logit_max_probability": 0.9415848851203918,
+    "ae": 0.7122945934534073,
+    "mass_context": 0.09525268897414207,
+    "mass_kept": 0.04591169394552708
+  },
+  "kept": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "bm25_scores": [
+    1.7342377941318627,
+    2.406960424102648,
+    7.086498687243167,
+    2.435142832386954,
+    2.154248002829882,
+    3.53458075010238,
+    2.39312025877245,
+    2.2944459044953094,
+    0.8761363482031425,
+    1.817915409755152
+  ],
+  "probe_seconds": 0.4705348862335086,
+  "preparation_seconds": 0.006960378028452396,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "documentary and drama series",
+      "token_ids": [
+        6062,
+        658,
+        323,
+        19584,
+        4013,
+        151645
+      ],
+      "input_tokens": 669,
+      "output_tokens": 6,
+      "seconds": 0.40634943824261427,
+      "truncated": false
+    },
+    "h0": {
+      "text": "documentary and film",
+      "token_ids": [
+        6062,
+        658,
+        323,
+        4531,
+        151645
+      ],
+      "input_tokens": 1432,
+      "output_tokens": 5,
+      "seconds": 0.5943884248845279,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.4796178438700736
+}

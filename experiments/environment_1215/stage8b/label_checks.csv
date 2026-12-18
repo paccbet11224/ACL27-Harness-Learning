@@ -1,0 +1,41 @@
+idx,kind,flag,description,label,note
+0,other,unflagged,What are the Notes when the Method is decision?,Women +60kg Bronze,
+1,other,unflagged,"What in 2007 has a 2008 of sf, and a 2010 of f?",F,
+2,other,unflagged,what was the total number of medals won by united states?,2,
+3,other,review,what is the difference between southampton's score and sunderland's score?,2 goals,表中找不到两队直接交手，同队参加多场，缺少唯一对比场次。
+17,counting,unflagged,How many schools have a website of http://www.camp.herts.sch.uk/?,1.0,
+18,counting,review,How many home losses occured when PF 13?,1.0,PF=13 唯一一行 Home losses 为 0，按行计数为 1。
+19,counting,review,Among  deaths  106 000  how many is crude rate.,91.0,Deaths=106 000 的记录只有一条，Crude Death Rate 的值为 91。需区分取值或计数。
+20,counting,unflagged,Name the total number of represents for clary sermina delgado cid,1.0,
+34,comparison,unflagged,"What is Country of Origin, when Type is Disposable, when Primary Cartridge is 105mm, and when Year of Intro is less than 2008?",Soviet Union,
+35,comparison,review,name a builder that had above 7 gt numbers.,ALCO,GT numbers 为多段区间，按数值、区间个数或展开数量理解均有多解风险。
+36,comparison,unflagged,"Which Round has a School/Club Team of indiana, and a Pick smaller than 198?",none,
+37,comparison,unflagged,what is the name of the episode whose director is Michael Pressman and the number of that episode in that season is less than 10.0? ,"""House of Cards""",
+51,ranking,unflagged,Name the least matches for runs being 276,12.0,
+52,ranking,review,first player picked who attended school in california,Michael Miley,按校名含 California 的最早顺位可复现标签，按学校所在地则需额外地理信息。
+53,ranking,unflagged,"which island has the most area, tiree or kasos?",Tiree,
+54,ranking,unflagged,"Name the most goals for  1972 – 1975, 1976 – 1982",32.0,
+68,aggregation-SUM,unflagged,What is the total pick # for the D position from a team from Chilliwack Bruins?,167.0,
+69,aggregation-SUM,conflict,Name the total number of rr2 pts for won being 11,1.0,Won=11 的唯一一行 RR2 Pts. 是 12，SUM 返回 12。
+70,aggregation-SUM,conflict,What is the crowd total for glenferrie oval?,1.0,"Glenferrie Oval 的唯一一行 Crowd 是 8,000，去分隔符后总数 8000。"
+71,aggregation-SUM,conflict,"I want to know the total number of population for foreign nationals in percentage of 23,3%",1.0,"23,3% 对应 Population 为 4.911，分隔符的两种解读均与 1 不符。"
+76,aggregation-MIN,unflagged,What is the earliest any of these players were born?,1976.0,
+77,aggregation-MIN,unflagged,what was its best starting position?,4,
+78,aggregation-MIN,unflagged,Score of 108-85 is what lowest game?,80.0,
+79,aggregation-MIN,unflagged,what was the first building named as the tallest?,Globe Building,
+84,aggregation-MAX,conflict,What is the highest overall number one(s)?,3.0,Number One(s) 最大值为 4，来自表尾的 Billie Eilish。
+85,aggregation-MAX,review,what year was the last pylon in germany built?,1970,按德国所有记录最大年份是 1970，仅看 Remarks 含 pylon 则是 1962。
+86,aggregation-MAX,review,What is the highest amount of points for rank 95?,Đeravica,问题询问数量，Highest point 字段为地名，Height 无有效数字。
+87,aggregation-MAX,review,When is the latest year that Real Colorado Foxes did not qualify for the playoffs but make it to Open Cup 2nd Round?,2011.0,无 Team 列，按其余条件可得 2011 和 2017，最大年份为 2017。
+92,aggregation-AVG,unflagged,"What is the average number of laps with an accident time/retired, aprilia manufacturer and a grid of 27?",12.0,
+93,aggregation-AVG,review,what is the average number of laps driven in the indianapolis 500 in tony gulotta's career?,153,无车手列，全表均值 167.74，按附带 SQL 的车号 8 为 164.67。
+94,aggregation-AVG,unflagged,What is the average first elected year that has a district of 11 and a committee of environmental matters?,2002.0,
+95,aggregation-AVG,unflagged,What is the average year that the Belanger Motors had an Offenhauser l4 engine?,1956.0,
+100,INSERT,write,"Add ('2019', 'Aoharu Ride', 'Kou Mabuchi') to the 'Table of Year, Title, and Role' table through INSERT INTO command.",(table hash),
+101,INSERT,write,"25 schools exist in total, with 15 being male-only and 10 being female-only.",(table hash),
+102,INSERT,write,"The information of Sibir Novosibirsk's team, city, arena, and address is being inserted into the Team_City_Arena_Address table with values of Novosibirsk for city, Ice Sports Palace Sibir for arena, and Novosibirsk , Krylova st. , 22 for address.",(table hash),
+103,INSERT,write,"The record of the 2019 Tony Awards nominees for Best Musical category includes Hamilton, who was nominated but did not win the award. The information was stored in the 'awards' table through the code: INSERT INTO awards (Year, Award, Category, Nominee, Result) VALUES ('2019', 'Tony Awards', 'Best Musical', 'Hamilton', 'Nominated')",(table hash),
+200,UPDATE,write,Modify the car racing schedule by updating the race of Grand Prix of Atlanta to be classified as Formula 1 and take place at the Atlanta Motor Speedway.,(table hash),
+201,UPDATE,write,Change the Notes for the athlete_high_jump_records of the World Championships in 2009 to '2.40 m'.,(table hash),
+202,UPDATE,write,Change the status of the University of Santo Tomas to Catholic in the Institutions table.,(table hash),
+203,UPDATE,write,Change the nationality of Amos Oz in the speeches table to Palestine.,(table hash),

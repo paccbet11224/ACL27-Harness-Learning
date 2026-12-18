@@ -1,0 +1,78 @@
+{
+  "id": "5a8a573355429970aeb7029a",
+  "features": {
+    "bm25_max": 13.142539766916824,
+    "bm25_mean": 2.644468830600628,
+    "bm25_boundary_margin": 1.0205807424303004,
+    "bm25_kept_share": 0.7822335444225216,
+    "question_tokens": 20,
+    "context_tokens": 1161,
+    "filtered_context_tokens": 414,
+    "logit_entropy": 5.426126153906807e-05,
+    "logit_max_probability": 0.9999960660934448,
+    "ae": 0.7041963189840317,
+    "mass_context": 0.13074797578155994,
+    "mass_kept": 0.08848996460437775
+  },
+  "kept": [
+    1,
+    2,
+    7,
+    8
+  ],
+  "bm25_scores": [
+    1.1300261687334137,
+    2.150606911163714,
+    2.2648480034163065,
+    1.10826690838478,
+    0.8056948317494166,
+    1.0410814053190753,
+    0.9997253751961959,
+    13.142539766916824,
+    3.1279275832592583,
+    0.6739713518672986
+  ],
+  "probe_seconds": 0.35204007802531123,
+  "preparation_seconds": 0.006059419829398394,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Australian women's national soccer team",
+      "token_ids": [
+        74241,
+        3198,
+        594,
+        5313,
+        22174,
+        2083,
+        151645
+      ],
+      "input_tokens": 495,
+      "output_tokens": 7,
+      "seconds": 0.3434146549552679,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Australian women's national soccer team",
+      "token_ids": [
+        74241,
+        3198,
+        594,
+        5313,
+        22174,
+        2083,
+        151645
+      ],
+      "input_tokens": 1273,
+      "output_tokens": 7,
+      "seconds": 0.5430282857269049,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.2459058579988778
+}

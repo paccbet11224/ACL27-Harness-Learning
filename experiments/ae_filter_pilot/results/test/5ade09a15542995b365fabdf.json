@@ -1,0 +1,73 @@
+{
+  "id": "5ade09a15542995b365fabdf",
+  "features": {
+    "bm25_max": 9.922457134723231,
+    "bm25_mean": 4.598295120719313,
+    "bm25_boundary_margin": 0.730954084996088,
+    "bm25_kept_share": 0.5515162695196237,
+    "question_tokens": 22,
+    "context_tokens": 1662,
+    "filtered_context_tokens": 656,
+    "logit_entropy": 3.402567116950195e-08,
+    "logit_max_probability": 1.0,
+    "ae": 0.5109794735908508,
+    "mass_context": 0.20142214186489582,
+    "mass_kept": 0.0519753098487854
+  },
+  "kept": [
+    1,
+    2,
+    5,
+    9
+  ],
+  "bm25_scores": [
+    3.0065736059277284,
+    5.06457778059859,
+    4.961377087831113,
+    3.917568372694897,
+    4.230423002835025,
+    9.922457134723231,
+    2.227190721151126,
+    3.2748708472929637,
+    3.965978945997354,
+    5.411933708141099
+  ],
+  "probe_seconds": 0.5435418700799346,
+  "preparation_seconds": 0.008792109321802855,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Carson Coffman",
+      "token_ids": [
+        8852,
+        930,
+        75133,
+        1515,
+        151645
+      ],
+      "input_tokens": 740,
+      "output_tokens": 5,
+      "seconds": 0.3788657011464238,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Sean Payton",
+      "token_ids": [
+        59816,
+        11471,
+        777,
+        151645
+      ],
+      "input_tokens": 1776,
+      "output_tokens": 4,
+      "seconds": 0.6461595050059259,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.5789311854168773
+}

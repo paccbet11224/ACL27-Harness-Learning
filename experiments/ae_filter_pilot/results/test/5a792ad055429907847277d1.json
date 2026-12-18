@@ -1,0 +1,78 @@
+{
+  "id": "5a792ad055429907847277d1",
+  "features": {
+    "bm25_max": 11.989803247456914,
+    "bm25_mean": 4.594036408722809,
+    "bm25_boundary_margin": 1.9328238752598463,
+    "bm25_kept_share": 0.7369303420597881,
+    "question_tokens": 26,
+    "context_tokens": 1743,
+    "filtered_context_tokens": 635,
+    "logit_entropy": 1.0585816667685322e-09,
+    "logit_max_probability": 1.0,
+    "ae": 0.5042984485626221,
+    "mass_context": 0.18305503204464912,
+    "mass_kept": 0.09054573811590672
+  },
+  "kept": [
+    1,
+    2,
+    4,
+    7
+  ],
+  "bm25_scores": [
+    1.5747933054323535,
+    5.101988038610848,
+    6.174751968980697,
+    1.4806594547601757,
+    11.989803247456914,
+    2.679203491700104,
+    2.446963901561565,
+    10.588304966103744,
+    3.169164163351002,
+    0.7347315492706894
+  ],
+  "probe_seconds": 0.5462648021057248,
+  "preparation_seconds": 0.009158113971352577,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Mickey's PhilharMagic",
+      "token_ids": [
+        44,
+        74939,
+        594,
+        7155,
+        12982,
+        43538,
+        151645
+      ],
+      "input_tokens": 722,
+      "output_tokens": 7,
+      "seconds": 0.4404618861153722,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Mickey's PhilharMagic",
+      "token_ids": [
+        44,
+        74939,
+        594,
+        7155,
+        12982,
+        43538,
+        151645
+      ],
+      "input_tokens": 1861,
+      "output_tokens": 7,
+      "seconds": 0.7568221860565245,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.7542695417068899
+}

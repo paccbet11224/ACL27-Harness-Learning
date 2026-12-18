@@ -1,0 +1,76 @@
+{
+  "id": "5a8e5df55542995a26add4d3",
+  "features": {
+    "bm25_max": 7.998469384263727,
+    "bm25_mean": 4.223383395750861,
+    "bm25_boundary_margin": 0.3525368342465134,
+    "bm25_kept_share": 0.5234575288629881,
+    "question_tokens": 21,
+    "context_tokens": 1853,
+    "filtered_context_tokens": 636,
+    "logit_entropy": 1.604255395193377e-08,
+    "logit_max_probability": 1.0,
+    "ae": 0.507973313331604,
+    "mass_context": 0.16839229874312878,
+    "mass_kept": 0.10304304119199514
+  },
+  "kept": [
+    1,
+    2,
+    4,
+    9
+  ],
+  "bm25_scores": [
+    2.0420008969815115,
+    4.377579759198311,
+    4.815729893354417,
+    4.025042924951798,
+    4.91583932099076,
+    3.3157634164541623,
+    3.67504174852703,
+    3.1248150831141674,
+    3.9435515296727237,
+    7.998469384263727
+  ],
+  "probe_seconds": 0.5958822136744857,
+  "preparation_seconds": 0.009701401926577091,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Masashi Kishimoto",
+      "token_ids": [
+        43649,
+        30378,
+        730,
+        812,
+        96158,
+        151645
+      ],
+      "input_tokens": 1966,
+      "output_tokens": 6,
+      "seconds": 0.7621542918495834,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Masashi Kishimoto",
+      "token_ids": [
+        43649,
+        30378,
+        730,
+        812,
+        96158,
+        151645
+      ],
+      "input_tokens": 719,
+      "output_tokens": 6,
+      "seconds": 0.4125154879875481,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.7818368659354746
+}

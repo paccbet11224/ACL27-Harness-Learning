@@ -1,0 +1,74 @@
+{
+  "id": "5a7da0835542995f4f402298",
+  "features": {
+    "bm25_max": 10.593748645786183,
+    "bm25_mean": 3.0672915648830923,
+    "bm25_boundary_margin": 0.9508062149145218,
+    "bm25_kept_share": 0.700467457165059,
+    "question_tokens": 14,
+    "context_tokens": 1183,
+    "filtered_context_tokens": 447,
+    "logit_entropy": 0.007834301330149174,
+    "logit_max_probability": 0.9991047978401184,
+    "ae": 0.6868337392807007,
+    "mass_context": 0.15853389166295528,
+    "mass_kept": 0.1298101842403412
+  },
+  "kept": [
+    0,
+    6,
+    8,
+    9
+  ],
+  "bm25_scores": [
+    2.8647371701871287,
+    1.7227622051859903,
+    1.6789156240386909,
+    1.5004970386201884,
+    1.913930955272607,
+    1.1612384118405106,
+    5.0546613996007626,
+    1.2101921854979967,
+    2.9722320128008675,
+    10.593748645786183
+  ],
+  "probe_seconds": 0.4416146716102958,
+  "preparation_seconds": 0.006970049813389778,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Louisville, Kentucky",
+      "token_ids": [
+        66115,
+        7919,
+        11,
+        24987,
+        151645
+      ],
+      "input_tokens": 523,
+      "output_tokens": 5,
+      "seconds": 0.3123797760345042,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Louisville, Kentucky",
+      "token_ids": [
+        66115,
+        7919,
+        11,
+        24987,
+        151645
+      ],
+      "input_tokens": 1289,
+      "output_tokens": 5,
+      "seconds": 0.5714153139851987,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.3336944757029414
+}

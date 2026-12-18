@@ -1,0 +1,70 @@
+{
+  "id": "5a776b82554299373536026f",
+  "features": {
+    "bm25_max": 10.744318942435006,
+    "bm25_mean": 4.357704494931542,
+    "bm25_boundary_margin": 0.3997173618312173,
+    "bm25_kept_share": 0.6085186396142109,
+    "question_tokens": 23,
+    "context_tokens": 1293,
+    "filtered_context_tokens": 352,
+    "logit_entropy": 0.017525099217891693,
+    "logit_max_probability": 0.9975104331970215,
+    "ae": 0.49758558720350266,
+    "mass_context": 0.15921936929225922,
+    "mass_kept": 0.06812453735619783
+  },
+  "kept": [
+    0,
+    3,
+    6,
+    8
+  ],
+  "bm25_scores": [
+    5.788902598222825,
+    2.3579424997556977,
+    3.2978844178335542,
+    10.744318942435006,
+    2.3916458581139537,
+    3.1960227881264354,
+    3.6976017796647715,
+    3.27334107562552,
+    6.28662079064214,
+    2.54276419889552
+  ],
+  "probe_seconds": 0.4398185578174889,
+  "preparation_seconds": 0.006262006238102913,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Japanese yen",
+      "token_ids": [
+        51466,
+        57340,
+        151645
+      ],
+      "input_tokens": 1408,
+      "output_tokens": 3,
+      "seconds": 0.5107937431894243,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Japanese yen",
+      "token_ids": [
+        51466,
+        57340,
+        151645
+      ],
+      "input_tokens": 436,
+      "output_tokens": 3,
+      "seconds": 0.2151017738506198,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.1732655460946262
+}

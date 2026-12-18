@@ -1,0 +1,74 @@
+{
+  "id": "5add06d85542992c1e3a2516",
+  "features": {
+    "bm25_max": 18.513472183828522,
+    "bm25_mean": 8.128210457553806,
+    "bm25_boundary_margin": 0.4242103303256881,
+    "bm25_kept_share": 0.600233969716743,
+    "question_tokens": 40,
+    "context_tokens": 1531,
+    "filtered_context_tokens": 483,
+    "logit_entropy": 1.1357639134734754e-10,
+    "logit_max_probability": 1.0,
+    "ae": 0.4992278516292572,
+    "mass_context": 0.17893352266401052,
+    "mass_kept": 0.06209716200828552
+  },
+  "kept": [
+    0,
+    1,
+    4,
+    6
+  ],
+  "bm25_scores": [
+    15.163866270994605,
+    7.93339116459202,
+    6.6526412816448826,
+    4.249039131175476,
+    7.1775506768915065,
+    5.942828588328061,
+    18.513472183828522,
+    3.74845592435717,
+    6.753340346565818,
+    5.14751900715998
+  ],
+  "probe_seconds": 0.4868668573908508,
+  "preparation_seconds": 0.007646800018846989,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "h0": {
+      "text": "Bismarck",
+      "token_ids": [
+        33,
+        2142,
+        277,
+        377,
+        151645
+      ],
+      "input_tokens": 1663,
+      "output_tokens": 5,
+      "seconds": 0.6182643920183182,
+      "truncated": false
+    },
+    "hF": {
+      "text": "Bismarck",
+      "token_ids": [
+        33,
+        2142,
+        277,
+        377,
+        151645
+      ],
+      "input_tokens": 584,
+      "output_tokens": 5,
+      "seconds": 0.30792615097016096,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "h0",
+    "hF"
+  ],
+  "total_seconds": 1.4221067549660802
+}

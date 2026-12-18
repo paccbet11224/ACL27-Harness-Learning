@@ -1,0 +1,84 @@
+{
+  "id": "5a8107e755429938b614229a",
+  "features": {
+    "bm25_max": 10.631026116781157,
+    "bm25_mean": 2.542544963939842,
+    "bm25_boundary_margin": 0.15749497215251096,
+    "bm25_kept_share": 0.719627890552178,
+    "question_tokens": 20,
+    "context_tokens": 1366,
+    "filtered_context_tokens": 595,
+    "logit_entropy": 4.357303753921293e-11,
+    "logit_max_probability": 1.0,
+    "ae": 0.5353048071265221,
+    "mass_context": 0.13584744185209274,
+    "mass_kept": 0.07478992827236652
+  },
+  "kept": [
+    2,
+    4,
+    5,
+    9
+  ],
+  "bm25_scores": [
+    1.730252988280935,
+    1.5028091559434409,
+    1.887747960433446,
+    1.354051158411311,
+    1.9625090197486852,
+    10.631026116781157,
+    1.0780701529007068,
+    0.6343193300435893,
+    0.8290841634775135,
+    3.8155795933776364
+  ],
+  "probe_seconds": 0.4603930190205574,
+  "preparation_seconds": 0.007399147842079401,
+  "config_sha256": "d5bdbd86bd362f66699743277a156f3d671b5ec29b89856a11898d666964cb3c",
+  "code_sha256": "5e9d632fb7f97eb5d265c9f47df51d7ac9c74a1bf4f8a34794f89e5e57477d83",
+  "branches": {
+    "hF": {
+      "text": "Siouxsie and the Banshees",
+      "token_ids": [
+        21999,
+        283,
+        18561,
+        645,
+        323,
+        279,
+        93961,
+        383,
+        288,
+        151645
+      ],
+      "input_tokens": 677,
+      "output_tokens": 10,
+      "seconds": 0.5430005136877298,
+      "truncated": false
+    },
+    "h0": {
+      "text": "Siouxsie and the Banshees",
+      "token_ids": [
+        21999,
+        283,
+        18561,
+        645,
+        323,
+        279,
+        93961,
+        383,
+        288,
+        151645
+      ],
+      "input_tokens": 1478,
+      "output_tokens": 10,
+      "seconds": 0.7647964600473642,
+      "truncated": false
+    }
+  },
+  "branch_order": [
+    "hF",
+    "h0"
+  ],
+  "total_seconds": 1.7771329148672521
+}
